@@ -1,7 +1,8 @@
 # Saatlik "Memur Ilan Paneli" görevini kurar (yeniden çalıştırmak güvenlidir: günceller).
 $ErrorActionPreference = 'Stop'
 $kok = Split-Path -Parent $PSScriptRoot
-$py = (Get-Command python.exe).Source
+# Kısayol (WindowsApps) yerine kütüphanelerin kurulu olduğu asıl python dosyası.
+$py = (& python.exe -c "import sys; print(sys.executable)").Trim()
 $pyw = Join-Path (Split-Path $py) 'pythonw.exe'
 if (-not (Test-Path $pyw)) { $pyw = $py }
 
