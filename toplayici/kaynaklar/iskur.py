@@ -32,16 +32,21 @@ def _kisitlama(tr) -> str:
         return "eski_hukumlu"
     if "engelli" in src:
         return "engelli"
-    return ""
+    return "kisitli" if img else ""  # tanınmayan simge: yine de kısıtlı say
 
 
 def parse(icerik: str, bugun: date) -> list[Ilan]:
     b = BeautifulSoup(icerik, "html.parser")
     sonuc = []
+    satir = 0
     for tr in b.select("#ctl04_ctlGridAcikIslerListeDetail tr"):
         a = tr.select_one("a.share-toggle[data-ilanno]")
         if not a:
             continue
+        satir += 1
+        isveren_tur = tr.select_one('span[id$="ctlIsverenTurDL"]')
+        if not isveren_tur or _t(isveren_tur.get_text()) != "Kamu":
+            continue  # Kamu filtresi tutmadıysa özel sektör ilanı listeye girmesin
         no = _t(a["data-ilanno"])
         if not no.isdigit():
             continue
@@ -61,6 +66,8 @@ def parse(icerik: str, bugun: date) -> list[Ilan]:
             tarih_ham=sontarih, adet=int(adet) if adet.isdigit() else None,
             kategori_ham=" · ".join(x for x in (tur, yer) if x), kisitlama=_kisitlama(tr),
         ))
+    if satir and not sonuc:
+        raise ValueError("İŞKUR sonuçlarında hiç Kamu ilanı yok: Kamu filtresi çalışmamış olabilir")
     return sonuc
 
 

@@ -8,8 +8,10 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 import subprocess
 import sys
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable
@@ -21,8 +23,19 @@ KOK = Path(__file__).resolve().parent.parent
 VERI = KOK / "docs" / "data" / "ilanlar.json"
 KAYIT = KOK / "kayit" / "toplayici.log"
 SAKLAMA_GUN = 30  # bitişi bundan eski ilanlar dosyadan atılır
+# Önceki başarılı okumanın yarısından azı gelirse (ve önce en az 10 ilan varsa) site yapısı
+# kısmen bozulmuş olabilir: eski veri korunur. Düşüş 3 saat sürerse gerçek kabul edilir.
+DUSUS_ORANI = 0.5
+DUSUS_ALT_SINIR = 10
+DUSUS_KABUL_SAAT = 3
 
 log = logging.getLogger("toplayici")
+
+
+class _AniDusus(Exception):
+    def __init__(self, mesaj: str, suphe: int):
+        super().__init__(mesaj)
+        self.suphe = suphe
 
 
 def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], list[Ilan]]],
@@ -36,6 +49,12 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
             ilanlar = topla()
             if not ilanlar:
                 raise ValueError("hiç ilan okunamadı (site yapısı değişmiş olabilir)")
+            eski_adet = len((onceki.get("ham") or {}).get(ad) or [])
+            suphe = eski_durum.get("suphe", 0) + 1
+            if (eski_adet >= DUSUS_ALT_SINIR and len(ilanlar) < eski_adet * DUSUS_ORANI
+                    and suphe < DUSUS_KABUL_SAAT):
+                raise _AniDusus(f"ani düşüş: {eski_adet} → {len(ilanlar)} ilan; eski veri "
+                                f"korunuyor (site yapısı kısmen değişmiş olabilir)", suphe)
             ham[ad] = [i.to_dict() for i in ilanlar]
             durum[ad] = {"ok": True, "son_basari": simdi_s, "adet": len(ilanlar), "hata": None}
         except Exception as e:  # noqa: BLE001 — her hata bu kaynakla sınırlı kalmalı
@@ -43,6 +62,8 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
             ham[ad] = (onceki.get("ham") or {}).get(ad) or []
             durum[ad] = {"ok": False, "son_basari": eski_durum.get("son_basari"),
                          "adet": len(ham[ad]), "hata": f"{type(e).__name__}: {e}"[:300]}
+            if isinstance(e, _AniDusus):
+                durum[ad]["suphe"] = e.suphe
 
     sinir = bugun - timedelta(days=SAKLAMA_GUN)
     tum = [i for liste in ham.values() for i in map(Ilan.from_dict, liste)
@@ -68,23 +89,74 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
 _PENCERESIZ = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
-def _git(*args: str) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", *args], cwd=KOK, capture_output=True, text=True,
+KILIT = KOK / "kayit" / "calisiyor.kilit"
+KILIT_ESKIME_SN = 30 * 60  # bundan eski kilit takılı kalmış sayılır
+YAYIN_DALI = "main"
+
+
+def _git(kok: Path, *args: str) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", *args], cwd=kok, capture_output=True, text=True,
                           encoding="utf-8", creationflags=_PENCERESIZ)
 
 
-def _yayinla(simdi: datetime) -> None:
-    _git("add", "docs/data/ilanlar.json")
-    if _git("diff", "--cached", "--quiet").returncode == 0:
+def _yayina_uygun(kok: Path) -> str | None:
+    """Yayınlamaya engel bir durum varsa açıklamasını döner."""
+    dal = _git(kok, "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    if dal != YAYIN_DALI:
+        return f"'{dal}' dalındasın, yalnız '{YAYIN_DALI}' dalından yayınlanır"
+    for yol in ("rebase-merge", "rebase-apply", "MERGE_HEAD", "CHERRY_PICK_HEAD"):
+        g = _git(kok, "rev-parse", "--git-path", yol).stdout.strip()
+        if g and (kok / g).exists():
+            return f"yarım kalmış bir git işlemi var ({yol})"
+    return None
+
+
+def _yayinla(simdi: datetime, kok: Path = KOK, veri: Path = VERI) -> None:
+    engel = _yayina_uygun(kok)
+    if engel:
+        log.warning("yayınlanmadı: %s", engel)
+        return
+    yol = veri.relative_to(kok).as_posix()
+    _git(kok, "add", "--", yol)
+    if _git(kok, "diff", "--cached", "--quiet", "--", yol).returncode == 0:
         log.info("veri değişmedi, commit yok")
         return
-    r = _git("commit", "-m", f"veri: {simdi:%Y-%m-%d %H:%M}")
+    # Yalnız veri dosyası: kullanıcının hazırladığı başka değişiklikler commit'e girmez.
+    r = _git(kok, "commit", "-m", f"veri: {simdi:%Y-%m-%d %H:%M}", "--", yol)
     if r.returncode != 0:
         log.error("commit başarısız: %s", r.stderr.strip())
         return
-    r = _git("push", "--quiet")
+    if _git(kok, "push", "--quiet").returncode == 0:
+        return
+    # GitHub'da başka bir değişiklik olmuş olabilir: bir kez üstüne alıp tekrar dene.
+    r = _git(kok, "pull", "--rebase", "--autostash", "--quiet")
+    if r.returncode != 0:
+        _git(kok, "rebase", "--abort")
+        log.error("push reddedildi ve otomatik birleştirilemedi, elle bakılmalı: %s",
+                  r.stderr.strip())
+        return
+    r = _git(kok, "push", "--quiet")
     if r.returncode != 0:
         log.error("push başarısız (internet?): %s", r.stderr.strip())
+
+
+def kilit_al(yol: Path = KILIT) -> bool:
+    """Aynı anda iki toplayıcı çalışmasın (saatlik görev + elle çalıştırma)."""
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        if time.time() - yol.stat().st_mtime > KILIT_ESKIME_SN:
+            yol.unlink(missing_ok=True)
+    except FileNotFoundError:
+        pass
+    try:
+        os.close(os.open(yol, os.O_CREAT | os.O_EXCL | os.O_WRONLY))
+        return True
+    except FileExistsError:
+        return False
+
+
+def kilit_birak(yol: Path = KILIT) -> None:
+    yol.unlink(missing_ok=True)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -99,6 +171,16 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
                         handlers=hedefler)
 
+    if not kilit_al():
+        log.warning("başka bir toplayıcı zaten çalışıyor, bu çalıştırma atlandı")
+        return 0
+    try:
+        return _calistir_ve_yaz(a.yerel)
+    finally:
+        kilit_birak()
+
+
+def _calistir_ve_yaz(yerel: bool) -> int:
     from toplayici.http import oturum
     from toplayici.kaynaklar import iskur, kamuilan, kariyer
     from toplayici.model import ISKUR, KAMUILAN, KARIYER
@@ -122,7 +204,7 @@ def main(argv: list[str] | None = None) -> int:
     gecici = VERI.with_suffix(".tmp")
     gecici.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
     gecici.replace(VERI)  # yarım yazılmış dosya yayımlanmasın
-    if not a.yerel:
+    if not yerel:
         _yayinla(simdi)
     return 0
 

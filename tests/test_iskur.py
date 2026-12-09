@@ -41,3 +41,20 @@ def test_sonraki_sayfa(oku):
 
 def test_bos_sonuc():
     assert iskur.parse("<html><body>Aradığınız kriterlere uygun kayıt bulunamadı.</body></html>", BUGUN) == []
+
+
+def test_kamu_olmayan_satir_alinmaz(oku):
+    import re
+    ham = oku("iskur_kamu_sayfa1.html")
+    bozuk = re.sub(r'(ctl02_ctlIsverenTurDL">)Kamu(</span>)', r"\1Özel\2", ham, count=1)
+    assert bozuk != ham
+    ilanlar = iskur.parse(bozuk, BUGUN)
+    assert len(ilanlar) == 14
+    assert "00009931228" not in {i.kaynak_id for i in ilanlar}
+
+
+def test_hic_kamu_satiri_yoksa_hata(oku):
+    import pytest
+    ham = oku("iskur_kamu_sayfa1.html").replace('ctlIsverenTurDL">Kamu<', 'ctlIsverenTurDL">Özel<')
+    with pytest.raises(ValueError, match="Kamu"):
+        iskur.parse(ham, BUGUN)

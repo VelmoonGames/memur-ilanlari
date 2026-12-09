@@ -75,3 +75,33 @@ def test_eski_ilan_atilir_bugun_biten_kalir():
         _i(KARIYER, "tarihsiz", "Hizmetli", bitis=None)]}, None)
     assert {i["id"] for i in v["ilanlar"]} == {
         "kariyerkapisi:yakin", "kariyerkapisi:bugun", "kariyerkapisi:tarihsiz"}
+
+
+def _n(kaynak, n):
+    return [_i(kaynak, f"x{k}", f"Unvan{k}") for k in range(n)]
+
+
+def test_ani_dusus_eski_veri_korunur():
+    v1 = calistir(BUGUN, SIMDI, {KAMUILAN: lambda: _n(KAMUILAN, 20)}, None)
+    v2 = calistir(BUGUN, SONRA, {KAMUILAN: lambda: _n(KAMUILAN, 5)}, v1)
+    d = v2["kaynak_durum"][KAMUILAN]
+    assert d["ok"] is False and "düşüş" in d["hata"]
+    assert d["son_basari"] == SIMDI.isoformat()
+    assert len(v2["ilanlar"]) == 20
+
+
+def test_ani_dusus_uc_saat_surerse_kabul_edilir():
+    v = calistir(BUGUN, SIMDI, {KAMUILAN: lambda: _n(KAMUILAN, 20)}, None)
+    for saat in range(1, 3):
+        v = calistir(BUGUN, SIMDI + timedelta(hours=saat), {KAMUILAN: lambda: _n(KAMUILAN, 5)}, v)
+        assert v["kaynak_durum"][KAMUILAN]["ok"] is False
+    v = calistir(BUGUN, SIMDI + timedelta(hours=3), {KAMUILAN: lambda: _n(KAMUILAN, 5)}, v)
+    assert v["kaynak_durum"][KAMUILAN]["ok"] is True
+    assert len(v["ilanlar"]) == 5
+
+
+def test_normal_azalma_kabul():
+    v1 = calistir(BUGUN, SIMDI, {KAMUILAN: lambda: _n(KAMUILAN, 20)}, None)
+    v2 = calistir(BUGUN, SONRA, {KAMUILAN: lambda: _n(KAMUILAN, 12)}, v1)
+    assert v2["kaynak_durum"][KAMUILAN]["ok"] is True
+    assert len(v2["ilanlar"]) == 12

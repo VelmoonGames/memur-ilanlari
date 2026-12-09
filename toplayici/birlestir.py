@@ -14,7 +14,7 @@ import re
 from collections import defaultdict
 
 from toplayici.model import ILANGOV, ISKUR, KAMUILAN, KARIYER, Ilan
-from toplayici.tur import tr_buyuk, tur_bul
+from toplayici.tur import kisitlama_bul, tr_buyuk, tur_bul
 
 ESIK = 0.6
 ONCELIK = [KARIYER, KAMUILAN, ILANGOV, ISKUR]  # kalıcı linki olan önce
@@ -65,7 +65,10 @@ def _kayit(grup: list[Ilan]) -> dict:
             if d.get(alan) in (None, "") and deger not in (None, ""):
                 d[alan] = deger
     d["id"] = ana.anahtar
-    d["tur"] = next((t for t in map(tur_bul, grup) if t != "diger"), "diger")
+    turler = [tur_bul(i) for i in grup]
+    d["tur"] = ("duyuru" if "duyuru" in turler
+                else next((t for t in turler if t != "diger"), "diger"))
+    d["kisitlama"] = next((k for k in map(kisitlama_bul, grup) if k), "")
     d["kaynaklar"] = [{"kaynak": i.kaynak, "anahtar": i.anahtar, "link": i.link,
                        "link_kalici": i.link_kalici}
                       for i in grup]
@@ -106,4 +109,9 @@ def birlestir(ilanlar: list[Ilan]) -> list[dict]:
     gruplar: dict[int, list[Ilan]] = defaultdict(list)
     for n, i in enumerate(ilanlar):
         gruplar[kok(n)].append(i)
-    return [_kayit(g) for g in gruplar.values()]
+    kayitlar = [(_kayit(g), {kurum_normal(i.kurum) for i in g}) for g in gruplar.values()]
+    # Kurumun iptal/düzeltme duyurusu varsa diğer ilanlarına uyarı düşülür.
+    duyurulu = set().union(*(k for r, k in kayitlar if r["tur"] == "duyuru"))
+    for r, k in kayitlar:
+        r["kurum_duyurusu"] = r["tur"] != "duyuru" and bool(k & duyurulu)
+    return [r for r, _ in kayitlar]

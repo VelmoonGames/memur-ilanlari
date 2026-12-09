@@ -106,3 +106,18 @@ def test_ayni_kaynak_icinde_birlesmez_ve_tur_eklenir():
 def test_kaynaklarda_anahtar_var():
     out = birlestir([_i(ISKUR, "7", "A", "Temizlik Görevlisi")])
     assert out[0]["kaynaklar"][0]["anahtar"] == "iskur:7"
+
+
+def test_kisitlama_ve_kurum_duyurusu_kayda_islenir():
+    out = birlestir([
+        _i(KAMUILAN, "k1", "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ", "7 ENGELLİ VE 6 ESKİ HÜKÜMLÜ İŞÇİ ALACAK"),
+        _i(KAMUILAN, "k2", "BARTIN ÜNİVERSİTESİ", "4 ÖĞRETİM ELEMANI ALACAK"),
+        _i(KAMUILAN, "k3", "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ", "ÖĞRETİM ÜYESİ İPTAL İLANI", bitis=d(2026, 12, 18)),
+        _i(KAMUILAN, "k4", "UŞAK ÜNİVERSİTESİ", "9 ÖĞRETİM ELEMANI ALACAK"),
+    ])
+    r = {x["kaynak_id"]: x for x in out}
+    assert r["k1"]["kisitlama"] == "kisitli"
+    assert r["k3"]["tur"] == "duyuru"
+    assert r["k2"]["kurum_duyurusu"] is True   # aynı kurumun iptal duyurusu var
+    assert r["k3"]["kurum_duyurusu"] is False  # duyurunun kendisi işaretlenmez
+    assert r["k4"]["kurum_duyurusu"] is False

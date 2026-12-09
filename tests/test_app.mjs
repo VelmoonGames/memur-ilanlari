@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink } from "../docs/app.js";
+import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi } from "../docs/app.js";
 
 const I = (o) => ({ id: o.id || "x", kurum: "K", baslik: "B", sehir: null, bitis: "2026-12-20",
   tarih_ham: "", kategori_ham: "", tur: "memur", kisitlama: "", ilk_gorulme: null,
@@ -86,4 +86,37 @@ test("sehir_alani_varsa_kurum_adina_bakilmaz", () => {
   const l = [I({ id: "a", kurum: "DSİ 5.BÖLGE MÜDÜRLÜĞÜ ANKARA", sehir: "DÜZCE" })];
   assert.deepEqual(ids(filtrele(l, F({ sehir: "ANKARA" }))), []);
   assert.deepEqual(ids(filtrele(l, F({ sehir: "DÜZCE" }))), ["a"]);
+});
+
+test("duyurular_varsayilan_gizli", () => {
+  const l = [I({ id: "a", tur: "duyuru" }), I({ id: "b" })];
+  assert.deepEqual(ids(filtrele(l, F())), ["b"]);
+  assert.deepEqual(ids(filtrele(l, F({ turler: new Set(["memur", "duyuru"]) }))), ["a", "b"]);
+});
+
+test("kapanis_saati_gecen_bugunku_ilan_gizli", () => {
+  const l = [I({ id: "a", bitis: "2026-12-09", tarih_ham: "2026-12-09T16:00:00" }),
+             I({ id: "b", bitis: "2026-12-09", tarih_ham: "9 Aralık - 9 Aralık" })];
+  assert.deepEqual(ids(filtrele(l, F({ saat: "15:59" }))), ["a", "b"]);
+  assert.deepEqual(ids(filtrele(l, F({ saat: "16:00" }))), ["b"]);
+});
+
+test("bugun_ve_saat_turkiye_saatine_gore", () => {
+  // Almanya'da 23:30 iken Türkiye'de ertesi gün 01:30.
+  assert.deepEqual(turkiyeZamani(new Date("2026-12-09T22:30:00Z")), { bugun: "2026-12-10", saat: "01:30" });
+  assert.deepEqual(turkiyeZamani(new Date("2026-12-09T08:05:00Z")), { bugun: "2026-12-09", saat: "11:05" });
+});
+
+test("sehir_kurum_adinda_tam_kelime_olarak_aranir", () => {
+  const l = [I({ id: "a", kurum: "KARŞIYAKA BELEDİYESİ" }), I({ id: "b", kurum: "KARS İL ÖZEL İDARESİ" }),
+             I({ id: "c", kurum: "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ" }), I({ id: "d", kurum: "MUŞ ALPARSLAN ÜNİVERSİTESİ" })];
+  assert.deepEqual(ids(filtrele(l, F({ sehir: "KARS" }))), ["b"]);
+  assert.deepEqual(ids(filtrele(l, F({ sehir: "MUŞ" }))), ["d"]);
+});
+
+test("buton_yazisi_linkin_gittigi_siteyi_soyler", () => {
+  assert.equal(butonYazisi({ kaynak: "kariyerkapisi", link: "https://kariyerkapisi.gov.tr/IlanDetay?i=1" }), "Kariyer Kapısı'nda aç");
+  assert.equal(butonYazisi({ kaynak: "kariyerkapisi", link: "https://www.turkiye.gov.tr/x" }), "Başvuru sayfasını aç (turkiye.gov.tr)");
+  assert.equal(butonYazisi({ kaynak: "kamuilan", link: "https://kamuilan.sbb.gov.tr/" }), "kamuilan'da bul");
+  assert.equal(butonYazisi({ kaynak: "iskur", link: "https://esube.iskur.gov.tr/x" }), "İŞKUR'da aç");
 });

@@ -7,6 +7,7 @@ export const TURLER = [
   ["isci", "İşçi"],
   ["akademik", "Akademik"],
   ["diger", "Diğer"],
+  ["duyuru", "İptal / düzeltme duyuruları"],
 ];
 export const KAYNAKLAR = {
   kariyerkapisi: "Kariyer Kapısı",
@@ -16,6 +17,7 @@ export const KAYNAKLAR = {
 const KISITLAMA = {
   engelli: "Yalnız engelli adaylar",
   eski_hukumlu: "Yalnız eski hükümlü / TMY",
+  kisitli: "Engelli / eski hükümlü kontenjanı: ilanı okuyun",
 };
 const AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
   "Eylül", "Ekim", "Kasım", "Aralık"];
@@ -42,13 +44,17 @@ export function filtrele(ilanlar, f) {
   const kelimeler = katla(f.q).split(" ").filter(Boolean);
   const sehir = katla(f.sehir);
   return ilanlar.filter((i) => {
-    if (i.bitis && i.bitis < f.bugun) return false; // bugün biten hâlâ görünür
+    if (i.bitis && i.bitis < f.bugun) return false; // bugün biten hâlâ görünür…
+    if (i.bitis === f.bugun && f.saat) { // …kapanış saati geçmediyse
+      const kapanis = saatMetni(i.tarih_ham);
+      if (kapanis && f.saat >= kapanis) return false;
+    }
     if (!f.turler.has(i.tur)) return false;
     if (i.kisitlama && !f.kisitli) return false;
     if (f.kaynak && !i.kaynaklar.some((k) => k.kaynak === f.kaynak)) return false;
     // Şehir bilgisi olan ilanda yalnız o şehir geçerli (kurum başka ilde olabilir);
     // olmayanda kurum adında şehir geçiyorsa (ör. "ANKARA ÜNİVERSİTESİ") eşleşir.
-    if (sehir && (i.sehir ? katla(i.sehir) !== sehir : !katla(i.kurum).includes(sehir))) return false;
+    if (sehir && (i.sehir ? katla(i.sehir) !== sehir : !tamKelime(katla(i.kurum), sehir))) return false;
     if (kelimeler.length) {
       const m = aramaMetni(i);
       if (!kelimeler.every((k) => m.includes(k))) return false;
@@ -58,6 +64,28 @@ export function filtrele(ilanlar, f) {
     if (!a.bitis !== !b.bitis) return a.bitis ? -1 : 1;
     return (a.bitis || "").localeCompare(b.bitis || "") || a.kurum.localeCompare(b.kurum, "tr");
   });
+}
+
+function tamKelime(metin, kelime) {
+  return ` ${metin.replace(/[^a-z0-9]+/g, " ")} `.includes(` ${kelime} `);
+}
+
+// Tarih/saat her zaman Türkiye saatiyle (yurt dışındaki ya da saati yanlış telefonlar için).
+export function turkiyeZamani(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Istanbul", year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+  }).formatToParts(d).map((x) => [x.type, x.value]));
+  return { bugun: `${p.year}-${p.month}-${p.day}`, saat: `${p.hour}:${p.minute}` };
+}
+
+export function butonYazisi(k) {
+  if (k.kaynak === "kamuilan") return "kamuilan'da bul";
+  if (k.kaynak === "iskur") return "İŞKUR'da aç";
+  let host = "";
+  try { host = new URL(k.link).hostname.replace(/^www\./, ""); } catch { /* yok */ }
+  if (k.kaynak === "kariyerkapisi" && host === "kariyerkapisi.gov.tr") return "Kariyer Kapısı'nda aç";
+  return host ? `Başvuru sayfasını aç (${host})` : "İlanı aç";
 }
 
 export function yeniMi(ilan, simdiMs) {
@@ -91,11 +119,6 @@ function tarihYaz(iso) {
   return `${g} ${AYLAR[a - 1]} ${y}`;
 }
 
-function bugunIso() {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-}
-
 // ---------------------------------------------------------------- sayfa
 
 function el(etiket, ozellik = {}, ...cocuklar) {
@@ -112,9 +135,7 @@ function el(etiket, ozellik = {}, ...cocuklar) {
 function linkDugmesi(k, ilan) {
   const url = guvenliLink(k.link);
   if (!url) return null;
-  let yazi = `${KAYNAKLAR[k.kaynak] || k.kaynak}'nda aç`;
-  if (k.kaynak === "kamuilan") yazi = "kamuilan'da bul";
-  if (k.kaynak === "iskur") yazi = "İŞKUR'da aç";
+  const yazi = butonYazisi(k);
   const a = el("a", { class: "dugme", href: url, target: "_blank", rel: "noopener noreferrer" },
     yazi + " ↗");
   const kutu = el("div", { class: "link" }, a);
@@ -131,11 +152,14 @@ function kart(ilan, bugun, simdiMs) {
     el("span", { class: `etiket tur-${ilan.tur}`, text: Object.fromEntries(TURLER)[ilan.tur] || ilan.tur }));
   if (yeniMi(ilan, simdiMs)) etiketler.append(el("span", { class: "etiket yeni", text: "YENİ" }));
   if (ilan.kisitlama) etiketler.append(el("span", { class: "etiket kisit", text: KISITLAMA[ilan.kisitlama] || ilan.kisitlama }));
+  if (ilan.kurum_duyurusu) etiketler.append(el("span", { class: "etiket kisit", text: "Kurumun iptal/düzeltme duyurusu var: ilanı kontrol edin" }));
 
   const kalan = kalanGun(ilan, bugun);
   const saat = saatMetni(ilan.tarih_ham);
   let tarih;
-  if (ilan.bitis) {
+  if (ilan.tur === "duyuru") {
+    tarih = el("p", { class: "tarih bilinmiyor", text: "Bu bir iptal / düzeltme / sonuç duyurusudur, başvuru ilanı değildir. Ayrıntı için duyuruyu okuyun." });
+  } else if (ilan.bitis) {
     const kalanYazi = kalan > 0 ? `${kalan} gün kaldı`
       : saat ? "bugün son gün" : "bugün son gün, kapanış saatini ilanda kontrol edin";
     tarih = el("p", { class: kalan <= 2 ? "tarih acil" : "tarih" },
@@ -227,10 +251,10 @@ async function baslat() {
     return;
   }
   const simdiMs = Date.now();
-  const bugun = bugunIso();
+  const { bugun, saat } = turkiyeZamani(new Date());
   durumCiz(veri, simdiMs);
 
-  const f = filtreUrlden({ ...varsayilanFiltre(), bugun });
+  const f = filtreUrlden({ ...varsayilanFiltre(), bugun, saat });
   const q = document.getElementById("q");
   const sehir = document.getElementById("sehir");
   const kaynak = document.getElementById("kaynak");
