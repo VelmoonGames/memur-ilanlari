@@ -15,6 +15,8 @@ from toplayici.tarih import tr_tarih
 API = "https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage"
 SITE = "https://kariyerkapisi.gov.tr/"
 BASVURULU = 1  # sitenin iko.var.ilanTypes.withApplication değeri
+# İş ilanı olmayan türler (ör. mevcut personeli yurt dışı eğitime gönderme duyurusu).
+ALINMAYAN_TURLER = {"Yurt Dışı Eğitim İlanları"}
 
 
 def _baslik(kurum: str, baslik: str) -> str:
@@ -27,6 +29,8 @@ def parse(icerik: str, bugun: date) -> list[Ilan]:
     veri = json.loads(icerik)
     sonuc = []
     for x in veri.get("searchIlan") or []:
+        if (x.get("ilanTuru") or "").strip() in ALINMAYAN_TURLER:
+            continue
         bitis = tr_tarih(x.get("bitTarih") or "", bugun)
         if bitis and bitis < bugun:  # site de bitiş gününden sonra göstermiyor
             continue

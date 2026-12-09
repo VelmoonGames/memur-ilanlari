@@ -6,11 +6,11 @@ from tests.conftest import BUGUN
 
 def test_sayi_ve_suresi_gecen_yok(oku):
     ilanlar = kariyer.parse(oku("kariyer_isealim.json"), BUGUN)
-    assert len(ilanlar) == 36
+    assert len(ilanlar) == 35  # 36 kayıttan 1i yurt dışı eğitim duyurusu
     assert all(i.bitis is None or i.bitis >= BUGUN for i in ilanlar)
     # ertesi gün bugün bitenler düşer
     yarin = kariyer.parse(oku("kariyer_isealim.json"), d(2026, 12, 10))
-    assert len(yarin) < 36
+    assert len(yarin) < 35
 
 
 def test_basvurulu_ilan_linki(oku):
@@ -34,3 +34,9 @@ def test_duyuru_ilani_dis_linke_gider(oku):
 def test_linkler_https(oku):
     for i in kariyer.parse(oku("kariyer_isealim.json"), BUGUN):
         assert i.link.startswith("https://")
+
+
+def test_yurt_disi_egitim_duyurulari_alinmaz(oku):
+    # Mevcut personeli yurt dışı eğitime gönderme duyurusu: iş ilanı değil.
+    ilanlar = kariyer.parse(oku("kariyer_isealim.json"), BUGUN)
+    assert all(i.kategori_ham != "Yurt Dışı Eğitim İlanları" for i in ilanlar)
