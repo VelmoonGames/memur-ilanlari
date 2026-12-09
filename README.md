@@ -1,0 +1,39 @@
+# Kamu Personel İlanları
+
+Kariyer Kapısı, kamuilan.sbb.gov.tr ve İŞKUR (kamu) ilanlarını tek sayfada toplar.
+Bu bilgisayardaki saatlik görev ilanları çeker, `docs/data/ilanlar.json` dosyasını günceller ve
+GitHub'a gönderir. Sayfa GitHub Pages'te yayınlanır.
+
+**Bu sayfa resmi değildir.** Başvurmadan önce ilanın asıl sayfası okunmalıdır.
+
+## Günlük kullanım
+
+Bir şey yapmana gerek yok. Bilgisayar açıkken saatte bir kendiliğinden güncellenir. Kapalıyken
+liste son hâlinde kalır; sayfanın üstünde "son güncelleme" saati görünür.
+
+- Hemen güncellemek için: `zamanlayici\simdi-calistir.cmd` dosyasına çift tıkla.
+- Görevi kurmak / yeniden kurmak: `powershell -ExecutionPolicy Bypass -File zamanlayici\kur.ps1`
+- Görevi kaldırmak: `powershell -ExecutionPolicy Bypass -File zamanlayici\kaldir.ps1`
+- Ne olduğunu görmek: `kayit\toplayici.log`
+
+## Kaynaklar ve bilinen sınırlar
+
+| Kaynak | Nasıl okunur | Not |
+|---|---|---|
+| Kariyer Kapısı | Sayfanın kendi kullandığı herkese açık veri | Linkler doğrudan ilana gider |
+| kamuilan.sbb.gov.tr | Ana sayfa | Site ilan linklerini oturuma bağlıyor; link ana sayfaya gider |
+| İŞKUR | "Kamu" araması | Ayrıntı/başvuru İŞKUR girişi ister. Engelli / eski hükümlü ilanları işaretli |
+| ilan.gov.tr | — | Dahil değil: site otomatik erişimi engelliyor |
+
+Bir site o saat okunamazsa o sitenin son iyi verisi korunur ve sayfada uyarı çıkar.
+Aynı ilan birden fazla sitedeyse yalnız kurum, bitiş tarihi ve unvan birebir tutuyorsa birleştirilir.
+
+## Geliştirme
+
+```
+pip install -r requirements.txt
+python -m pytest -q
+node --test tests/test_app.mjs
+python -m toplayici.calistir --yerel   # GitHub'a göndermeden dene
+python -m http.server -d docs          # sayfayı yerelde aç
+```

@@ -64,9 +64,13 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
             "ham": ham, "gorulme": gorulme}
 
 
+# pythonw ile görevden çalışırken git her çağrıda pencere açmasın.
+_PENCERESIZ = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+
+
 def _git(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], cwd=KOK, capture_output=True, text=True,
-                          encoding="utf-8")
+                          encoding="utf-8", creationflags=_PENCERESIZ)
 
 
 def _yayinla(simdi: datetime) -> None:
@@ -89,9 +93,11 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
 
     KAYIT.parent.mkdir(exist_ok=True)
+    hedefler: list[logging.Handler] = [logging.FileHandler(KAYIT, encoding="utf-8")]
+    if sys.stdout is not None:  # pythonw'da konsol yok
+        hedefler.append(logging.StreamHandler(sys.stdout))
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
-                        handlers=[logging.FileHandler(KAYIT, encoding="utf-8"),
-                                  logging.StreamHandler(sys.stdout)])
+                        handlers=hedefler)
 
     from toplayici.http import oturum
     from toplayici.kaynaklar import iskur, kamuilan, kariyer
