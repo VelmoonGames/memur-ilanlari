@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-09T17:13:10+03:00",
+ "guncelleme": "2026-12-09T17:23:41+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-09T17:13:10+03:00",
+   "son_basari": "2026-12-09T17:23:41+03:00",
    "adet": 30,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-09T17:13:10+03:00",
+   "son_basari": "2026-12-09T17:23:41+03:00",
    "adet": 112,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-09T17:13:10+03:00",
+   "son_basari": "2026-12-09T17:23:41+03:00",
    "adet": 25,
    "hata": null
   }
@@ -45,6 +45,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -71,6 +72,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -97,6 +99,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -123,6 +126,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -149,6 +153,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -175,6 +180,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -201,6 +207,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -227,6 +234,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -253,6 +261,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -279,6 +288,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -305,6 +315,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -331,6 +342,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -363,6 +375,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -389,6 +402,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -406,7 +420,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:b9f32e146d30",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -415,6 +429,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -441,6 +456,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -467,6 +483,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -493,6 +510,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -519,6 +537,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -545,6 +564,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -571,6 +591,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -597,6 +618,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -623,6 +645,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -638,7 +661,7 @@
    "adet": 7,
    "kategori_ham": "",
    "link_kalici": false,
-   "kisitlama": "",
+   "kisitlama": "kisitli",
    "id": "kamuilan:45846c67bb6a",
    "tur": "isci",
    "kaynaklar": [
@@ -649,6 +672,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -675,6 +699,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -701,6 +726,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -727,6 +753,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -753,6 +780,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -779,6 +807,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -805,6 +834,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -831,6 +861,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -857,6 +888,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -883,6 +915,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -909,6 +942,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -935,6 +969,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -961,6 +996,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -987,6 +1023,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1013,6 +1050,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1039,6 +1077,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1065,6 +1104,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1091,6 +1131,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1117,6 +1158,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1143,6 +1185,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1169,6 +1212,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1195,6 +1239,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1221,6 +1266,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1247,6 +1293,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1273,6 +1320,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1299,6 +1347,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1325,6 +1374,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1351,6 +1401,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1383,6 +1434,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1409,6 +1461,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -1435,6 +1488,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1461,6 +1515,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1487,6 +1542,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1513,6 +1569,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1539,6 +1596,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1556,7 +1614,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:06d0b512a00f",
-   "tur": "akademik",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -1565,6 +1623,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1591,6 +1650,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -1617,6 +1677,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -1643,6 +1704,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1669,6 +1731,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1695,6 +1758,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1721,6 +1785,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1747,6 +1812,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1779,6 +1845,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1805,6 +1872,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1831,6 +1899,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1857,6 +1926,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -1883,6 +1953,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -1915,6 +1986,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1941,6 +2013,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1967,6 +2040,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -1993,6 +2067,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2019,6 +2094,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2045,6 +2121,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2071,6 +2148,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2097,6 +2175,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2123,6 +2202,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2149,6 +2229,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2175,6 +2256,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2192,7 +2274,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:1fbb34a750e0",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -2201,6 +2283,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2227,6 +2310,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2253,6 +2337,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2270,7 +2355,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:d647a94119bf",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -2279,6 +2364,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2296,7 +2382,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:a2d89b99db07",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -2305,6 +2391,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2331,6 +2418,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -2357,6 +2445,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -2383,6 +2472,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2409,6 +2499,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2426,7 +2517,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:b31b11ac027b",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -2435,6 +2526,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2461,6 +2553,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2487,6 +2580,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2519,6 +2613,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2545,6 +2640,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2571,6 +2667,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2588,7 +2685,7 @@
    "link_kalici": false,
    "kisitlama": "",
    "id": "kamuilan:3975e09c7253",
-   "tur": "diger",
+   "tur": "duyuru",
    "kaynaklar": [
     {
      "kaynak": "kamuilan",
@@ -2597,6 +2694,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2623,6 +2721,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -2649,6 +2748,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2675,6 +2775,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2701,6 +2802,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2727,6 +2829,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2753,6 +2856,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2779,6 +2883,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2805,6 +2910,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2831,6 +2937,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2857,6 +2964,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2883,6 +2991,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2909,6 +3018,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2935,6 +3045,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2961,6 +3072,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -2987,6 +3099,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3013,6 +3126,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3039,6 +3153,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3071,6 +3186,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3097,6 +3213,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3123,6 +3240,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3149,6 +3267,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3175,6 +3294,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3201,6 +3321,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3227,6 +3348,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3253,6 +3375,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3279,6 +3402,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3305,6 +3429,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3331,6 +3456,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3357,6 +3483,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3383,6 +3510,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3409,6 +3537,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3435,6 +3564,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3461,6 +3591,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3487,6 +3618,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3513,6 +3645,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3539,6 +3672,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3565,6 +3699,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3591,6 +3726,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3617,6 +3753,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3643,6 +3780,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3669,6 +3807,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3701,6 +3840,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3727,6 +3867,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3753,6 +3894,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3779,6 +3921,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3805,6 +3948,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3831,6 +3975,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3857,6 +4002,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3883,6 +4029,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3909,6 +4056,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3935,6 +4083,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3961,6 +4110,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -3993,6 +4143,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4019,6 +4170,7 @@
      "link_kalici": true
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4045,6 +4197,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4071,6 +4224,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4097,6 +4251,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4123,6 +4278,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4149,6 +4305,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4175,6 +4332,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   },
   {
@@ -4201,6 +4359,7 @@
      "link_kalici": false
     }
    ],
+   "kurum_duyurusu": false,
    "ilk_gorulme": null
   }
  ],
