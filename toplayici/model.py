@@ -28,6 +28,8 @@ class Ilan:
     # False: link ilanın kendisine değil kaynağın ana sayfasına gider
     # (kamuilan'ın ilan linkleri oturuma bağlı, sonradan açılmıyor).
     link_kalici: bool = True
+    # "" herkes; "engelli" yalnız engelliler; "eski_hukumlu" yalnız eski hükümlü/TMY.
+    kisitlama: str = ""
 
     @property
     def anahtar(self) -> str:
