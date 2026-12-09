@@ -101,3 +101,8 @@ def test_ayni_kaynak_icinde_birlesmez_ve_tur_eklenir():
                      _i(ISKUR, "2", "A", "Temizlik Görevlisi")])
     assert len(out) == 2
     assert all(r["tur"] == "isci" for r in out)
+
+
+def test_kaynaklarda_anahtar_var():
+    out = birlestir([_i(ISKUR, "7", "A", "Temizlik Görevlisi")])
+    assert out[0]["kaynaklar"][0]["anahtar"] == "iskur:7"

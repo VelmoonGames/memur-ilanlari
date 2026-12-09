@@ -66,7 +66,8 @@ def _kayit(grup: list[Ilan]) -> dict:
                 d[alan] = deger
     d["id"] = ana.anahtar
     d["tur"] = next((t for t in map(tur_bul, grup) if t != "diger"), "diger")
-    d["kaynaklar"] = [{"kaynak": i.kaynak, "link": i.link, "link_kalici": i.link_kalici}
+    d["kaynaklar"] = [{"kaynak": i.kaynak, "anahtar": i.anahtar, "link": i.link,
+                       "link_kalici": i.link_kalici}
                       for i in grup]
     return d
 
