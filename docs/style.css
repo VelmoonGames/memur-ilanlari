@@ -1,0 +1,125 @@
+:root {
+  --zemin: #f5f6f8;
+  --kart: #ffffff;
+  --yazi: #1d2330;
+  --soluk: #5d6575;
+  --cizgi: #dfe3ea;
+  --ana: #1f5fbf;
+  --ana-koyu: #174a95;
+  --yesil: #1e7a46;
+  --kirmizi: #b42318;
+  --turuncu: #b54708;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--zemin);
+  color: var(--yazi);
+}
+
+header, .filtreler, main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header { padding-top: 24px; }
+h1 { margin: 0 0 4px; font-size: 1.6rem; }
+.alt { margin: 0 0 12px; color: var(--soluk); }
+
+.durum p { margin: 4px 0; }
+.kaynak-durum { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.kaynak-durum li { font-size: .85rem; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--cizgi); background: var(--kart); }
+.kaynak-durum .ok::before { content: "✓ "; color: var(--yesil); }
+.kaynak-durum .hata { border-color: var(--kirmizi); color: var(--kirmizi); }
+.kaynak-durum .yok { color: var(--soluk); }
+.uyari { color: var(--kirmizi); font-weight: 600; }
+
+.not {
+  background: #fff8e6;
+  border: 1px solid #f2d38a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 12px 0 16px;
+  font-size: .95rem;
+}
+
+.filtreler {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--zemin);
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+#q {
+  width: 100%;
+  font-size: 1.05rem;
+  padding: 10px 12px;
+  border: 1px solid var(--cizgi);
+  border-radius: 8px;
+}
+#q:focus, select:focus, button:focus-visible, .dugme:focus-visible { outline: 2px solid var(--ana); outline-offset: 1px; }
+
+.satir { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-top: 8px; }
+.satir label { display: flex; gap: 6px; align-items: center; font-size: .95rem; }
+select { font-size: .95rem; padding: 6px 8px; border: 1px solid var(--cizgi); border-radius: 6px; background: var(--kart); }
+
+fieldset { border: 0; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+legend { float: left; margin-right: 10px; font-size: .95rem; }
+.secim { font-size: .95rem; display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; cursor: pointer; }
+.ipucu { margin: 6px 0 0; font-size: .8rem; color: var(--soluk); }
+.sayac { font-weight: 600; }
+button { font-size: .9rem; padding: 6px 12px; border: 1px solid var(--cizgi); border-radius: 6px; background: var(--kart); cursor: pointer; }
+
+main { padding-top: 12px; padding-bottom: 48px; display: grid; gap: 12px; }
+
+.kart {
+  background: var(--kart);
+  border: 1px solid var(--cizgi);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.kart h3 { margin: 6px 0 2px; font-size: 1rem; }
+.kart p { margin: 4px 0; }
+.baslik { font-size: 1.05rem; }
+.tarih.acil { color: var(--turuncu); }
+.tarih.bilinmiyor { color: var(--kirmizi); }
+.detay { color: var(--soluk); font-size: .9rem; }
+
+.etiketler { display: flex; flex-wrap: wrap; gap: 6px; }
+.etiket { font-size: .75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: #eef1f6; color: var(--soluk); }
+.etiket.yeni { background: #e3f4ea; color: var(--yesil); }
+.etiket.kisit { background: #fde8e6; color: var(--kirmizi); }
+.etiket.tur-memur { background: #e6eefb; color: var(--ana-koyu); }
+
+.linkler { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-top: 10px; }
+.link { display: flex; flex-direction: column; gap: 2px; max-width: 360px; }
+.link small { color: var(--soluk); font-size: .78rem; }
+.dugme {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--ana);
+  color: #fff;
+  text-decoration: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: .92rem;
+}
+.dugme:hover { background: var(--ana-koyu); }
+
+.bos { text-align: center; color: var(--soluk); padding: 32px 0; }
+
+@media (max-width: 560px) {
+  h1 { font-size: 1.35rem; }
+  .filtreler { position: static; }
+  .satir label { width: 100%; justify-content: space-between; }
+  .satir select { flex: 1; }
+}

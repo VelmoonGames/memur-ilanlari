@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamu Personel İlanları</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Kamu Personel İlanları</h1>
+  <p class="alt">Kariyer Kapısı, kamuilan ve İŞKUR kamu ilanları tek listede. Saatte bir güncellenir.</p>
+  <div id="durum" class="durum"></div>
+  <p class="not"><strong>Bu sayfa resmi değildir.</strong> Başvurmadan önce ilanın asıl sayfasını mutlaka okuyun; şartlar ve tarihler orada yazar.</p>
+</header>
+
+<section class="filtreler" aria-label="Filtreler">
+  <input id="q" type="search" placeholder="Ara: kurum, unvan, şehir… (ör. zabıta, ankara, avukat)" autocomplete="off">
+  <div class="satir">
+    <label>Şehir
+      <select id="sehir"><option value="">Tümü</option></select>
+    </label>
+    <label>Kaynak
+      <select id="kaynak"><option value="">Tümü</option></select>
+    </label>
+  </div>
+  <fieldset id="turler"><legend>Tür</legend></fieldset>
+  <label class="secim"><input id="kisitli" type="checkbox"> Yalnız engelli / eski hükümlü adaylara açık ilanları da göster</label>
+  <p class="ipucu">Şehir seçiliyken, bakanlık gibi şehri belirtilmeyen ilanlar görünmez; onları arama kutusuyla bulun. Süresi geçen ilanlar gösterilmez.</p>
+  <div class="satir">
+    <span id="sayac" class="sayac">Yükleniyor…</span>
+    <button id="temizle" type="button">Filtreleri temizle</button>
+  </div>
+</section>
+
+<main id="liste"></main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
