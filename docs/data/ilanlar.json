@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-09T17:11:45+03:00",
+ "guncelleme": "2026-12-09T17:13:10+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-09T17:11:45+03:00",
-   "adet": 31,
+   "son_basari": "2026-12-09T17:13:10+03:00",
+   "adet": 30,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-09T17:11:45+03:00",
+   "son_basari": "2026-12-09T17:13:10+03:00",
    "adet": 112,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-09T17:11:45+03:00",
+   "son_basari": "2026-12-09T17:13:10+03:00",
    "adet": 25,
    "hata": null
   }
@@ -4202,32 +4202,6 @@
     }
    ],
    "ilk_gorulme": null
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "9d784f37-317c-4daf-82c0-bbc483288d9f",
-   "kurum": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
-   "baslik": "YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-   "sehir": null,
-   "baslangic": "2026-12-01",
-   "bitis": "2027-05-14",
-   "tarih_ham": "2027-05-14T23:59:00",
-   "adet": null,
-   "kategori_ham": "Yurt Dışı Eğitim İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:9d784f37-317c-4daf-82c0-bbc483288d9f",
-   "tur": "diger",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:9d784f37-317c-4daf-82c0-bbc483288d9f",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-     "link_kalici": true
-    }
-   ],
-   "ilk_gorulme": null
   }
  ],
  "ham": {
@@ -4679,21 +4653,6 @@
     "tarih_ham": "2027-01-11T23:59:00",
     "adet": null,
     "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
-    "kaynak_id": "9d784f37-317c-4daf-82c0-bbc483288d9f",
-    "kurum": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
-    "baslik": "YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f",
-    "sehir": null,
-    "baslangic": "2026-12-01",
-    "bitis": "2027-05-14",
-    "tarih_ham": "2027-05-14T23:59:00",
-    "adet": null,
-    "kategori_ham": "Yurt Dışı Eğitim İlanları",
     "link_kalici": true,
     "kisitlama": ""
    }
@@ -6789,7 +6748,6 @@
   "kariyerkapisi:6e7b7a06-3751-4f66-9b99-23fc9c452aa6": null,
   "kariyerkapisi:1db8aa27-5562-4aba-9392-d02382e84c8f": null,
   "kariyerkapisi:7022fcd3-a485-44ee-ab68-bb56896925a1": null,
-  "kariyerkapisi:9d784f37-317c-4daf-82c0-bbc483288d9f": null,
   "kamuilan:55984f9fb4ac": null,
   "kamuilan:814c94863991": null,
   "kamuilan:c264bab52225": null,
