@@ -58,7 +58,7 @@
 - Produces:
   - `tr_tarih(metin: str, bugun: date) -> date | None` — "09.12.2026", "9 Aralık 2026", "09 Aralık 2026 Çarşamba", "23 Aralık" (yılsız) biçimlerini okur; okuyamazsa None.
   - `tr_aralik(metin: str, bugun: date) -> tuple[date | None, date | None]` — "9 Aralık - 23 Aralık" gibi.
-- Yılsız kural: yıl = bugünün yılı; bu tarih bugünden 60 günden fazla gerideyse yıl +1. Aralıkta bitiş < başlangıç ise bitiş yılı +1.
+- Yılsız kural: yıl, tarihi bugüne en yakın yapan yıl (önceki/bu/sonraki). Aralıkta bitiş < başlangıç ise bitiş yılı +1.
 
 - [ ] **Step 1: Testler:**
   - `tr_tarih("09.12.2026", d(2026,12,9)) == d(2026,12,9)`
