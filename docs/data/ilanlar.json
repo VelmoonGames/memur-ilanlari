@@ -1,22 +1,22 @@
 {
- "guncelleme": "2026-12-10T03:11:46+03:00",
+ "guncelleme": "2026-12-10T14:11:47+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-10T03:11:46+03:00",
-   "adet": 31,
+   "son_basari": "2026-12-10T14:11:47+03:00",
+   "adet": 33,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-10T03:11:46+03:00",
-   "adet": 112,
+   "son_basari": "2026-12-10T14:11:47+03:00",
+   "adet": 116,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-10T03:11:46+03:00",
-   "adet": 25,
+   "son_basari": "2026-12-10T14:11:47+03:00",
+   "adet": 26,
    "hata": null
   }
  },
@@ -1357,6 +1357,33 @@
    "ilk_gorulme": null
   },
   {
+   "kaynak": "iskur",
+   "kaynak_id": "00009931527",
+   "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
+   "baslik": "Şoför-Yük Taşıma",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931527",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2026-12-14",
+   "tarih_ham": "14.12.2026",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İlçe Geneli Başvuru (AĞRI / ELEŞKİRT)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009931527",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009931527",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931527",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "c29ff705131c",
    "kurum": "KONYA TEKNİK ÜNİVERSİTESİ",
@@ -2013,7 +2040,7 @@
      "link_kalici": false
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -3348,7 +3375,7 @@
      "link_kalici": false
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "ilk_gorulme": null
   },
   {
@@ -3620,6 +3647,33 @@
    ],
    "kurum_duyurusu": false,
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "5d0167ec7981",
+   "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+   "baslik": "İPTAL İLANI",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-10",
+   "bitis": "2026-12-24",
+   "tarih_ham": "10 Aralık - 24 Aralık",
+   "adet": null,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:5d0167ec7981",
+   "tur": "duyuru",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:5d0167ec7981",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -3898,6 +3952,114 @@
    "ilk_gorulme": null
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+   "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+   "sehir": null,
+   "baslangic": "2026-12-09",
+   "bitis": "2026-12-29",
+   "tarih_ham": "2026-12-29T23:30:00",
+   "adet": null,
+   "kategori_ham": "Askeri Personel İlanları,",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595",
+     "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+   "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
+   "sehir": null,
+   "baslangic": "2026-12-09",
+   "bitis": "2026-12-29",
+   "tarih_ham": "2026-12-29T23:30:00",
+   "adet": null,
+   "kategori_ham": "Askeri Personel İlanları,",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+   "tur": "diger",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+     "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "b70d13336044",
+   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-09",
+   "bitis": "2026-12-29",
+   "tarih_ham": "9 Aralık - 29 Aralık",
+   "adet": null,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:b70d13336044",
+   "tur": "diger",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:b70d13336044",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "c3496c4a3c2f",
+   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-09",
+   "bitis": "2026-12-29",
+   "tarih_ham": "9 Aralık - 29 Aralık",
+   "adet": null,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:c3496c4a3c2f",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:c3496c4a3c2f",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "cd76545f9a4e",
    "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -3923,6 +4085,33 @@
    ],
    "kurum_duyurusu": false,
    "ilk_gorulme": null
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "0f4714c559ea",
+   "kurum": "NÜKLEER DÜZENLEME KURUMU",
+   "baslik": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-21",
+   "bitis": "2026-12-31",
+   "tarih_ham": "21 Aralık - 31 Aralık",
+   "adet": 7,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:0f4714c559ea",
+   "tur": "diger",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:0f4714c559ea",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
    "kaynak": "kariyerkapisi",
@@ -4799,6 +4988,36 @@
    },
    {
     "kaynak": "kariyerkapisi",
+    "kaynak_id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+    "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+    "sehir": null,
+    "baslangic": "2026-12-09",
+    "bitis": "2026-12-29",
+    "tarih_ham": "2026-12-29T23:30:00",
+    "adet": null,
+    "kategori_ham": "Askeri Personel İlanları,",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+    "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
+    "sehir": null,
+    "baslangic": "2026-12-09",
+    "bitis": "2026-12-29",
+    "tarih_ham": "2026-12-29T23:30:00",
+    "adet": null,
+    "kategori_ham": "Askeri Personel İlanları,",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
     "kaynak_id": "0c36199b-a675-4ed5-b418-7df9decea6fa",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "baslik": "TARIM VE ORMAN UZMAN YARDIMCILIĞI YARIŞMA SINAV İLANI",
@@ -4876,6 +5095,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "0f4714c559ea",
+    "kurum": "NÜKLEER DÜZENLEME KURUMU",
+    "baslik": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2026-12-31",
+    "tarih_ham": "21 Aralık - 31 Aralık",
+    "adet": 7,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "55984f9fb4ac",
     "kurum": "MUNZUR ÜNİVERSİTESİ",
     "baslik": "10 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -4885,6 +5119,36 @@
     "bitis": "2026-12-23",
     "tarih_ham": "9 Aralık - 23 Aralık",
     "adet": 10,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "b70d13336044",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-09",
+    "bitis": "2026-12-29",
+    "tarih_ham": "9 Aralık - 29 Aralık",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "c3496c4a3c2f",
+    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-09",
+    "bitis": "2026-12-29",
+    "tarih_ham": "9 Aralık - 29 Aralık",
+    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -5476,6 +5740,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "5d0167ec7981",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-10",
+    "bitis": "2026-12-24",
+    "tarih_ham": "10 Aralık - 24 Aralık",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "5b55f376fe0d",
     "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
     "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
@@ -5881,21 +6160,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "797a1b4d1571",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-03",
-    "bitis": "2026-12-17",
-    "tarih_ham": "3 Aralık - 17 Aralık",
-    "adet": 7,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "00ca806fbe81",
     "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
     "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
@@ -5920,6 +6184,21 @@
     "bitis": "2026-12-17",
     "tarih_ham": "3 Aralık - 17 Aralık",
     "adet": 3,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "797a1b4d1571",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-03",
+    "bitis": "2026-12-17",
+    "tarih_ham": "3 Aralık - 17 Aralık",
+    "adet": 7,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -6543,6 +6822,21 @@
   "iskur": [
    {
     "kaynak": "iskur",
+    "kaynak_id": "00009931527",
+    "kurum": "ELEŞKİRT BELEDİYE BAŞKANLIĞI",
+    "baslik": "Şoför-Yük Taşıma",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931527",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2026-12-14",
+    "tarih_ham": "14.12.2026",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İlçe Geneli Başvuru (AĞRI / ELEŞKİRT)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
     "kaynak_id": "00009931228",
     "kurum": "BURDUR İL SAĞLIK MÜDÜRLÜĞÜ DÖNER SERMAYE İŞLETMESİ",
     "baslik": "Temizlik Görevlisi",
@@ -6946,12 +7240,17 @@
   "kariyerkapisi:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c": null,
   "kariyerkapisi:0e649e12-a1b8-4d2f-a855-540f983ac98e": null,
   "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69": "2026-12-10T00:11:46+03:00",
+  "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595": "2026-12-10T14:11:47+03:00",
+  "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650": "2026-12-10T14:11:47+03:00",
   "kariyerkapisi:0c36199b-a675-4ed5-b418-7df9decea6fa": null,
   "kariyerkapisi:6e7b7a06-3751-4f66-9b99-23fc9c452aa6": null,
   "kariyerkapisi:1db8aa27-5562-4aba-9392-d02382e84c8f": null,
   "kariyerkapisi:7022fcd3-a485-44ee-ab68-bb56896925a1": null,
   "kamuilan:66ae4973c41c": "2026-12-10T00:11:46+03:00",
+  "kamuilan:0f4714c559ea": "2026-12-10T14:11:47+03:00",
   "kamuilan:55984f9fb4ac": null,
+  "kamuilan:b70d13336044": "2026-12-10T14:11:47+03:00",
+  "kamuilan:c3496c4a3c2f": "2026-12-10T14:11:47+03:00",
   "kamuilan:814c94863991": null,
   "kamuilan:c264bab52225": null,
   "kamuilan:0bba898e5465": null,
@@ -6991,6 +7290,7 @@
   "kamuilan:dad5bb1ba54c": "2026-12-10T00:11:46+03:00",
   "kamuilan:89f97ac8fe91": "2026-12-10T00:11:46+03:00",
   "kamuilan:81ae0c48f9c0": "2026-12-10T00:11:46+03:00",
+  "kamuilan:5d0167ec7981": "2026-12-10T14:11:47+03:00",
   "kamuilan:5b55f376fe0d": null,
   "kamuilan:5657f2b5e4fe": null,
   "kamuilan:5338a603ba03": null,
@@ -7018,9 +7318,9 @@
   "kamuilan:0c250bf4c2f0": null,
   "kamuilan:161fdfe4ac07": null,
   "kamuilan:b31b11ac027b": null,
-  "kamuilan:797a1b4d1571": null,
   "kamuilan:00ca806fbe81": null,
   "kamuilan:976612c46c0d": null,
+  "kamuilan:797a1b4d1571": null,
   "kamuilan:98453cf84808": null,
   "kamuilan:11e4201ae6b2": null,
   "kamuilan:8630ab1ed5c7": null,
@@ -7062,6 +7362,7 @@
   "kamuilan:b2f297e9e5e7": null,
   "kamuilan:269af929d01c": null,
   "kamuilan:82b3c74a70a9": null,
+  "iskur:00009931527": "2026-12-10T14:11:47+03:00",
   "iskur:00009931228": null,
   "iskur:00009924360": null,
   "iskur:00009924450": null,
