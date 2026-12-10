@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-10T16:11:46+03:00",
+ "guncelleme": "2026-12-10T17:11:46+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-10T16:11:46+03:00",
+   "son_basari": "2026-12-10T17:11:46+03:00",
    "adet": 33,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-10T16:11:46+03:00",
+   "son_basari": "2026-12-10T17:11:46+03:00",
    "adet": 116,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-10T16:11:46+03:00",
+   "son_basari": "2026-12-10T17:11:46+03:00",
    "adet": 26,
    "hata": null
   }
