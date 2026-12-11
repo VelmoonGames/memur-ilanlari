@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-11T15:11:48+03:00",
+ "guncelleme": "2026-12-11T16:11:46+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-11T15:11:48+03:00",
-   "adet": 37,
+   "son_basari": "2026-12-11T16:11:46+03:00",
+   "adet": 36,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-11T15:11:48+03:00",
+   "son_basari": "2026-12-11T16:11:46+03:00",
    "adet": 116,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-11T15:11:48+03:00",
+   "son_basari": "2026-12-11T16:11:46+03:00",
    "adet": 66,
    "hata": null
   }
@@ -799,33 +799,6 @@
      "anahtar": "kamuilan:5cdb513c414e",
      "link": "https://kamuilan.sbb.gov.tr/",
      "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "ilk_gorulme": null
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "667b7787-181b-4063-af99-0f8f07ba1293",
-   "kurum": "İÇİŞLERİ BAKANLIĞI",
-   "baslik": "2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
-   "link": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu",
-   "sehir": null,
-   "baslangic": "2026-11-23",
-   "bitis": "2026-12-11",
-   "tarih_ham": "2026-12-11T16:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:667b7787-181b-4063-af99-0f8f07ba1293",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:667b7787-181b-4063-af99-0f8f07ba1293",
-     "link": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu",
-     "link_kalici": true
     }
    ],
    "kurum_duyurusu": false,
@@ -5792,21 +5765,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "667b7787-181b-4063-af99-0f8f07ba1293",
-    "kurum": "İÇİŞLERİ BAKANLIĞI",
-    "baslik": "2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
-    "link": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu",
-    "sehir": null,
-    "baslangic": "2026-11-23",
-    "bitis": "2026-12-11",
-    "tarih_ham": "2026-12-11T16:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "5f3773b0-4c3d-403d-9194-f5878d185959",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
@@ -9082,7 +9040,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:667b7787-181b-4063-af99-0f8f07ba1293": null,
   "kariyerkapisi:5f3773b0-4c3d-403d-9194-f5878d185959": null,
   "kariyerkapisi:20b04c08-a1a3-4c86-93e3-f6876db3a74f": null,
   "kariyerkapisi:501d5938-7861-4c13-85d7-08c4109e5ed3": null,
