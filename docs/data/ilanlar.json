@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-11T16:11:46+03:00",
+ "guncelleme": "2026-12-11T17:11:46+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-11T16:11:46+03:00",
-   "adet": 36,
+   "son_basari": "2026-12-11T17:11:46+03:00",
+   "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-11T16:11:46+03:00",
-   "adet": 116,
+   "son_basari": "2026-12-11T17:11:46+03:00",
+   "adet": 117,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-11T16:11:46+03:00",
+   "son_basari": "2026-12-11T17:11:46+03:00",
    "adet": 66,
    "hata": null
   }
@@ -3826,6 +3826,60 @@
    "ilk_gorulme": null
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "43ffacf3-c573-4469-8108-08b63a69ae6d",
+   "kurum": "TARIM VE ORMAN BAKANLIĞI",
+   "baslik": "128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+   "sehir": null,
+   "baslangic": "2026-12-14",
+   "bitis": "2026-12-20",
+   "tarih_ham": "2026-12-20T23:59:00",
+   "adet": null,
+   "kategori_ham": "Sözleşmeli Personel İlanları",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:43ffacf3-c573-4469-8108-08b63a69ae6d",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:43ffacf3-c573-4469-8108-08b63a69ae6d",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-11T17:11:46+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "9cf48ec74c84",
+   "kurum": "TARIM VE ORMAN BAKANLIĞI",
+   "baslik": "128 SÖZLEŞMELİ PERSONEL ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-14",
+   "bitis": "2026-12-20",
+   "tarih_ham": "14 Aralık - 20 Aralık",
+   "adet": 128,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:9cf48ec74c84",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:9cf48ec74c84",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "ilk_gorulme": "2026-12-11T17:11:46+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "b331b98d2dbc",
    "kurum": "AKDENİZ ÜNİVERSİTESİ",
@@ -5975,6 +6029,21 @@
    },
    {
     "kaynak": "kariyerkapisi",
+    "kaynak_id": "43ffacf3-c573-4469-8108-08b63a69ae6d",
+    "kurum": "TARIM VE ORMAN BAKANLIĞI",
+    "baslik": "128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+    "sehir": null,
+    "baslangic": "2026-12-14",
+    "bitis": "2026-12-20",
+    "tarih_ham": "2026-12-20T23:59:00",
+    "adet": null,
+    "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
     "kaynak_id": "f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
     "kurum": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
     "baslik": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
@@ -6305,6 +6374,21 @@
    }
   ],
   "kamuilan": [
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "9cf48ec74c84",
+    "kurum": "TARIM VE ORMAN BAKANLIĞI",
+    "baslik": "128 SÖZLEŞMELİ PERSONEL ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-14",
+    "bitis": "2026-12-20",
+    "tarih_ham": "14 Aralık - 20 Aralık",
+    "adet": 128,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
    {
     "kaynak": "kamuilan",
     "kaynak_id": "cc5af6caa82a",
@@ -6952,6 +7036,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "5d0167ec7981",
+    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-10",
+    "bitis": "2026-12-24",
+    "tarih_ham": "10 Aralık - 24 Aralık",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "89f97ac8fe91",
     "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ",
     "baslik": "16 ÖĞRETİM ÜYESİ ALACAK",
@@ -6976,21 +7075,6 @@
     "bitis": "2026-12-24",
     "tarih_ham": "10 Aralık - 24 Aralık",
     "adet": 3,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "5d0167ec7981",
-    "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-10",
-    "bitis": "2026-12-24",
-    "tarih_ham": "10 Aralık - 24 Aralık",
-    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -7102,21 +7186,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "06d0b512a00f",
-    "kurum": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-    "baslik": "ÖĞRETİM ÜYESİ İPTAL İLANI",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-08",
-    "bitis": "2026-12-14",
-    "tarih_ham": "8 Aralık - 14 Aralık",
-    "adet": null,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "8a9a31083259",
     "kurum": "BOZKÖY BELEDİYE BAŞKANLIĞI",
     "baslik": "1 ZABITA MEMURU ALACAK",
@@ -7126,6 +7195,21 @@
     "bitis": "2027-01-20",
     "tarih_ham": "18 Ocak - 20 Ocak",
     "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "06d0b512a00f",
+    "kurum": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ İPTAL İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-08",
+    "bitis": "2026-12-14",
+    "tarih_ham": "8 Aralık - 14 Aralık",
+    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -7582,21 +7666,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "77aaa6bb838a",
-    "kurum": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-12-14",
-    "tarih_ham": "30 Kasım - 14 Aralık",
-    "adet": 1,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "c29ff705131c",
     "kurum": "KONYA TEKNİK ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
@@ -7651,6 +7720,21 @@
     "bitis": "2026-12-14",
     "tarih_ham": "30 Kasım - 14 Aralık",
     "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "77aaa6bb838a",
+    "kurum": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-11-30",
+    "bitis": "2026-12-14",
+    "tarih_ham": "30 Kasım - 14 Aralık",
+    "adet": 1,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -9054,6 +9138,7 @@
   "kariyerkapisi:6a34cb10-0ac0-41e0-a094-3ec83e29a644": null,
   "kariyerkapisi:9e1c1ab0-0c95-417a-989a-6a18168c1f8a": null,
   "kariyerkapisi:a3e4111c-40ee-4316-a6a6-21435e3ac024": null,
+  "kariyerkapisi:43ffacf3-c573-4469-8108-08b63a69ae6d": "2026-12-11T17:11:46+03:00",
   "kariyerkapisi:f175acc7-8a3a-4916-8ecf-d26c5189ebe1": null,
   "kariyerkapisi:41353f9d-7dda-4b65-b2ba-de6bf8e72f54": null,
   "kariyerkapisi:5fb0c697-781e-4ea8-befb-3f041d6b9385": null,
@@ -9076,6 +9161,7 @@
   "kariyerkapisi:1db8aa27-5562-4aba-9392-d02382e84c8f": null,
   "kariyerkapisi:28d3c018-8533-4786-914c-4566328ad160": "2026-12-11T14:45:55+03:00",
   "kariyerkapisi:7022fcd3-a485-44ee-ab68-bb56896925a1": null,
+  "kamuilan:9cf48ec74c84": "2026-12-11T17:11:46+03:00",
   "kamuilan:cc5af6caa82a": "2026-12-11T14:45:55+03:00",
   "kamuilan:aa6def8346d8": "2026-12-11T14:45:55+03:00",
   "kamuilan:0804d20bf683": "2026-12-11T14:45:55+03:00",
@@ -9119,9 +9205,9 @@
   "kamuilan:4b4440fbff6f": null,
   "kamuilan:ff831ea4cbcd": "2026-12-11T14:45:55+03:00",
   "kamuilan:43ca5ac0ce25": "2026-12-11T14:45:55+03:00",
+  "kamuilan:5d0167ec7981": "2026-12-10T14:11:47+03:00",
   "kamuilan:89f97ac8fe91": "2026-12-10T00:11:46+03:00",
   "kamuilan:81ae0c48f9c0": "2026-12-10T00:11:46+03:00",
-  "kamuilan:5d0167ec7981": "2026-12-10T14:11:47+03:00",
   "kamuilan:8368390172bd": "2026-12-10T00:11:46+03:00",
   "kamuilan:8a5d7e60f9cb": "2026-12-10T00:11:46+03:00",
   "kamuilan:04142bebf3ff": "2026-12-10T00:11:46+03:00",
@@ -9129,8 +9215,8 @@
   "kamuilan:5657f2b5e4fe": null,
   "kamuilan:5338a603ba03": null,
   "kamuilan:5b55f376fe0d": null,
-  "kamuilan:06d0b512a00f": null,
   "kamuilan:8a9a31083259": null,
+  "kamuilan:06d0b512a00f": null,
   "kamuilan:3975e09c7253": null,
   "kamuilan:d647a94119bf": null,
   "kamuilan:2098af6b5fd2": null,
@@ -9161,11 +9247,11 @@
   "kamuilan:8630ab1ed5c7": null,
   "kamuilan:d8549fce50f9": null,
   "kamuilan:b1ac741bb37f": null,
-  "kamuilan:77aaa6bb838a": null,
   "kamuilan:c29ff705131c": null,
   "kamuilan:792c8c57fe25": null,
   "kamuilan:14830c510e6e": null,
   "kamuilan:db9ad79a43c5": null,
+  "kamuilan:77aaa6bb838a": null,
   "kamuilan:19dae9206a84": null,
   "kamuilan:3ea456d6c785": null,
   "kamuilan:a10dc6e20c0d": null,
