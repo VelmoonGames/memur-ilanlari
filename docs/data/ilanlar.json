@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-21T13:30:51+03:00",
+ "guncelleme": "2026-12-21T13:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-21T13:30:51+03:00",
+   "son_basari": "2026-12-21T13:33:34+03:00",
    "adet": 56,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-21T13:30:51+03:00",
+   "son_basari": "2026-12-21T13:33:34+03:00",
    "adet": 123,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-21T13:30:51+03:00",
+   "son_basari": "2026-12-21T13:33:34+03:00",
    "adet": 120,
    "hata": null
   }
@@ -26,7 +26,7 @@
    "kaynak_id": "00009940114",
    "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
    "baslik": "Muhasebeci",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940114",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d",
    "sehir": "AĞRI",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -41,7 +41,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009940114",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940114",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -53,7 +53,7 @@
    "kaynak_id": "00009940144",
    "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
    "baslik": "Sıhhi Tesisatçı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940144",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d",
    "sehir": "AĞRI",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -68,7 +68,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009940144",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940144",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -80,7 +80,7 @@
    "kaynak_id": "00009940155",
    "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
    "baslik": "Aşçı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940155",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d",
    "sehir": "AĞRI",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -95,7 +95,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009940155",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940155",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -464,7 +464,7 @@
    "kaynak_id": "00009933076",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933076",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -479,7 +479,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933076",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933076",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -491,7 +491,7 @@
    "kaynak_id": "00009933086",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933086",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d",
    "sehir": "ADIYAMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -506,7 +506,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933086",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933086",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -518,7 +518,7 @@
    "kaynak_id": "00009933088",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933088",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -533,7 +533,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933088",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933088",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -545,7 +545,7 @@
    "kaynak_id": "00009933092",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933092",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -560,7 +560,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933092",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933092",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -572,7 +572,7 @@
    "kaynak_id": "00009933094",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933094",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -587,7 +587,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933094",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933094",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -599,7 +599,7 @@
    "kaynak_id": "00009933101",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Petrol ve Doğal Gaz Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933101",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -614,7 +614,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933101",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933101",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -626,7 +626,7 @@
    "kaynak_id": "00009933106",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Makine Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933106",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -641,7 +641,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933106",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933106",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -653,7 +653,7 @@
    "kaynak_id": "00009933154",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Avukat",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933154",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -668,7 +668,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933154",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933154",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -680,7 +680,7 @@
    "kaynak_id": "00009933159",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Avukat",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933159",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -695,7 +695,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933159",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933159",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -707,7 +707,7 @@
    "kaynak_id": "00009933163",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Uzman Yardımcısı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933163",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -722,7 +722,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933163",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933163",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -734,7 +734,7 @@
    "kaynak_id": "00009933164",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Bilgisayar Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933164",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -749,7 +749,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933164",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933164",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -761,7 +761,7 @@
    "kaynak_id": "00009933167",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Bilgisayar Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933167",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2oA10kDhIMp%2f3ttSSSX%2fEA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -776,7 +776,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933167",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933167",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2oA10kDhIMp%2f3ttSSSX%2fEA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -788,7 +788,7 @@
    "kaynak_id": "00009933172",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Bilgisayar Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933172",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c7i2xjwIsZOVV1TP%2fReg0w%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -803,7 +803,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933172",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933172",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c7i2xjwIsZOVV1TP%2fReg0w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -815,7 +815,7 @@
    "kaynak_id": "00009933174",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Uzman Yardımcısı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933174",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RNefmzFCuqx29GURBT3YwA%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -830,7 +830,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933174",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933174",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RNefmzFCuqx29GURBT3YwA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -842,7 +842,7 @@
    "kaynak_id": "00009933182",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933182",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c4q1WE0Om%2btD8NG0PtGRXg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -857,7 +857,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933182",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933182",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c4q1WE0Om%2btD8NG0PtGRXg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -869,7 +869,7 @@
    "kaynak_id": "00009933184",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Uzman Yardımcısı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933184",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cq%2bMWh6GQ0GxXYQIYh%2fSsA%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -884,7 +884,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933184",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933184",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cq%2bMWh6GQ0GxXYQIYh%2fSsA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -896,7 +896,7 @@
    "kaynak_id": "00009933204",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Memuru (Genel)",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933204",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zoQj4s%2bO5kDPBeSBOMH4tw%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -911,7 +911,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933204",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933204",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zoQj4s%2bO5kDPBeSBOMH4tw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -923,7 +923,7 @@
    "kaynak_id": "00009933220",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Endüstri Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933220",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0EcAagYcP9ugskf3YfxIAg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -938,7 +938,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933220",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933220",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0EcAagYcP9ugskf3YfxIAg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -950,7 +950,7 @@
    "kaynak_id": "00009933224",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Endüstri Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933224",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YNXspNY0fnmaLR8dpLsvSQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -965,7 +965,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933224",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933224",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YNXspNY0fnmaLR8dpLsvSQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -977,7 +977,7 @@
    "kaynak_id": "00009933239",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Endüstri Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933239",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e49HryU5GLIVPEbWO02tPQ%3d%3d",
    "sehir": "ADIYAMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -992,7 +992,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933239",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933239",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e49HryU5GLIVPEbWO02tPQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1004,7 +1004,7 @@
    "kaynak_id": "00009933252",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Elektrik-Elektronik Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933252",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=G%2bZMI7wcEm%2boXKg%2bQqpAIQ%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1019,7 +1019,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933252",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933252",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=G%2bZMI7wcEm%2boXKg%2bQqpAIQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1031,7 +1031,7 @@
    "kaynak_id": "00009933279",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Elektrik-Elektronik Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933279",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6eBNF4dVkREBvbzp0Vcb8Q%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1046,7 +1046,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933279",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933279",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6eBNF4dVkREBvbzp0Vcb8Q%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1058,7 +1058,7 @@
    "kaynak_id": "00009933284",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Elektrik-Elektronik Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933284",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DxXa44i5pdDqqgmQVywSWA%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1073,7 +1073,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933284",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933284",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DxXa44i5pdDqqgmQVywSWA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1085,7 +1085,7 @@
    "kaynak_id": "00009933293",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Avukat",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933293",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aNG4O%2fnBOtD%2f53hDfraOmg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1100,7 +1100,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933293",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933293",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aNG4O%2fnBOtD%2f53hDfraOmg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1112,7 +1112,7 @@
    "kaynak_id": "00009933307",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933307",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F4et0OxyFPp7vIL8nytvNw%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1127,7 +1127,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933307",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933307",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F4et0OxyFPp7vIL8nytvNw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1139,7 +1139,7 @@
    "kaynak_id": "00009933322",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Uzman Yardımcısı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933322",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3iS87Oot84V3E7DRKEZNDQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1154,7 +1154,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933322",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933322",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3iS87Oot84V3E7DRKEZNDQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1166,7 +1166,7 @@
    "kaynak_id": "00009933335",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Bilgisayar Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933335",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R6Z0FR9erFVp5a99LTAJzg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1181,7 +1181,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933335",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933335",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R6Z0FR9erFVp5a99LTAJzg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1193,7 +1193,7 @@
    "kaynak_id": "00009933340",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Bilgisayar Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933340",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hMnNEZlHUdXXX25%2fK%2b1ESQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1208,7 +1208,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933340",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933340",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hMnNEZlHUdXXX25%2fK%2b1ESQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1220,7 +1220,7 @@
    "kaynak_id": "00009933348",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Uzman Yardımcısı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933348",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wUU35pSYOPFOW2qzS49OSg%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1235,7 +1235,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933348",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933348",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wUU35pSYOPFOW2qzS49OSg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1247,7 +1247,7 @@
    "kaynak_id": "00009933352",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Çevre Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933352",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hKrH94BF10InshNxNB8XqQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1262,7 +1262,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933352",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933352",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hKrH94BF10InshNxNB8XqQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1274,7 +1274,7 @@
    "kaynak_id": "00009933358",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Memuru (Genel)",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933358",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=dL%2bX9gcmBTnnE%2bxEFAXx%2fQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1289,7 +1289,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933358",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933358",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=dL%2bX9gcmBTnnE%2bxEFAXx%2fQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1301,7 +1301,7 @@
    "kaynak_id": "00009933359",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Çevre Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933359",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YX8PyLE2Wm27MJdJWssmIw%3d%3d",
    "sehir": "ADIYAMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1316,7 +1316,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933359",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933359",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YX8PyLE2Wm27MJdJWssmIw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1328,7 +1328,7 @@
    "kaynak_id": "00009933369",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Memuru (Genel)",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933369",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=139WxiyyuUuiDXIX%2b886Eg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1343,7 +1343,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933369",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933369",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=139WxiyyuUuiDXIX%2b886Eg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1355,7 +1355,7 @@
    "kaynak_id": "00009933389",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diyetisyen (Beslenme Uzmanı)",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933389",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=S2b5hmyZUA2TWdzkTJYKgA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1370,7 +1370,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933389",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933389",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=S2b5hmyZUA2TWdzkTJYKgA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1382,7 +1382,7 @@
    "kaynak_id": "00009933512",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Ambar/Depo Görevlisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933512",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e2IidhQCMRJKnvuq7LzcdQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1397,7 +1397,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933512",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933512",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e2IidhQCMRJKnvuq7LzcdQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1409,7 +1409,7 @@
    "kaynak_id": "00009933603",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Ambar/Depo Görevlisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933603",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=P3zo691p9E2f6n%2fA0V0msA%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1424,7 +1424,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933603",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933603",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=P3zo691p9E2f6n%2fA0V0msA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1436,7 +1436,7 @@
    "kaynak_id": "00009933606",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Jeoloji Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933606",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XT0eunswkgzBtrHSvM2LAg%3d%3d",
    "sehir": "ADIYAMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1451,7 +1451,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933606",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933606",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XT0eunswkgzBtrHSvM2LAg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1463,7 +1463,7 @@
    "kaynak_id": "00009933711",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Jeoloji Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933711",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wI0deAk7OWGfDe4XpuEFwQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1478,7 +1478,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933711",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933711",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wI0deAk7OWGfDe4XpuEFwQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1490,7 +1490,7 @@
    "kaynak_id": "00009933612",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Ambar/Depo Görevlisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933612",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BSNjlazDl8RpEZIjS7vVBg%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1505,7 +1505,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933612",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933612",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BSNjlazDl8RpEZIjS7vVBg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1517,7 +1517,7 @@
    "kaynak_id": "00009933624",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Jeoloji Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933624",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lhokWQWa%2bOpkU2xRyt0tIg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1532,7 +1532,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933624",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933624",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lhokWQWa%2bOpkU2xRyt0tIg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1544,7 +1544,7 @@
    "kaynak_id": "00009933650",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Arşivci",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933650",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2pFhaxRm8NxK72nBV6IMkQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1559,7 +1559,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933650",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933650",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2pFhaxRm8NxK72nBV6IMkQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1571,7 +1571,7 @@
    "kaynak_id": "00009933653",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Harita Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933653",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bynVC7lkVpNUeOcMEmeCzQ%3d%3d",
    "sehir": "ADIYAMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1586,7 +1586,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933653",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933653",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bynVC7lkVpNUeOcMEmeCzQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1598,7 +1598,7 @@
    "kaynak_id": "00009933670",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933670",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmi%2bExdl4rhSiBC8WABkVA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1613,7 +1613,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933670",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933670",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmi%2bExdl4rhSiBC8WABkVA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1625,7 +1625,7 @@
    "kaynak_id": "00009933679",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933679",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=saI02%2fOlyjZwR3m2aGGpog%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1640,7 +1640,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933679",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933679",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=saI02%2fOlyjZwR3m2aGGpog%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1652,7 +1652,7 @@
    "kaynak_id": "00009933691",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "İnşaat Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933691",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FeZaonbiBb70l8pyI7LgEA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1667,7 +1667,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933691",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933691",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FeZaonbiBb70l8pyI7LgEA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1679,7 +1679,7 @@
    "kaynak_id": "00009933694",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933694",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=VkR5T6MjBfjTeDdEFFZskg%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1694,7 +1694,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933694",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933694",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=VkR5T6MjBfjTeDdEFFZskg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1706,7 +1706,7 @@
    "kaynak_id": "00009933698",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Muhasebe Meslek Elemanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933698",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=j2lVUXXjkBQ56MWeNwxxTQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1721,7 +1721,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933698",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933698",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=j2lVUXXjkBQ56MWeNwxxTQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1733,7 +1733,7 @@
    "kaynak_id": "00009933699",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "İnşaat Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933699",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DCstr1gZUdUwCXjNcBE0Eg%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1748,7 +1748,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933699",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933699",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DCstr1gZUdUwCXjNcBE0Eg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1760,7 +1760,7 @@
    "kaynak_id": "00009933704",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Jeofizik Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933704",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wNl%2fBSts9vca6V2hqQj1QQ%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1775,7 +1775,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933704",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933704",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wNl%2fBSts9vca6V2hqQj1QQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1787,7 +1787,7 @@
    "kaynak_id": "00009933705",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933705",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cZrvqcUUPpLJGhMmYoP1Ug%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1802,7 +1802,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933705",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933705",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cZrvqcUUPpLJGhMmYoP1Ug%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1814,7 +1814,7 @@
    "kaynak_id": "00009933706",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Kimya Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933706",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bsUlpqo3rytLHhDw7W9bLg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1829,7 +1829,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933706",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933706",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bsUlpqo3rytLHhDw7W9bLg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1841,7 +1841,7 @@
    "kaynak_id": "00009933727",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Enerji Sistemleri Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933727",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GlLh%2f5AKdKRruG59SDt3jg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1856,7 +1856,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933727",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933727",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GlLh%2f5AKdKRruG59SDt3jg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1868,7 +1868,7 @@
    "kaynak_id": "00009933734",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Harita Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933734",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F%2bF7Ey5nQTIx6B%2b2QV6jsw%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1883,7 +1883,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933734",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933734",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F%2bF7Ey5nQTIx6B%2b2QV6jsw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1895,7 +1895,7 @@
    "kaynak_id": "00009933764",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "İnşaat Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933764",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lgbb2rTPV61PFTBwpQu%2fdw%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1910,7 +1910,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933764",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933764",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lgbb2rTPV61PFTBwpQu%2fdw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1922,7 +1922,7 @@
    "kaynak_id": "00009933772",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933772",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zwennNkRnb3fOnT8sa1WaA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1937,7 +1937,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933772",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933772",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zwennNkRnb3fOnT8sa1WaA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1949,7 +1949,7 @@
    "kaynak_id": "00009933778",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Jeofizik Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933778",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uBlI6UYapojVs6PzbubCzg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1964,7 +1964,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933778",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933778",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uBlI6UYapojVs6PzbubCzg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -1976,7 +1976,7 @@
    "kaynak_id": "00009933780",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Muhasebe Meslek Elemanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933780",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LdjZC77lr%2bJd%2bP8%2bCHiVBA%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -1991,7 +1991,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933780",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933780",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LdjZC77lr%2bJd%2bP8%2bCHiVBA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2003,7 +2003,7 @@
    "kaynak_id": "00009933785",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933785",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DEt29WCXI1GQBE5bKEwA4w%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2018,7 +2018,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933785",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933785",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DEt29WCXI1GQBE5bKEwA4w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2030,7 +2030,7 @@
    "kaynak_id": "00009933786",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933786",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RZkZA1gkaopovfIeo3bGew%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2045,7 +2045,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933786",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933786",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RZkZA1gkaopovfIeo3bGew%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2057,7 +2057,7 @@
    "kaynak_id": "00009933789",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933789",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9T3LZlI9jqAKgBSFloeoAw%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2072,7 +2072,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933789",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933789",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9T3LZlI9jqAKgBSFloeoAw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2084,7 +2084,7 @@
    "kaynak_id": "00009933797",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Ziraat Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933797",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tEpj2ZKKug3TdhJF9zGLlA%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2099,7 +2099,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933797",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933797",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tEpj2ZKKug3TdhJF9zGLlA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2111,7 +2111,7 @@
    "kaynak_id": "00009933811",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Ziraat Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933811",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Zvx51GBpjAK0hbcxllbOuA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2126,7 +2126,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933811",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933811",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Zvx51GBpjAK0hbcxllbOuA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2138,7 +2138,7 @@
    "kaynak_id": "00009933816",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Makine Mühendisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933816",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OMBGuDfYOGi7dJtMJxIZDg%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2153,7 +2153,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933816",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933816",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OMBGuDfYOGi7dJtMJxIZDg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2165,7 +2165,7 @@
    "kaynak_id": "00009933817",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Muhasebe Meslek Elemanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933817",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iKzGBagFf%2byS7Iaw2Xhgfg%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2180,7 +2180,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933817",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933817",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iKzGBagFf%2byS7Iaw2Xhgfg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2192,7 +2192,7 @@
    "kaynak_id": "00009933819",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Harita Teknisyeni",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933819",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R4zXPZaZ3d%2b6I2u25xBepw%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2207,7 +2207,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933819",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933819",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R4zXPZaZ3d%2b6I2u25xBepw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2219,7 +2219,7 @@
    "kaynak_id": "00009933823",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Harita Teknisyeni",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933823",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qomERZ9fjnwVTftOYqYANw%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2234,7 +2234,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933823",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933823",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qomERZ9fjnwVTftOYqYANw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2246,7 +2246,7 @@
    "kaynak_id": "00009933878",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933878",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=NIol8yFkhecf8DdI09KL1A%3d%3d",
    "sehir": "DİYARBAKIR",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2261,7 +2261,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933878",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933878",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=NIol8yFkhecf8DdI09KL1A%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2273,7 +2273,7 @@
    "kaynak_id": "00009933880",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933880",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkZxaLjL5sv%2ftqjEpgss3w%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2288,7 +2288,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933880",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933880",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkZxaLjL5sv%2ftqjEpgss3w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2300,7 +2300,7 @@
    "kaynak_id": "00009933912",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Harita Teknisyeni",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933912",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yx99V1%2bKwu1tl%2f9j%2fA%2b9aQ%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2315,7 +2315,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933912",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933912",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yx99V1%2bKwu1tl%2f9j%2fA%2b9aQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2327,7 +2327,7 @@
    "kaynak_id": "00009933925",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933925",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BxhAdh9q1Py5DKZ1Bu%2bSww%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2342,7 +2342,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933925",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933925",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BxhAdh9q1Py5DKZ1Bu%2bSww%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2354,7 +2354,7 @@
    "kaynak_id": "00009933928",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933928",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=q4RXYQD5MPkrlZG2Ubr%2fSA%3d%3d",
    "sehir": "ANKARA",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2369,7 +2369,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933928",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933928",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=q4RXYQD5MPkrlZG2Ubr%2fSA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2381,7 +2381,7 @@
    "kaynak_id": "00009933965",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933965",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SMC2OppdtdGv2OPr24hPRQ%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2396,7 +2396,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009933965",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933965",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SMC2OppdtdGv2OPr24hPRQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2408,7 +2408,7 @@
    "kaynak_id": "00009934097",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934097",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vN8pnVTbnYMsJM%2fVzfzveQ%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2423,7 +2423,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009934097",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934097",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vN8pnVTbnYMsJM%2fVzfzveQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2435,7 +2435,7 @@
    "kaynak_id": "00009934101",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934101",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PjXWi0RA0mp1NuwcJ7hTmQ%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2450,7 +2450,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009934101",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934101",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PjXWi0RA0mp1NuwcJ7hTmQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2462,7 +2462,7 @@
    "kaynak_id": "00009934115",
    "kurum": "TÜRKİYE PETROLLERİ AO.",
    "baslik": "Diğer Teknisyen ve Teknikerler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934115",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xVUi%2ftGjyahhGb1oW2h3cA%3d%3d",
    "sehir": "ŞIRNAK",
    "baslangic": null,
    "bitis": "2026-12-21",
@@ -2477,7 +2477,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009934115",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934115",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xVUi%2ftGjyahhGb1oW2h3cA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -2678,7 +2678,7 @@
    "kaynak_id": "00009941874",
    "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
    "baslik": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941874",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
    "sehir": "KONYA",
    "baslangic": null,
    "bitis": "2026-12-22",
@@ -2693,7 +2693,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009941874",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941874",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -3704,7 +3704,7 @@
    "kaynak_id": "00009942580",
    "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
    "baslik": "Beden İşçisi (Genel)",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942580",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d",
    "sehir": "KAYSERİ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -3719,7 +3719,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009942580",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942580",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -3785,7 +3785,7 @@
    "kaynak_id": "00009939268",
    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
    "baslik": "Tahlisiye Personeli",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939268",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yr3xIuSO5lVBmWSTyAHiFA%3d%3d",
    "sehir": "İSTANBUL",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -3800,7 +3800,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009939268",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939268",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yr3xIuSO5lVBmWSTyAHiFA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -3812,7 +3812,7 @@
    "kaynak_id": "00009939279",
    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
    "baslik": "Tahlisiye Personeli",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939279",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=d67OzQmQU6fndm65rhw54w%3d%3d",
    "sehir": "İSTANBUL",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -3827,7 +3827,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009939279",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939279",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=d67OzQmQU6fndm65rhw54w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -3839,7 +3839,7 @@
    "kaynak_id": "00009939305",
    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
    "baslik": "Diğer Mühendisler",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939305",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Q9SHiIS4e%2bc1CQvbLHobaw%3d%3d",
    "sehir": "İSTANBUL",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -3854,7 +3854,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009939305",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939305",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Q9SHiIS4e%2bc1CQvbLHobaw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -3866,7 +3866,7 @@
    "kaynak_id": "00009939322",
    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
    "baslik": "Deniz Trafik Operatörü",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939322",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8wqKpe1J5vg2dlMRGAeahA%3d%3d",
    "sehir": "İSTANBUL",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -3881,7 +3881,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009939322",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939322",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8wqKpe1J5vg2dlMRGAeahA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4028,7 +4028,7 @@
    "kaynak_id": "00009938775",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938775",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XSYw8B1ScgsWThpLh8GFFw%3d%3d",
    "sehir": "BİLECİK",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4043,7 +4043,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938775",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938775",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XSYw8B1ScgsWThpLh8GFFw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4055,7 +4055,7 @@
    "kaynak_id": "00009938782",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938782",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PUD%2fjisrxBKE7i%2fzS7KqvQ%3d%3d",
    "sehir": "TEKİRDAĞ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4070,7 +4070,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938782",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938782",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PUD%2fjisrxBKE7i%2fzS7KqvQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4082,7 +4082,7 @@
    "kaynak_id": "00009938785",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938785",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oRrjfoOtIGeYo4zrBEEzbg%3d%3d",
    "sehir": "EDİRNE",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4097,7 +4097,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938785",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938785",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oRrjfoOtIGeYo4zrBEEzbg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4109,7 +4109,7 @@
    "kaynak_id": "00009938788",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938788",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AU3YkUrfP4aKoorx04GxYw%3d%3d",
    "sehir": "EDİRNE",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4124,7 +4124,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938788",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938788",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AU3YkUrfP4aKoorx04GxYw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4136,7 +4136,7 @@
    "kaynak_id": "00009938790",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938790",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=D6dP8G99LQypCQb%2fuZv3fQ%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4151,7 +4151,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938790",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938790",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=D6dP8G99LQypCQb%2fuZv3fQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4163,7 +4163,7 @@
    "kaynak_id": "00009938795",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938795",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vHobCo%2bEdJmdvLOmgdMGOA%3d%3d",
    "sehir": "BURSA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4178,7 +4178,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938795",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938795",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vHobCo%2bEdJmdvLOmgdMGOA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4190,7 +4190,7 @@
    "kaynak_id": "00009938808",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "İstasyon Operasyon İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938808",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SgG6A%2fbU%2fRyufDmq1JzCcg%3d%3d",
    "sehir": "İSTANBUL",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4205,7 +4205,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938808",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938808",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SgG6A%2fbU%2fRyufDmq1JzCcg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4217,7 +4217,7 @@
    "kaynak_id": "00009938821",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938821",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wMkYl%2bhJShkSfAMqIakdog%3d%3d",
    "sehir": "BURSA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4232,7 +4232,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938821",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938821",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wMkYl%2bhJShkSfAMqIakdog%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4244,7 +4244,7 @@
    "kaynak_id": "00009938824",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938824",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R2r2KAYLHeydTngkN9AeHQ%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4259,7 +4259,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938824",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938824",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R2r2KAYLHeydTngkN9AeHQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4271,7 +4271,7 @@
    "kaynak_id": "00009938825",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938825",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4cg4i8hZzLXQ4Iz1wCS82g%3d%3d",
    "sehir": "KIRKLARELİ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4286,7 +4286,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938825",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938825",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4cg4i8hZzLXQ4Iz1wCS82g%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4298,7 +4298,7 @@
    "kaynak_id": "00009938827",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938827",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HOHTEoazdX7LO%2bf7GdTecA%3d%3d",
    "sehir": "YOZGAT",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4313,7 +4313,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938827",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938827",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HOHTEoazdX7LO%2bf7GdTecA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4325,7 +4325,7 @@
    "kaynak_id": "00009938830",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938830",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CvA%2bKFgU2aLqJwIWTYr3IA%3d%3d",
    "sehir": "KAYSERİ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4340,7 +4340,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938830",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938830",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CvA%2bKFgU2aLqJwIWTYr3IA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4352,7 +4352,7 @@
    "kaynak_id": "00009938832",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938832",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l%2bVCnieHrO4GVE7pjTTK1w%3d%3d",
    "sehir": "KIRIKKALE",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4367,7 +4367,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938832",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938832",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l%2bVCnieHrO4GVE7pjTTK1w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4379,7 +4379,7 @@
    "kaynak_id": "00009938847",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938847",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=REaksrlKw3KrAQJpbJI%2fng%3d%3d",
    "sehir": "İZMİR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4394,7 +4394,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938847",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938847",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=REaksrlKw3KrAQJpbJI%2fng%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4406,7 +4406,7 @@
    "kaynak_id": "00009938850",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938850",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=20Yv0DipI7i9aMTx8vCbbg%3d%3d",
    "sehir": "MANİSA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4421,7 +4421,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938850",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938850",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=20Yv0DipI7i9aMTx8vCbbg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4433,7 +4433,7 @@
    "kaynak_id": "00009938857",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938857",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kQfE%2filxutj7Zqre1ypt%2bw%3d%3d",
    "sehir": "SİVAS",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4448,7 +4448,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938857",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938857",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kQfE%2filxutj7Zqre1ypt%2bw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4460,7 +4460,7 @@
    "kaynak_id": "00009938859",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938859",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hAxvgoBCxNxfiCjLZcZXHA%3d%3d",
    "sehir": "MALATYA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4475,7 +4475,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938859",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938859",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hAxvgoBCxNxfiCjLZcZXHA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4487,7 +4487,7 @@
    "kaynak_id": "00009938864",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938864",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hn0n9V%2fhD4%2bV2Yt9CcXVYg%3d%3d",
    "sehir": "BATMAN",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4502,7 +4502,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938864",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938864",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hn0n9V%2fhD4%2bV2Yt9CcXVYg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4514,7 +4514,7 @@
    "kaynak_id": "00009938868",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938868",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2MvRYaVLEfmPVF9bGlBe2w%3d%3d",
    "sehir": "DİYARBAKIR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4529,7 +4529,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938868",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938868",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2MvRYaVLEfmPVF9bGlBe2w%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4541,7 +4541,7 @@
    "kaynak_id": "00009938879",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938879",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ki14gMuPZ%2bI95qR1k%2bBMEg%3d%3d",
    "sehir": "ELAZIĞ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4556,7 +4556,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938879",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938879",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ki14gMuPZ%2bI95qR1k%2bBMEg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4568,7 +4568,7 @@
    "kaynak_id": "00009938880",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938880",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QddLx8rIw6nxFtoCyQSkBg%3d%3d",
    "sehir": "ELAZIĞ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4583,7 +4583,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938880",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938880",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QddLx8rIw6nxFtoCyQSkBg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4595,7 +4595,7 @@
    "kaynak_id": "00009938887",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938887",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bo8wBDSJaemWYKW6EnMemQ%3d%3d",
    "sehir": "HATAY",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4610,7 +4610,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938887",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938887",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bo8wBDSJaemWYKW6EnMemQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4622,7 +4622,7 @@
    "kaynak_id": "00009938892",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938892",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bSO7zg7gt4gm3gUCdiX5aQ%3d%3d",
    "sehir": "KAHRAMANMARAŞ",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4637,7 +4637,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938892",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938892",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bSO7zg7gt4gm3gUCdiX5aQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4649,7 +4649,7 @@
    "kaynak_id": "00009938893",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938893",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=WwDQr3wYMR5E6Gn4Kke47A%3d%3d",
    "sehir": "ERZURUM",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4664,7 +4664,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938893",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938893",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=WwDQr3wYMR5E6Gn4Kke47A%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4676,7 +4676,7 @@
    "kaynak_id": "00009938895",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938895",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lm%2bGWCKBg4Wn7JCQYKhAkQ%3d%3d",
    "sehir": "KARS",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4691,7 +4691,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938895",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938895",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lm%2bGWCKBg4Wn7JCQYKhAkQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4703,7 +4703,7 @@
    "kaynak_id": "00009938914",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938914",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EUk2l%2f7Y%2fcYcHsxHW0RduA%3d%3d",
    "sehir": "MANİSA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4718,7 +4718,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938914",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938914",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EUk2l%2f7Y%2fcYcHsxHW0RduA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4730,7 +4730,7 @@
    "kaynak_id": "00009938920",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938920",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2QP2t4%2fwVxak6U8GGRuiBA%3d%3d",
    "sehir": "İZMİR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4745,7 +4745,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938920",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938920",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2QP2t4%2fwVxak6U8GGRuiBA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4757,7 +4757,7 @@
    "kaynak_id": "00009938922",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938922",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QPFAnXfV%2banS%2fTuxeOUhZw%3d%3d",
    "sehir": "SİVAS",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4772,7 +4772,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938922",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938922",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QPFAnXfV%2banS%2fTuxeOUhZw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4784,7 +4784,7 @@
    "kaynak_id": "00009938926",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938926",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BuGQN2V8Gj5BNTNaCG1vtg%3d%3d",
    "sehir": "DİYARBAKIR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4799,7 +4799,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938926",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938926",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BuGQN2V8Gj5BNTNaCG1vtg%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4811,7 +4811,7 @@
    "kaynak_id": "00009938927",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938927",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LbX%2fsi2kZBKKND%2fd333dYQ%3d%3d",
    "sehir": "DİYARBAKIR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4826,7 +4826,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938927",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938927",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LbX%2fsi2kZBKKND%2fd333dYQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4838,7 +4838,7 @@
    "kaynak_id": "00009938931",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938931",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=mU5QEDgw%2foGtFLN0mBhyuA%3d%3d",
    "sehir": "BİTLİS",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4853,7 +4853,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938931",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938931",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=mU5QEDgw%2foGtFLN0mBhyuA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4865,7 +4865,7 @@
    "kaynak_id": "00009938941",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938941",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6SPnWqkMaYA7iwDTisqXAw%3d%3d",
    "sehir": "MALATYA",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4880,7 +4880,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938941",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938941",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6SPnWqkMaYA7iwDTisqXAw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4892,7 +4892,7 @@
    "kaynak_id": "00009938943",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938943",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wuF7JKmJYbByANJ2OQk1SQ%3d%3d",
    "sehir": "HATAY",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4907,7 +4907,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938943",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938943",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wuF7JKmJYbByANJ2OQk1SQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4919,7 +4919,7 @@
    "kaynak_id": "00009938944",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938944",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DiOZNKA5TbZHH1jasCNKdw%3d%3d",
    "sehir": "HATAY",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4934,7 +4934,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938944",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938944",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DiOZNKA5TbZHH1jasCNKdw%3d%3d",
      "link_kalici": true
     }
    ],
@@ -4946,7 +4946,7 @@
    "kaynak_id": "00009938951",
    "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
    "baslik": "Tren Teşkil İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938951",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d",
    "sehir": "KARS",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -4961,7 +4961,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009938951",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938951",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d",
      "link_kalici": true
     }
    ],
@@ -5147,7 +5147,7 @@
    "kaynak_id": "00009942540",
    "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
    "baslik": "Büro İşçisi",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942540",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d",
    "sehir": "İZMİR",
    "baslangic": null,
    "bitis": "2026-12-25",
@@ -5162,7 +5162,7 @@
     {
      "kaynak": "iskur",
      "anahtar": "iskur:00009942540",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942540",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d",
      "link_kalici": true
     }
    ],
@@ -10623,7 +10623,7 @@
     "kaynak_id": "00009938775",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938775",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XSYw8B1ScgsWThpLh8GFFw%3d%3d",
     "sehir": "BİLECİK",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10638,7 +10638,7 @@
     "kaynak_id": "00009938782",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938782",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PUD%2fjisrxBKE7i%2fzS7KqvQ%3d%3d",
     "sehir": "TEKİRDAĞ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10653,7 +10653,7 @@
     "kaynak_id": "00009938785",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938785",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=oRrjfoOtIGeYo4zrBEEzbg%3d%3d",
     "sehir": "EDİRNE",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10668,7 +10668,7 @@
     "kaynak_id": "00009938788",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938788",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AU3YkUrfP4aKoorx04GxYw%3d%3d",
     "sehir": "EDİRNE",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10683,7 +10683,7 @@
     "kaynak_id": "00009938790",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938790",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=D6dP8G99LQypCQb%2fuZv3fQ%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10698,7 +10698,7 @@
     "kaynak_id": "00009938795",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938795",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vHobCo%2bEdJmdvLOmgdMGOA%3d%3d",
     "sehir": "BURSA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10713,7 +10713,7 @@
     "kaynak_id": "00009938808",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "İstasyon Operasyon İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938808",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SgG6A%2fbU%2fRyufDmq1JzCcg%3d%3d",
     "sehir": "İSTANBUL",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10728,7 +10728,7 @@
     "kaynak_id": "00009938821",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938821",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wMkYl%2bhJShkSfAMqIakdog%3d%3d",
     "sehir": "BURSA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10743,7 +10743,7 @@
     "kaynak_id": "00009938824",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938824",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R2r2KAYLHeydTngkN9AeHQ%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10758,7 +10758,7 @@
     "kaynak_id": "00009938825",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938825",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4cg4i8hZzLXQ4Iz1wCS82g%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10773,7 +10773,7 @@
     "kaynak_id": "00009938827",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938827",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=HOHTEoazdX7LO%2bf7GdTecA%3d%3d",
     "sehir": "YOZGAT",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10788,7 +10788,7 @@
     "kaynak_id": "00009938830",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938830",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=CvA%2bKFgU2aLqJwIWTYr3IA%3d%3d",
     "sehir": "KAYSERİ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10803,7 +10803,7 @@
     "kaynak_id": "00009938832",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938832",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l%2bVCnieHrO4GVE7pjTTK1w%3d%3d",
     "sehir": "KIRIKKALE",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10818,7 +10818,7 @@
     "kaynak_id": "00009938847",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938847",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=REaksrlKw3KrAQJpbJI%2fng%3d%3d",
     "sehir": "İZMİR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10833,7 +10833,7 @@
     "kaynak_id": "00009938850",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938850",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=20Yv0DipI7i9aMTx8vCbbg%3d%3d",
     "sehir": "MANİSA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10848,7 +10848,7 @@
     "kaynak_id": "00009938857",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938857",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kQfE%2filxutj7Zqre1ypt%2bw%3d%3d",
     "sehir": "SİVAS",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10863,7 +10863,7 @@
     "kaynak_id": "00009938859",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938859",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hAxvgoBCxNxfiCjLZcZXHA%3d%3d",
     "sehir": "MALATYA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10878,7 +10878,7 @@
     "kaynak_id": "00009938864",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938864",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hn0n9V%2fhD4%2bV2Yt9CcXVYg%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10893,7 +10893,7 @@
     "kaynak_id": "00009938868",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938868",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2MvRYaVLEfmPVF9bGlBe2w%3d%3d",
     "sehir": "DİYARBAKIR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10908,7 +10908,7 @@
     "kaynak_id": "00009938879",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938879",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Ki14gMuPZ%2bI95qR1k%2bBMEg%3d%3d",
     "sehir": "ELAZIĞ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10923,7 +10923,7 @@
     "kaynak_id": "00009938880",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938880",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QddLx8rIw6nxFtoCyQSkBg%3d%3d",
     "sehir": "ELAZIĞ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10938,7 +10938,7 @@
     "kaynak_id": "00009938887",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938887",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bo8wBDSJaemWYKW6EnMemQ%3d%3d",
     "sehir": "HATAY",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10953,7 +10953,7 @@
     "kaynak_id": "00009938892",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938892",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bSO7zg7gt4gm3gUCdiX5aQ%3d%3d",
     "sehir": "KAHRAMANMARAŞ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10968,7 +10968,7 @@
     "kaynak_id": "00009938893",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938893",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=WwDQr3wYMR5E6Gn4Kke47A%3d%3d",
     "sehir": "ERZURUM",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10983,7 +10983,7 @@
     "kaynak_id": "00009938895",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938895",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lm%2bGWCKBg4Wn7JCQYKhAkQ%3d%3d",
     "sehir": "KARS",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -10998,7 +10998,7 @@
     "kaynak_id": "00009938914",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938914",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EUk2l%2f7Y%2fcYcHsxHW0RduA%3d%3d",
     "sehir": "MANİSA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11013,7 +11013,7 @@
     "kaynak_id": "00009938920",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938920",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2QP2t4%2fwVxak6U8GGRuiBA%3d%3d",
     "sehir": "İZMİR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11028,7 +11028,7 @@
     "kaynak_id": "00009938922",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938922",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QPFAnXfV%2banS%2fTuxeOUhZw%3d%3d",
     "sehir": "SİVAS",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11043,7 +11043,7 @@
     "kaynak_id": "00009938926",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938926",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BuGQN2V8Gj5BNTNaCG1vtg%3d%3d",
     "sehir": "DİYARBAKIR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11058,7 +11058,7 @@
     "kaynak_id": "00009938927",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938927",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LbX%2fsi2kZBKKND%2fd333dYQ%3d%3d",
     "sehir": "DİYARBAKIR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11073,7 +11073,7 @@
     "kaynak_id": "00009938931",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938931",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=mU5QEDgw%2foGtFLN0mBhyuA%3d%3d",
     "sehir": "BİTLİS",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11088,7 +11088,7 @@
     "kaynak_id": "00009938941",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938941",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6SPnWqkMaYA7iwDTisqXAw%3d%3d",
     "sehir": "MALATYA",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11103,7 +11103,7 @@
     "kaynak_id": "00009938943",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938943",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wuF7JKmJYbByANJ2OQk1SQ%3d%3d",
     "sehir": "HATAY",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11118,7 +11118,7 @@
     "kaynak_id": "00009938944",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938944",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DiOZNKA5TbZHH1jasCNKdw%3d%3d",
     "sehir": "HATAY",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11133,7 +11133,7 @@
     "kaynak_id": "00009938951",
     "kurum": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "Tren Teşkil İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938951",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YegEB1k63H2O4Q%2bNaWBtfA%3d%3d",
     "sehir": "KARS",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11148,7 +11148,7 @@
     "kaynak_id": "00009939268",
     "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
     "baslik": "Tahlisiye Personeli",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939268",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yr3xIuSO5lVBmWSTyAHiFA%3d%3d",
     "sehir": "İSTANBUL",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11163,7 +11163,7 @@
     "kaynak_id": "00009939279",
     "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
     "baslik": "Tahlisiye Personeli",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939279",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=d67OzQmQU6fndm65rhw54w%3d%3d",
     "sehir": "İSTANBUL",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11178,7 +11178,7 @@
     "kaynak_id": "00009939305",
     "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
     "baslik": "Diğer Mühendisler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939305",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Q9SHiIS4e%2bc1CQvbLHobaw%3d%3d",
     "sehir": "İSTANBUL",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11193,7 +11193,7 @@
     "kaynak_id": "00009939322",
     "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
     "baslik": "Deniz Trafik Operatörü",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939322",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8wqKpe1J5vg2dlMRGAeahA%3d%3d",
     "sehir": "İSTANBUL",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11208,7 +11208,7 @@
     "kaynak_id": "00009942540",
     "kurum": "İZMİR DSİ 2.BÖLGE MÜDÜRLÜĞÜ",
     "baslik": "Büro İşçisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942540",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uGHJsRr1aDg%2bcDSAcWwnEQ%3d%3d",
     "sehir": "İZMİR",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11223,7 +11223,7 @@
     "kaynak_id": "00009942580",
     "kurum": "KAYSERİ KARAYOLLARI6.BÖLGE MÜDÜRLÜĞÜ",
     "baslik": "Beden İşçisi (Genel)",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942580",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=boxFDAhGCYw8UmTMFXFEbA%3d%3d",
     "sehir": "KAYSERİ",
     "baslangic": null,
     "bitis": "2026-12-25",
@@ -11238,7 +11238,7 @@
     "kaynak_id": "00009941874",
     "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
     "baslik": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941874",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
     "sehir": "KONYA",
     "baslangic": null,
     "bitis": "2026-12-22",
@@ -11253,7 +11253,7 @@
     "kaynak_id": "00009940114",
     "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
     "baslik": "Muhasebeci",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940114",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GNv6PwZDFUR5ALNwjjyFKw%3d%3d",
     "sehir": "AĞRI",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11268,7 +11268,7 @@
     "kaynak_id": "00009940144",
     "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
     "baslik": "Sıhhi Tesisatçı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940144",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=JccHy%2f25LRu1rmyCcPIRWA%3d%3d",
     "sehir": "AĞRI",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11283,7 +11283,7 @@
     "kaynak_id": "00009940155",
     "kurum": "12 İNCİ MEK.PİY.TUG.ORDUEVİ MÜDÜRLÜĞĞÜ",
     "baslik": "Aşçı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940155",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZkLUJneGPqJsAJfYjFCDqA%3d%3d",
     "sehir": "AĞRI",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11298,7 +11298,7 @@
     "kaynak_id": "00009933076",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933076",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=myQkM96sjW1L%2bj2WaR6yeg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11313,7 +11313,7 @@
     "kaynak_id": "00009933086",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933086",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tMPaeOP2YbXONl%2fEQNcNzg%3d%3d",
     "sehir": "ADIYAMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11328,7 +11328,7 @@
     "kaynak_id": "00009933088",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933088",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MINTotW1ZPTcJ60Ou83juA%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11343,7 +11343,7 @@
     "kaynak_id": "00009933092",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933092",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCTZxvl3c2OqUSy0T46oFA%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11358,7 +11358,7 @@
     "kaynak_id": "00009933094",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933094",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=b4x%2fVbzd8C25pf0pdvbxTg%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11373,7 +11373,7 @@
     "kaynak_id": "00009933101",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Petrol ve Doğal Gaz Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933101",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=n1weXBM3h8K%2bwi2kSGC9PQ%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11388,7 +11388,7 @@
     "kaynak_id": "00009933106",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Makine Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933106",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=AqVif0v6fNHvapKV8lDYpA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11403,7 +11403,7 @@
     "kaynak_id": "00009933154",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Avukat",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933154",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wbKJNvqwrEFdUVL3VtLa6w%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11418,7 +11418,7 @@
     "kaynak_id": "00009933159",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Avukat",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933159",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0ERNYrUSr9hlFkU3ozR0xg%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11433,7 +11433,7 @@
     "kaynak_id": "00009933163",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Uzman Yardımcısı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933163",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FZu4KEHII3sVo2tJTzIWzg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11448,7 +11448,7 @@
     "kaynak_id": "00009933164",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Bilgisayar Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933164",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hZOfMtE2l7hShauW2g%2bmDQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11463,7 +11463,7 @@
     "kaynak_id": "00009933167",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Bilgisayar Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933167",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2oA10kDhIMp%2f3ttSSSX%2fEA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11478,7 +11478,7 @@
     "kaynak_id": "00009933172",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Bilgisayar Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933172",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c7i2xjwIsZOVV1TP%2fReg0w%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11493,7 +11493,7 @@
     "kaynak_id": "00009933174",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Uzman Yardımcısı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933174",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RNefmzFCuqx29GURBT3YwA%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11508,7 +11508,7 @@
     "kaynak_id": "00009933182",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933182",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=c4q1WE0Om%2btD8NG0PtGRXg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11523,7 +11523,7 @@
     "kaynak_id": "00009933184",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Uzman Yardımcısı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933184",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cq%2bMWh6GQ0GxXYQIYh%2fSsA%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11538,7 +11538,7 @@
     "kaynak_id": "00009933204",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Memuru (Genel)",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933204",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zoQj4s%2bO5kDPBeSBOMH4tw%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11553,7 +11553,7 @@
     "kaynak_id": "00009933220",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Endüstri Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933220",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0EcAagYcP9ugskf3YfxIAg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11568,7 +11568,7 @@
     "kaynak_id": "00009933224",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Endüstri Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933224",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YNXspNY0fnmaLR8dpLsvSQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11583,7 +11583,7 @@
     "kaynak_id": "00009933239",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Endüstri Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933239",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e49HryU5GLIVPEbWO02tPQ%3d%3d",
     "sehir": "ADIYAMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11598,7 +11598,7 @@
     "kaynak_id": "00009933252",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Elektrik-Elektronik Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933252",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=G%2bZMI7wcEm%2boXKg%2bQqpAIQ%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11613,7 +11613,7 @@
     "kaynak_id": "00009933279",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Elektrik-Elektronik Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933279",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=6eBNF4dVkREBvbzp0Vcb8Q%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11628,7 +11628,7 @@
     "kaynak_id": "00009933284",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Elektrik-Elektronik Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933284",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DxXa44i5pdDqqgmQVywSWA%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11643,7 +11643,7 @@
     "kaynak_id": "00009933293",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Avukat",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933293",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=aNG4O%2fnBOtD%2f53hDfraOmg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11658,7 +11658,7 @@
     "kaynak_id": "00009933307",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933307",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F4et0OxyFPp7vIL8nytvNw%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11673,7 +11673,7 @@
     "kaynak_id": "00009933322",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Uzman Yardımcısı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933322",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3iS87Oot84V3E7DRKEZNDQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11688,7 +11688,7 @@
     "kaynak_id": "00009933335",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Bilgisayar Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933335",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R6Z0FR9erFVp5a99LTAJzg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11703,7 +11703,7 @@
     "kaynak_id": "00009933340",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Bilgisayar Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933340",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hMnNEZlHUdXXX25%2fK%2b1ESQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11718,7 +11718,7 @@
     "kaynak_id": "00009933348",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Uzman Yardımcısı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933348",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wUU35pSYOPFOW2qzS49OSg%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11733,7 +11733,7 @@
     "kaynak_id": "00009933352",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Çevre Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933352",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hKrH94BF10InshNxNB8XqQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11748,7 +11748,7 @@
     "kaynak_id": "00009933358",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Memuru (Genel)",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933358",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=dL%2bX9gcmBTnnE%2bxEFAXx%2fQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11763,7 +11763,7 @@
     "kaynak_id": "00009933359",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Çevre Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933359",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YX8PyLE2Wm27MJdJWssmIw%3d%3d",
     "sehir": "ADIYAMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11778,7 +11778,7 @@
     "kaynak_id": "00009933369",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Memuru (Genel)",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933369",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=139WxiyyuUuiDXIX%2b886Eg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11793,7 +11793,7 @@
     "kaynak_id": "00009933389",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diyetisyen (Beslenme Uzmanı)",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933389",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=S2b5hmyZUA2TWdzkTJYKgA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11808,7 +11808,7 @@
     "kaynak_id": "00009933512",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Ambar/Depo Görevlisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933512",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e2IidhQCMRJKnvuq7LzcdQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11823,7 +11823,7 @@
     "kaynak_id": "00009933603",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Ambar/Depo Görevlisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933603",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=P3zo691p9E2f6n%2fA0V0msA%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11838,7 +11838,7 @@
     "kaynak_id": "00009933606",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Jeoloji Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933606",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XT0eunswkgzBtrHSvM2LAg%3d%3d",
     "sehir": "ADIYAMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11853,7 +11853,7 @@
     "kaynak_id": "00009933711",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Jeoloji Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933711",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wI0deAk7OWGfDe4XpuEFwQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11868,7 +11868,7 @@
     "kaynak_id": "00009933612",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Ambar/Depo Görevlisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933612",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BSNjlazDl8RpEZIjS7vVBg%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11883,7 +11883,7 @@
     "kaynak_id": "00009933624",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Jeoloji Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933624",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lhokWQWa%2bOpkU2xRyt0tIg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11898,7 +11898,7 @@
     "kaynak_id": "00009933650",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Arşivci",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933650",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2pFhaxRm8NxK72nBV6IMkQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11913,7 +11913,7 @@
     "kaynak_id": "00009933653",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Harita Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933653",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bynVC7lkVpNUeOcMEmeCzQ%3d%3d",
     "sehir": "ADIYAMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11928,7 +11928,7 @@
     "kaynak_id": "00009933670",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933670",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmi%2bExdl4rhSiBC8WABkVA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11943,7 +11943,7 @@
     "kaynak_id": "00009933679",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933679",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=saI02%2fOlyjZwR3m2aGGpog%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11958,7 +11958,7 @@
     "kaynak_id": "00009933691",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "İnşaat Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933691",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=FeZaonbiBb70l8pyI7LgEA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11973,7 +11973,7 @@
     "kaynak_id": "00009933694",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933694",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=VkR5T6MjBfjTeDdEFFZskg%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -11988,7 +11988,7 @@
     "kaynak_id": "00009933698",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Muhasebe Meslek Elemanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933698",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=j2lVUXXjkBQ56MWeNwxxTQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12003,7 +12003,7 @@
     "kaynak_id": "00009933699",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "İnşaat Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933699",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DCstr1gZUdUwCXjNcBE0Eg%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12018,7 +12018,7 @@
     "kaynak_id": "00009933704",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Jeofizik Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933704",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wNl%2fBSts9vca6V2hqQj1QQ%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12033,7 +12033,7 @@
     "kaynak_id": "00009933705",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933705",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cZrvqcUUPpLJGhMmYoP1Ug%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12048,7 +12048,7 @@
     "kaynak_id": "00009933706",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Kimya Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933706",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=bsUlpqo3rytLHhDw7W9bLg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12063,7 +12063,7 @@
     "kaynak_id": "00009933727",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Enerji Sistemleri Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933727",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=GlLh%2f5AKdKRruG59SDt3jg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12078,7 +12078,7 @@
     "kaynak_id": "00009933734",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Harita Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933734",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=F%2bF7Ey5nQTIx6B%2b2QV6jsw%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12093,7 +12093,7 @@
     "kaynak_id": "00009933764",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "İnşaat Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933764",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=lgbb2rTPV61PFTBwpQu%2fdw%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12108,7 +12108,7 @@
     "kaynak_id": "00009933772",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933772",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=zwennNkRnb3fOnT8sa1WaA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12123,7 +12123,7 @@
     "kaynak_id": "00009933778",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Jeofizik Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933778",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=uBlI6UYapojVs6PzbubCzg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12138,7 +12138,7 @@
     "kaynak_id": "00009933780",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Muhasebe Meslek Elemanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933780",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LdjZC77lr%2bJd%2bP8%2bCHiVBA%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12153,7 +12153,7 @@
     "kaynak_id": "00009933785",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933785",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DEt29WCXI1GQBE5bKEwA4w%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12168,7 +12168,7 @@
     "kaynak_id": "00009933786",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933786",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=RZkZA1gkaopovfIeo3bGew%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12183,7 +12183,7 @@
     "kaynak_id": "00009933789",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933789",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9T3LZlI9jqAKgBSFloeoAw%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12198,7 +12198,7 @@
     "kaynak_id": "00009933797",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Ziraat Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933797",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=tEpj2ZKKug3TdhJF9zGLlA%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12213,7 +12213,7 @@
     "kaynak_id": "00009933811",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Ziraat Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933811",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Zvx51GBpjAK0hbcxllbOuA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12228,7 +12228,7 @@
     "kaynak_id": "00009933816",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Makine Mühendisi",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933816",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=OMBGuDfYOGi7dJtMJxIZDg%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12243,7 +12243,7 @@
     "kaynak_id": "00009933817",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Muhasebe Meslek Elemanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933817",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iKzGBagFf%2byS7Iaw2Xhgfg%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12258,7 +12258,7 @@
     "kaynak_id": "00009933819",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Harita Teknisyeni",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933819",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R4zXPZaZ3d%2b6I2u25xBepw%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12273,7 +12273,7 @@
     "kaynak_id": "00009933823",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Harita Teknisyeni",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933823",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qomERZ9fjnwVTftOYqYANw%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12288,7 +12288,7 @@
     "kaynak_id": "00009933878",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933878",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=NIol8yFkhecf8DdI09KL1A%3d%3d",
     "sehir": "DİYARBAKIR",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12303,7 +12303,7 @@
     "kaynak_id": "00009933880",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933880",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkZxaLjL5sv%2ftqjEpgss3w%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12318,7 +12318,7 @@
     "kaynak_id": "00009933912",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Harita Teknisyeni",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933912",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=yx99V1%2bKwu1tl%2f9j%2fA%2b9aQ%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12333,7 +12333,7 @@
     "kaynak_id": "00009933925",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933925",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BxhAdh9q1Py5DKZ1Bu%2bSww%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12348,7 +12348,7 @@
     "kaynak_id": "00009933928",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Tıbbi Laboratuvar Teknisyeni/ Laboratuvar Teknisyeni",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933928",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=q4RXYQD5MPkrlZG2Ubr%2fSA%3d%3d",
     "sehir": "ANKARA",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12363,7 +12363,7 @@
     "kaynak_id": "00009933965",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933965",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SMC2OppdtdGv2OPr24hPRQ%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12378,7 +12378,7 @@
     "kaynak_id": "00009934097",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934097",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=vN8pnVTbnYMsJM%2fVzfzveQ%3d%3d",
     "sehir": "BATMAN",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12393,7 +12393,7 @@
     "kaynak_id": "00009934101",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Büro Yönetimi ve Yönetici Asistanı",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934101",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=PjXWi0RA0mp1NuwcJ7hTmQ%3d%3d",
     "sehir": "KIRKLARELİ",
     "baslangic": null,
     "bitis": "2026-12-21",
@@ -12408,7 +12408,7 @@
     "kaynak_id": "00009934115",
     "kurum": "TÜRKİYE PETROLLERİ AO.",
     "baslik": "Diğer Teknisyen ve Teknikerler",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934115",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xVUi%2ftGjyahhGb1oW2h3cA%3d%3d",
     "sehir": "ŞIRNAK",
     "baslangic": null,
     "bitis": "2026-12-21",
