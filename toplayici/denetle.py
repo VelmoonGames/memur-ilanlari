@@ -5,6 +5,7 @@ karşılaştırır (tarih, link, ilanın kaynakta gerçekten var olması).
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -16,6 +17,9 @@ from toplayici.model import ISKUR, KAMUILAN, KARIYER
 
 AY = ["", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
       "Eylül", "Ekim", "Kasım", "Aralık"]
+
+
+ORNEK_LINK = 8
 
 
 def _ad(k: dict) -> str:
@@ -66,9 +70,17 @@ def kontrol_iskur(kayitlar: list[dict], ham_html: str) -> list[str]:
         beklenen = date.fromisoformat(k["bitis"]).strftime("%d.%m.%Y") if k.get("bitis") else ""
         if not son or son.group(1).strip() != beklenen:
             sorunlar.append(f"iskur: {_ad(k)} ({no}) → bitiş {beklenen} ≠ {son and son.group(1)}")
-        if not k["link"].endswith(f"uiID={no}") or f"uiID={no}" not in etiket:
-            sorunlar.append(f"iskur: {_ad(k)} ({no}) → link ilan numarasıyla uyuşmuyor")
+        url = re.search(r"data-url=[\"']([^\"']*)[\"']", etiket)
+        beklenen_link = re.sub(r"^http:", "https:", html.unescape(url.group(1)).strip()) if url else ""
+        if k["link"] != beklenen_link:
+            sorunlar.append(f"iskur: {_ad(k)} ({no}) → link {k['link']} ≠ {beklenen_link}")
     return sorunlar
+
+
+def kontrol_iskur_sayfa(k: dict, metin: str) -> list[str]:
+    """Linkin açtığı sayfada ilanın mesleği yazıyor mu? (İlan no giriş yapmadan görünmüyor.)"""
+    duz = re.sub(r"\s+", " ", BeautifulSoup(metin, "html.parser").get_text(" "))
+    return [] if k["baslik"] in duz else [f"iskur: {_ad(k)} → {k['link']} başka bir sayfa açıyor"]
 
 
 def kontrol_birlesik(veri: dict) -> list[str]:
@@ -114,6 +126,13 @@ def main() -> int:
         sayfa = iskur._postback(s, sayfa, hedef)
         hepsi += sayfa
     sorunlar += kontrol_iskur(veri["ham"].get(ISKUR, []), hepsi)
+    # Farklı mesleklerden birkaç linki oturum açmamış biri gibi gerçekten aç.
+    ornek = list({k["baslik"]: k for k in veri["ham"].get(ISKUR, [])}.values())[:ORNEK_LINK]
+    for k in ornek:
+        try:
+            sorunlar += kontrol_iskur_sayfa(k, getir(oturum(), k["link"]).text)
+        except Exception as e:  # noqa: BLE001
+            sorunlar.append(f"iskur: {_ad(k)} → link açılmadı: {e}")
 
     toplam = sum(len(v) for v in veri["ham"].values())
     print(f"Denetlenen: {len(veri['ilanlar'])} yayımlanan kayıt, {toplam} kaynak kaydı")

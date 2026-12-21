@@ -58,3 +58,23 @@ def test_hic_kamu_satiri_yoksa_hata(oku):
     ham = oku("iskur_kamu_sayfa1.html").replace('ctlIsverenTurDL">Kamu<', 'ctlIsverenTurDL">Özel<')
     with pytest.raises(ValueError, match="Kamu"):
         iskur.parse(ham, BUGUN)
+
+
+KOD = "XSYw8B1ScgsWThpLh8GFFw%3d%3d"
+
+
+def test_sifreli_link_kaynaktan_alinir(oku):
+    # İŞKUR 2026-12'de linklerde ilan no yerine şifreli koda geçti; no ile kurulan link 404 veriyor.
+    ham = oku("iskur_kamu_sayfa1.html").replace("uiID=00009931228", f"uiID={KOD}")
+    i = next(x for x in iskur.parse(ham, BUGUN) if x.kaynak_id == "00009931228")
+    assert i.link == f"https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID={KOD}"
+    assert i.link_kalici
+
+
+def test_taninmayan_link_listeye_yonlendirir(oku):
+    # Link beklenen biçimde değilse uydurma link yerine arama sayfası + "ilanı bulun" notu.
+    ham = oku("iskur_kamu_sayfa1.html").replace(
+        "http://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009931228", "http://baska.example/x")
+    i = next(x for x in iskur.parse(ham, BUGUN) if x.kaynak_id == "00009931228")
+    assert i.link == iskur.URL
+    assert not i.link_kalici

@@ -15,7 +15,8 @@ from toplayici.model import ISKUR, Ilan
 from toplayici.tarih import tr_tarih
 
 URL = "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
-DETAY = "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID={}"
+# İlanın kendi paylaş linki; uiID şifreli bir kod olabilir, ilan numarasından üretilemez.
+DETAY = re.compile(r"https?://(esube\.iskur\.gov\.tr/Istihdam/AcikIsIlanDetay\.aspx\?uiID=[\w%+/=-]+)")
 ARA_HEDEF = "ctl04$ctlAcikIsPageCommand$CommandItem_Search"
 KAMU = ("ctl04$IsyeriTuruRadios", "kamuRadio")
 SAYFA_SINIRI = 30
@@ -23,6 +24,11 @@ SAYFA_SINIRI = 30
 
 def _t(s: str | None) -> str:
     return re.sub(r"\s+", " ", s or "").strip()
+
+
+def _link(a) -> str | None:
+    m = DETAY.fullmatch((a.get("data-url") or "").strip())
+    return f"https://{m.group(1)}" if m else None
 
 
 def _kisitlama(tr) -> str:
@@ -59,9 +65,10 @@ def parse(icerik: str, bugun: date) -> list[Ilan]:
         kurum = tr.select_one('span[id$="ctlIsverenDL"]')
         adet = _t(a.get("data-acikissayi"))
         sontarih = _t(a.get("data-sontarih"))
+        link = _link(a)
         sonuc.append(Ilan(
             kaynak=ISKUR, kaynak_id=no, kurum=_t(kurum.get_text()) if kurum else "",
-            baslik=_t(a.get("data-meslekler")), link=DETAY.format(no),
+            baslik=_t(a.get("data-meslekler")), link=link or URL, link_kalici=link is not None,
             sehir=_t(m.group(1)) if m else None, bitis=tr_tarih(sontarih, bugun),
             tarih_ham=sontarih, adet=int(adet) if adet.isdigit() else None,
             kategori_ham=" · ".join(x for x in (tur, yer) if x), kisitlama=_kisitlama(tr),
