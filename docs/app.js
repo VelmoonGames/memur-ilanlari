@@ -318,8 +318,8 @@ function durumCiz(veri, simdiMs) {
   kaynaklar.append(el("li", { text: "ilan.gov.tr listeye dahil değil" }));
 }
 
-function filtreUrlden(f) {
-  const p = new URLSearchParams(location.search);
+export function filtreUrlden(f, sorgu = location.search) {
+  const p = new URLSearchParams(sorgu);
   if (p.has("q")) f.q = p.get("q");
   if (p.has("sehir")) f.sehir = p.get("sehir");
   if (p.has("kaynak")) f.kaynak = p.get("kaynak");

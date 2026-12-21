@@ -66,3 +66,10 @@ Bağlantıyla gelen filtreler hatırlanan bilginin yerine geçer; "Unut" ya da "
 Yeni bir dönemin puanları yayımlanınca `toplayici/taban.py` içindeki `DONEMLER` listesine iki sayfanın adresi
 eklenir ve `python -m toplayici.taban` çalıştırılır. Kod, kurum, il, unvan ve kontenjan iki belgede aynı
 değilse dosya yazılmaz. Sayfada yalnız düzeyi, unvanı, öğrenim kodları ve cinsiyet şartı aynı kadrolar gösterilir.
+
+## Telefona bildirim (ntfy)
+
+Kişi eklemek için `zamanlayici\bildirim-ekle.cmd` dosyasına çift tıkla: adı ve sitede filtreleri seçince adres
+çubuğunda oluşan bağlantıyı ister, telefona yazılacak kanal adını verir. Kişiler git'e girmeyen
+`kayit/bildirim.json` içinde durur; ntfy.sh'e ad, puan ya da filtre gönderilmez. 23.00-08.00 arası gönderilmez.
+Görmek: `python -m toplayici.bildirim liste`, silmek: `python -m toplayici.bildirim sil "Ad"`.

@@ -220,7 +220,7 @@ def _yaz(yol: Path, metin: str) -> None:
 
 
 def _calistir_ve_yaz(yerel: bool) -> int:
-    from toplayici import ayrinti
+    from toplayici import ayrinti, bildirim
     from toplayici.http import oturum
     from toplayici.kaynaklar import iskur, kamuilan, kariyer, osym
     from toplayici.model import ISKUR, KAMUILAN, KARIYER
@@ -256,6 +256,10 @@ def _calistir_ve_yaz(yerel: bool) -> int:
     _yaz(VERI, json.dumps(veri, ensure_ascii=False, indent=1))
     if not yerel:
         _yayinla(simdi)
+        try:  # siteden sonra: bildirime basan ilanı sitede bulsun
+            bildirim.gonder(veri, simdi)
+        except Exception:  # noqa: BLE001 — bildirim hatası toplamayı bozmaz
+            log.exception("bildirimler gönderilemedi")
     return 0
 
 
