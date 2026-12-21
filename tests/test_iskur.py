@@ -1,5 +1,7 @@
 from datetime import date as d
 
+import pytest
+
 from toplayici.kaynaklar import iskur
 from tests.conftest import BUGUN
 
@@ -78,3 +80,40 @@ def test_taninmayan_link_listeye_yonlendirir(oku):
     i = next(x for x in iskur.parse(ham, BUGUN) if x.kaynak_id == "00009931228")
     assert i.link == iskur.URL
     assert not i.link_kalici
+
+
+def _sahte_iskur(monkeypatch, turlar):
+    """turlar: her deneme için [(toplam, [ilan no…]), …] sayfaları"""
+    akis = iter(turlar)
+    durum = {}
+
+    def sayfa(toplam, nolar, son):
+        ileri = "" if son else """<a id="ctl04_ctlDataPagerDetay_btnNext" href="javascript:__doPostBack('n','')">"""
+        return f"Toplam Kayıt: {toplam} {ileri}" + "".join(f'<a data-ilanno="{n}">' for n in nolar)
+
+    def postback(_s, _onceki, hedef):
+        if hedef == iskur.ARA_HEDEF:
+            durum["kalan"] = list(next(akis))
+        toplam, nolar = durum["kalan"].pop(0)
+        return sayfa(toplam, nolar, not durum["kalan"])
+    monkeypatch.setattr(iskur, "getir", lambda *a, **k: type("R", (), {"text": ""}))
+    monkeypatch.setattr(iskur, "_postback", postback)
+
+
+TAM = [(3, ["1", "2"]), (3, ["3"])]
+
+
+def test_toplam_tutmazsa_bastan_denenir(monkeypatch):
+    _sahte_iskur(monkeypatch, [[(3, ["1"]), (2, ["2"])], TAM])
+    assert len(iskur.sayfalari_getir(None)) == 2
+
+
+def test_eksik_liste_surerse_hata(monkeypatch):
+    _sahte_iskur(monkeypatch, [[(3, ["1", "2"]), (2, ["2"])]] * 3)
+    with pytest.raises(ValueError, match="eksik"):
+        iskur.sayfalari_getir(None)
+
+
+def test_sayi_ayni_ama_toplam_degistiyse_kabul_edilmez(monkeypatch):
+    _sahte_iskur(monkeypatch, [[(5, ["1", "2"]), (3, ["3"])], TAM])
+    iskur.sayfalari_getir(None)

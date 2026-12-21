@@ -20,6 +20,7 @@ DETAY = re.compile(r"https?://(esube\.iskur\.gov\.tr/Istihdam/AcikIsIlanDetay\.a
 ARA_HEDEF = "ctl04$ctlAcikIsPageCommand$CommandItem_Search"
 KAMU = ("ctl04$IsyeriTuruRadios", "kamuRadio")
 SAYFA_SINIRI = 30
+DENEME = 3
 
 
 def _t(s: str | None) -> str:
@@ -114,14 +115,32 @@ def _postback(s, onceki: str, hedef: str) -> str:
     return getir(s, URL, method="POST", data=d).text
 
 
+def toplam_kayit(icerik: str) -> int | None:
+    m = re.search(r"Toplam Kayıt:\s*(\d+)", _t(BeautifulSoup(icerik, "html.parser").get_text(" ")))
+    return int(m.group(1)) if m else None
+
+
+def _hepsini_gez(s) -> tuple[list[str], str | None]:
+    """Bütün sonuç sayfaları ve (varsa) listenin eksik olduğunu gösteren sorun."""
+    sayfalar = [_postback(s, getir(s, URL).text, ARA_HEDEF)]
+    while len(sayfalar) < SAYFA_SINIRI and (hedef := sonraki_hedef(sayfalar[-1])):
+        sayfalar.append(_postback(s, sayfalar[-1], hedef))
+    toplamlar = {toplam_kayit(x) for x in sayfalar}
+    nolar = {no for x in sayfalar for no in re.findall(r"data-ilanno=[\"']([^\"']+)", x)}
+    if toplamlar != {len(nolar)}:
+        return sayfalar, f"{len(nolar)} ilan okundu, İŞKUR'un yazdığı toplam {toplamlar}"
+    return sayfalar, None
+
+
+def sayfalari_getir(s) -> list[str]:
+    """İŞKUR'un bazı sunucuları gezinti sırasında eski, eksik liste verebiliyor: sayı
+    tutana kadar baştan dene, tutmazsa hata ver (eski veri korunur)."""
+    for _ in range(DENEME):
+        sayfalar, sorun = _hepsini_gez(s)
+        if sorun is None:
+            return sayfalar
+    raise ValueError(f"İŞKUR listesi eksik geliyor: {sorun}")
+
+
 def topla(s, bugun: date) -> list[Ilan]:
-    sayfa = _postback(s, getir(s, URL).text, ARA_HEDEF)
-    ilanlar = parse(sayfa, bugun)
-    for _ in range(SAYFA_SINIRI - 1):
-        hedef = sonraki_hedef(sayfa)
-        if not hedef:
-            break
-        sayfa = _postback(s, sayfa, hedef)
-        ilanlar += parse(sayfa, bugun)
-    tekil = {i.kaynak_id: i for i in ilanlar}
-    return list(tekil.values())
+    return list({i.kaynak_id: i for x in sayfalari_getir(s) for i in parse(x, bugun)}.values())
