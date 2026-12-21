@@ -1,6 +1,7 @@
 // KPSS tercih kadroları sekmesi: ÖSYM'nin yayımladığı tablolar (data/osym.json).
 // Üstteki saf fonksiyonlar node ile test edilir; tercihSekmesi yalnız tarayıcıda çalışır.
 import { guvenliLink, katla, el } from "./app.js";
+import { hatirla, kadroKaydet, unut } from "./kayit.js";
 
 export const DUZEYLER = [
   ["ortaogretim", "Ortaöğretim (lise)"],
@@ -17,6 +18,7 @@ const HER_BOLUM = { ortaogretim: "2001", onlisans: "3001", lisans: "4001" };
 const ILK_HANE = { ortaogretim: "2", onlisans: "3", lisans: "4" };
 const ERKEK = "1101", KADIN = "1103";
 const SAYFA = 60;
+const HATIRLANAN = { duzey: "ogrenim", bolum: "bolum", il: "sehir", cinsiyet: "cinsiyet" };
 
 export function varsayilanTercih() {
   return { q: "", il: "", duzey: "", bolum: "", herBolum: false, cinsiyet: "", istihdam: "", belge: "" };
@@ -85,7 +87,8 @@ function kosulListesi(metinler) {
   return el("ul", {}, ...metinler.map((m) => el("li", { text: m })));
 }
 
-function kadroKarti(k, veri, kilavuz) {
+export function kadroKarti(k, veri, kilavuz, islem) {
+  kilavuz = guvenliLink(kilavuz);
   const ogrenim = ogrenimKodlari(k);
   const diger = k.nitelik.filter((n) => !ogrenim.includes(n));
   const bakiniz = diger.filter((n) => veri.kodlar[n].startsWith("Bakınız"));
@@ -116,7 +119,7 @@ function kadroKarti(k, veri, kilavuz) {
       el("p", { class: "yer", text: yer }),
       sart,
       el("p", { class: "detay", text: detay })),
-    el("p", { class: "kod" }, "ÖSYM kodu", el("strong", { text: k.kod })));
+    el("div", { class: "kod" }, "ÖSYM kodu", el("strong", { text: k.kod }), islem));
 }
 
 const tarihYaz = (s) => new Date(`${s}:00+03:00`).toLocaleString("tr-TR",
@@ -187,7 +190,7 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
         grup = { il: k.il, dugum: el("section", { class: "grup" }, el("h2", {}, k.il, el("span", { text: `${hepsi.length} kadro, ${kisi(hepsi)} kişi` }))) };
         parca.push(grup.dugum);
       }
-      grup.dugum.append(kadroKarti(k, veri, kilavuz));
+      grup.dugum.append(kadroKarti(k, veri, kilavuz, kadroKaydet(veri.donem, k)));
     }
     if (!parca.length) parca.push(el("p", { class: "bos", text: "Bu filtrelere uyan kadro yok." }));
     liste.replaceChildren(...parca);
@@ -208,6 +211,7 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
   for (const [ad, id] of Object.entries(alanlar)) {
     $(id).addEventListener(ad === "bolum" ? "input" : "change", () => {
       f[ad] = $(id).value;
+      if (HATIRLANAN[ad]) hatirla(HATIRLANAN[ad], f[ad]);
       if (ad === "duzey") { f.bolum = ""; $("t-bolum").value = ""; bolumKur(); }
       ciz();
     });
@@ -217,8 +221,11 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
   $("t-temizle").addEventListener("click", () => {
     Object.assign(f, varsayilanTercih());
     document.getElementById("q").value = "";
+    unut();
+    $("t-hatirla").hidden = true;
     yansit(); bolumKur(); ciz();
   });
   yansit(); bolumKur(); ciz();
+  sayac.dataset.acik = "1";
   return ciz;
 }

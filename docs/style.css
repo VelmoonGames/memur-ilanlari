@@ -184,6 +184,23 @@ button:hover { background: var(--ton); }
 .daha { display: block; width: 100%; margin-top: 8px; }
 .alan input:disabled { opacity: .6; }
 
+/* Kaydettiklerim ve hatırlanan bilgiler */
+.kaydet[aria-pressed="true"] { background: var(--ton); border-color: var(--ana); }
+.kod .kaydet { margin-top: 10px; padding: 0 12px; }
+.hatirla { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-top: 16px; padding: 10px 16px; border: 1px solid var(--ana); border-radius: 10px; font-size: .95rem; }
+.kayitli { padding-top: 28px; padding-bottom: 64px; }
+.aciklama { color: var(--soluk); font-size: .95rem; max-width: 70ch; }
+.islem { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 18px; }
+.kayitli .kadro { grid-template-columns: 108px minmax(0, 1fr) 200px; }
+.sirala { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.sirala strong { width: 100%; font-size: .95rem; color: var(--ana); }
+.kod .sirala strong { font-size: .95rem; color: var(--ana); }
+button:disabled { opacity: .4; cursor: default; }
+.biten { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 16px 0; border-top: 1px solid var(--cizgi); }
+.biten button { flex: none; }
+.biten .neden { color: var(--kirmizi); font-weight: 600; font-size: .93rem; }
+.geri:not(:empty) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-top: 14px; padding: 8px 16px; border-radius: 10px; background: var(--gri-ton); }
+
 .bos { padding: 56px 16px; text-align: center; color: var(--soluk); }
 
 footer { background: var(--gri-ton); padding: 28px 0 36px; font-size: .92rem; color: var(--soluk); }
@@ -193,6 +210,7 @@ footer ul { display: flex; flex-wrap: wrap; gap: 4px 28px; list-style: none; mar
 @media (max-width: 1080px) {
   .duzen { gap: 32px; grid-template-columns: 240px minmax(0, 1fr); }
   .kart { grid-template-columns: 100px minmax(0, 1fr); gap: 12px 18px; }
+  .kayitli .kadro { grid-template-columns: 100px minmax(0, 1fr); }
   .linkler, .kod { grid-column: 2; justify-items: start; }
   .link { max-width: 420px; }
   .dugme { display: inline-flex; }
@@ -206,6 +224,7 @@ footer ul { display: flex; flex-wrap: wrap; gap: 4px 28px; list-style: none; mar
 }
 @media (max-width: 520px) {
   .kart { grid-template-columns: 84px minmax(0, 1fr); gap: 12px 14px; }
+  .kayitli .kadro { grid-template-columns: 84px minmax(0, 1fr); }
   .takvim { font-size: .78rem; padding-inline: 2px; }
   .gun { font-size: 2.1rem; }
   .linkler { grid-column: 1 / -1; justify-items: stretch; }

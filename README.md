@@ -53,3 +53,9 @@ tablolarını, nitelik kodlarını ve bölüm listelerini okuyup `docs/data/osym
 Belgeler değişmedikçe yeniden indirilmez. Tek bir satır beklenen kalıba uymazsa hiçbir şey
 değiştirilmez, sayfada uyarı çıkar. Bölüm filtresi ÖSYM'nin kendi program kodlarını kullanır.
 `python -m toplayici.denetle` yayındaki her kadroyu PDF'in düz metniyle karşılaştırır.
+
+## Kaydetme ve hatırlama
+
+`docs/kayit.js` kaydedilen ilanları/kadroları ve son girilen öğrenim, puan, şehir, bölüm ve
+cinsiyet bilgisini yalnız o cihazın tarayıcısında (`localStorage`, anahtar `memur-panel`) tutar.
+Bağlantıyla gelen filtreler hatırlanan bilginin yerine geçer; "Unut" ya da "Filtreleri temizle" bilgiyi siler.

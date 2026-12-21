@@ -2,6 +2,7 @@
 // ve sayfa çizimi (yalnız tarayıcıda çalışır).
 
 import { DUZEYLER, tercihHali, tercihSekmesi, varsayilanTercih } from "./tercih.js";
+import { hatirla, hatirlananYaz, ilanBilgisi, ilanKaydet, kayitliSekmesi, oku, sayiYaz, tercihBilgisi, unut } from "./kayit.js";
 
 export const TURLER = [
   ["memur", "Memur / kadro"],
@@ -99,15 +100,19 @@ export function sartYazilari(ilan) {
   return l;
 }
 
+// Bugün biten ilan, kapanış saati geçmediyse hâlâ açıktır.
+export function kapandi(i, bugun, saat) {
+  if (!i.bitis || i.bitis > bugun) return false;
+  if (i.bitis < bugun) return true;
+  const kapanis = saat && saatMetni(i.tarih_ham);
+  return Boolean(kapanis) && saat >= kapanis;
+}
+
 export function filtrele(ilanlar, f) {
   const kelimeler = katla(f.q).split(" ").filter(Boolean);
   const sehir = katla(f.sehir);
   return ilanlar.filter((i) => {
-    if (i.bitis && i.bitis < f.bugun) return false; // bugün biten hâlâ görünür…
-    if (i.bitis === f.bugun && f.saat) { // …kapanış saati geçmediyse
-      const kapanis = saatMetni(i.tarih_ham);
-      if (kapanis && f.saat >= kapanis) return false;
-    }
+    if (kapandi(i, f.bugun, f.saat)) return false;
     if (!f.turler.has(i.tur)) return false;
     if (i.kisitlama && !f.kisitli) return false;
     if (!sartUygun(i, f)) return false;
@@ -229,7 +234,7 @@ function linkDugmesi(k, ilan) {
   return kutu;
 }
 
-function kart(ilan, bugun, simdiMs, tercihAcik) {
+export function kart(ilan, bugun, simdiMs, tercihAcik, islem = null) {
   const etiketler = el("div", { class: "etiketler" },
     el("span", { class: `etiket tur-${ilan.tur}`, text: Object.fromEntries(TURLER)[ilan.tur] || ilan.tur }));
   if (yeniMi(ilan, simdiMs)) etiketler.append(el("span", { class: "etiket yeni", text: "YENİ" }));
@@ -271,6 +276,7 @@ function kart(ilan, bugun, simdiMs, tercihAcik) {
     const d = linkDugmesi(k, ilan);
     if (d) linkler.append(d);
   }
+  if (islem) linkler.append(islem);
 
   return el("article", { class: "kart" },
     takvim,
@@ -372,6 +378,9 @@ async function tercihAc(osym, simdi) {
   document.getElementById("sekme-ilan").removeAttribute("aria-current");
   document.getElementById("sekme-tercih").setAttribute("aria-current", "page");
   const f = tercihUrlden(varsayilanTercih());
+  const sade = [...new URLSearchParams(location.search).keys()].every((k) => k === "sekme");
+  const hatirlanan = sade ? tercihBilgisi(oku().bilgi) : {};
+  Object.assign(f, hatirlanan);
   const q = document.getElementById("q");
   q.placeholder = "Unvan, kurum, şehir ya da ÖSYM kodu ara";
   q.setAttribute("aria-label", "Kadrolarda ara");
@@ -382,6 +391,11 @@ async function tercihAc(osym, simdi) {
     if (hazir) sonucBasinaDon(bolum, document.getElementById("t-filtreler"));
   });
   hazir = true;
+  if (ciz && document.getElementById("t-sayac").dataset.acik) {
+    const yazi = [Object.fromEntries(DUZEYLER)[hatirlanan.duzey], hatirlanan.bolum, hatirlanan.il,
+      hatirlanan.cinsiyet && (hatirlanan.cinsiyet === "kadin" ? "kadın" : "erkek")].filter(Boolean);
+    hatirlananYaz(document.getElementById("t-hatirla"), yazi, () => document.getElementById("t-temizle").click());
+  }
   if (ciz) q.addEventListener("input", () => { f.q = q.value; ciz(); });
 }
 
@@ -417,11 +431,23 @@ async function baslat() {
   const simdiMs = Date.now();
   const { bugun, saat } = turkiyeZamani(new Date());
   durumCiz(veri, simdiMs);
+  sayiYaz();
 
   const simdi = `${bugun}T${saat}`;
   const hal = tercihHali(veri.osym, simdi);
-  const tercihte = new URLSearchParams(location.search).get("sekme") === "tercih";
+  const sekme = new URLSearchParams(location.search).get("sekme");
+  const tercihte = sekme === "tercih";
   if (hal === "acik" || hal === "bekliyor") document.getElementById("sekme-tercih").append(el("span", { text: veri.osym.adet.toLocaleString("tr-TR") }));
+  if (sekme === "kayitli") {
+    document.title = "Kaydettiklerim";
+    document.getElementById("ilan-bolumu").hidden = true;
+    document.querySelector(".arama").hidden = true;
+    document.getElementById("kayitli-bolumu").hidden = false;
+    document.getElementById("sekme-ilan").removeAttribute("aria-current");
+    document.getElementById("sekme-kayitli").setAttribute("aria-current", "page");
+    await kayitliSekmesi(veri, simdi, bugun, saat, simdiMs);
+    return;
+  }
   telefondaKapat(document.getElementById(tercihte ? "t-filtreler" : "filtreler"));
   if (tercihte) {
     await tercihAc(veri.osym, simdi);
@@ -429,6 +455,8 @@ async function baslat() {
   }
 
   const f = filtreUrlden({ ...varsayilanFiltre(), bugun, saat });
+  const hatirlanan = location.search ? null : ilanBilgisi(oku().bilgi);
+  if (hatirlanan) Object.assign(f, hatirlanan);
   const q = document.getElementById("q");
   const sehir = document.getElementById("sehir");
   const kaynak = document.getElementById("kaynak");
@@ -443,6 +471,7 @@ async function baslat() {
 
   const sehirler = new Set();
   for (const i of veri.ilanlar) if (i.sehir) sehirler.add(i.sehir);
+  if (f.sehir) sehirler.add(f.sehir); // bugün ilanı olmayan şehir de seçili görünsün
   for (const s of [...sehirler].sort((a, b) => a.localeCompare(b, "tr"))) sehir.append(el("option", { value: s, text: s }));
   for (const [k, ad] of Object.entries(KAYNAKLAR)) kaynak.append(el("option", { value: k, text: ad }));
   for (const [k, ad] of TURLER) {
@@ -467,7 +496,7 @@ async function baslat() {
     sayac.textContent = `${sonuc.length} ilan gösteriliyor`;
     liste.replaceChildren(...grupla(sonuc, bugun).map((g) => el("section", { class: "grup" },
       el("h2", {}, g.ad, el("span", { text: `${g.ilanlar.length} ${g.ilanlar[0].tur === "duyuru" ? "duyuru" : "ilan"}` })),
-      ...g.ilanlar.map((i) => kart(i, bugun, simdiMs, hal === "acik")))));
+      ...g.ilanlar.map((i) => kart(i, bugun, simdiMs, hal === "acik", i.tur === "duyuru" ? null : ilanKaydet(i))))));
     if (!sonuc.length) liste.append(el("p", { class: "bos", text: "Bu filtrelere uyan ilan yok." }));
     const varsayilan = [...varsayilanFiltre().turler].sort().join();
     const secili = [f.sehir, f.kaynak, f.kisitli, f.ogrenim, f.kpss !== null, f.kpssYok, f.belge, [...f.turler].sort().join() !== varsayilan].filter(Boolean).length;
@@ -480,14 +509,15 @@ async function baslat() {
     sonucBasinaDon(document.getElementById("ilan-bolumu"), panel);
   }
   q.addEventListener("input", () => { f.q = q.value; yenile(); });
-  sehir.addEventListener("change", () => { f.sehir = sehir.value; yenile(); });
+  sehir.addEventListener("change", () => { f.sehir = sehir.value; hatirla("sehir", f.sehir); yenile(); });
   kaynak.addEventListener("change", () => { f.kaynak = kaynak.value; yenile(); });
   kisitli.addEventListener("change", () => { f.kisitli = kisitli.checked; yenile(); });
-  ogrenim.addEventListener("change", () => { f.ogrenim = ogrenim.value; yenile(); });
+  ogrenim.addEventListener("change", () => { f.ogrenim = ogrenim.value; hatirla("ogrenim", f.ogrenim); yenile(); });
   belge.addEventListener("change", () => { f.belge = belge.value; yenile(); });
   kpssYok.addEventListener("change", () => { f.kpssYok = kpssYok.checked; yenile(); });
   kpss.addEventListener("input", () => {
     f.kpss = puanOku(kpss.value);
+    hatirla("kpss", f.kpss);
     kpss.setAttribute("aria-invalid", String(Boolean(kpss.value.trim()) && f.kpss === null));
     yenile();
   });
@@ -497,8 +527,14 @@ async function baslat() {
     ogrenim.value = ""; belge.value = ""; kpss.value = ""; kpssYok.checked = false;
     kpss.removeAttribute("aria-invalid");
     for (const cb of turKutu.querySelectorAll("input")) cb.checked = f.turler.has(cb.value);
+    unut();
+    document.getElementById("hatirla").hidden = true;
     ciz();
   });
+  if (hatirlanan) {
+    hatirlananYaz(document.getElementById("hatirla"), [Object.fromEntries(OGRENIM)[f.ogrenim],
+      f.kpss !== null && `KPSS ${kpss.value}`, f.sehir].filter(Boolean), () => temizle.click());
+  }
   ciz();
 }
 

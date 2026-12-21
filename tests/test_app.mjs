@@ -1,3 +1,4 @@
+import { bilgiDegistir, cozumle, ilanBilgisi, ilanBul, ilanDegistir, ilanlariAyir, kadroBul, kadroDegistir, kadroTasi, kodMetni, tercihBilgisi } from "../docs/kayit.js";
 import { benzerBolumler, bolumBul, kadroFiltrele, tercihHali, varsayilanTercih } from "../docs/tercih.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -245,4 +246,61 @@ test("tercih hali: başlamadan, açıkken, bitince", () => {
 test("ÖSYM linki yalnız osym.gov.tr", () => {
   assert.ok(osymLinki("https://ais.osym.gov.tr") && osymLinki("https://osym.gov.tr/"));
   assert.ok(!osymLinki("https://sahteosym.gov.tr/") && !osymLinki("yok"));
+});
+
+// ---------------------------------------------------------------- kaydetme ve hatırlama
+
+const KI = (kod, o = {}) => I({ id: kod, bitis: "2026-12-24", kaynaklar: [{ kaynak: "iskur", anahtar: kod, link: "https://esube.iskur.gov.tr/" }], ...o });
+
+test("kayıt: bozuk veri boş listeye döner", () => {
+  for (const m of [null, "", "{", "5", '{"ilan":5,"kadro":[null,{"kod":"1"}],"bilgi":{"ogrenim":{}}}']) {
+    assert.deepEqual(cozumle(m), { ilan: [], kadro: [], bilgi: {} });
+  }
+});
+
+test("kayıt: ilan eklenir, ikinci basışta çıkar; ikinci sitede de çıkınca tanınır", () => {
+  const bos = cozumle(null), a = KI("iskur:1");
+  const k = ilanDegistir(bos, a);
+  assert.ok(ilanBul(k, a));
+  const birlesik = { ...a, kaynaklar: [{ kaynak: "kariyerkapisi", anahtar: "kariyerkapisi:9" }, ...a.kaynaklar] };
+  assert.ok(ilanBul(k, birlesik));
+  assert.equal(ilanBul(k, KI("iskur:2")), undefined);
+  assert.deepEqual(ilanDegistir(k, birlesik).ilan, []);
+});
+
+test("kayıt: açık olanlar son güne göre, süresi biten ve listeden kalkan ayrı", () => {
+  const l = [KI("a", { bitis: "2026-12-30" }), KI("b"), KI("c", { bitis: "2026-12-08" }), KI("d"), KI("e", { bitis: null }),
+    KI("s", { bitis: "2026-12-09", tarih_ham: "2026-12-09T17:00:00" })];
+  let k = cozumle(null);
+  for (const i of l) k = ilanDegistir(k, i);
+  const { acik, biten } = ilanlariAyir(k, l.filter((i) => i.id !== "d"), "2026-12-09", "18:00");
+  assert.deepEqual(acik.map((i) => i.id), ["b", "a", "e"]);
+  assert.deepEqual(biten.map((x) => [x.kayit.anahtarlar[0], x.sure]), [["c", true], ["d", false], ["s", true]]);
+});
+
+test("kayıt: tercih sırası yalnız aynı dönemde değişir, uçlarda durur", () => {
+  let k = cozumle(null);
+  for (const [d, kod] of [["1", "a"], ["0", "x"], ["1", "b"], ["1", "c"]]) k = kadroDegistir(k, d, { kod, unvan: "U", kurum: "K", il: "İ" });
+  const sira = (z) => z.kadro.map((x) => x.kod).join("");
+  assert.equal(sira(kadroTasi(k, "1", "b", -1)), "bxac");
+  assert.equal(sira(kadroTasi(k, "1", "b", 1)), "axcb");
+  assert.equal(sira(kadroTasi(k, "1", "a", -1)), "axbc");
+  assert.equal(sira(kadroTasi(k, "1", "c", 1)), "axbc");
+  assert.ok(kadroBul(k, "1", "a"));
+  assert.equal(kadroBul(k, "0", "a"), undefined);
+  assert.equal(kodMetni(k.kadro.slice(0, 2)), "1. a - U, K, İ\n2. x - U, K, İ");
+});
+
+test("hatırlama: yalnız değişen alan; düzey değişince bölüm unutulur", () => {
+  let b = bilgiDegistir({}, "ogrenim", "onlisans");
+  b = bilgiDegistir(b, "bolum", "MUHASEBE");
+  b = bilgiDegistir(b, "kpss", 62.5);
+  b = bilgiDegistir(b, "sehir", "ANKARA");
+  assert.deepEqual(ilanBilgisi(b), { ogrenim: "onlisans", sehir: "ANKARA", kpss: 62.5 });
+  assert.deepEqual(tercihBilgisi(b), { duzey: "onlisans", bolum: "MUHASEBE", il: "ANKARA", cinsiyet: "" });
+  assert.equal(tercihBilgisi(bilgiDegistir(b, "ogrenim", "onlisans")).bolum, "MUHASEBE");
+  const c = bilgiDegistir(b, "ogrenim", "lisansustu");
+  assert.deepEqual(tercihBilgisi(c), { duzey: "", bolum: "", il: "ANKARA", cinsiyet: "" });
+  assert.equal(ilanBilgisi(bilgiDegistir(b, "kpss", null)).kpss, null);
+  assert.deepEqual(ilanBilgisi({}), { ogrenim: "", sehir: "", kpss: null });
 });
