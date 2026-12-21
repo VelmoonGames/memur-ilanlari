@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-21T13:33:34+03:00",
+ "guncelleme": "2026-12-21T13:57:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-21T13:33:34+03:00",
+   "son_basari": "2026-12-21T13:57:34+03:00",
    "adet": 56,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-21T13:33:34+03:00",
+   "son_basari": "2026-12-21T13:57:34+03:00",
    "adet": 123,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-21T13:33:34+03:00",
+   "son_basari": "2026-12-21T13:57:34+03:00",
    "adet": 120,
    "hata": null
   }
@@ -46,6 +46,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -73,6 +87,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -100,6 +126,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ilkogretim",
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -127,6 +166,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -154,6 +203,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -181,6 +240,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -208,6 +278,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -235,6 +317,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -268,6 +362,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -295,6 +402,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -322,6 +443,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -349,6 +483,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -376,6 +522,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -403,6 +561,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -430,6 +600,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -457,6 +639,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -484,6 +678,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -511,6 +720,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -538,6 +762,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -565,6 +804,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -592,6 +846,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -619,6 +887,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -646,6 +929,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -673,6 +971,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -700,6 +1012,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -727,6 +1053,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -754,6 +1095,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -781,6 +1137,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -808,6 +1179,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -835,6 +1221,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -862,6 +1262,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -889,6 +1303,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -916,6 +1344,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -943,6 +1385,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -970,6 +1427,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -997,6 +1469,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1024,6 +1511,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1051,6 +1552,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1078,6 +1593,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1105,6 +1635,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1132,6 +1677,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1159,6 +1718,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1186,6 +1760,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1213,6 +1802,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1240,6 +1844,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1267,6 +1885,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1294,6 +1927,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1321,6 +1968,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1348,6 +2010,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1375,6 +2051,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1402,6 +2092,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1429,6 +2133,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1456,6 +2174,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1483,6 +2215,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1510,6 +2257,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1537,6 +2298,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1564,6 +2339,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1591,6 +2380,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1618,6 +2421,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1645,6 +2462,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1672,6 +2503,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1699,6 +2544,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1726,6 +2585,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1753,6 +2626,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1780,6 +2667,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1807,6 +2708,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1834,6 +2749,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1861,6 +2791,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1888,6 +2833,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1915,6 +2874,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1942,6 +2915,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1969,6 +2956,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -1996,6 +2997,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2023,6 +3038,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2050,6 +3079,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2077,6 +3120,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2104,6 +3161,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2131,6 +3202,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2158,6 +3243,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2185,6 +3284,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2212,6 +3325,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2239,6 +3366,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2266,6 +3407,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2293,6 +3448,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2320,6 +3489,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2347,6 +3530,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2374,6 +3571,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2401,6 +3612,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2428,6 +3653,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2455,6 +3694,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2482,6 +3735,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2509,6 +3776,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2536,6 +3815,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2563,6 +3854,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2590,6 +3891,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2617,6 +3929,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2644,6 +3968,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2671,6 +4007,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2698,6 +4035,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ehliyet",
+     "bilgisayar"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -2725,6 +4075,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2752,6 +4114,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2779,6 +4153,16 @@
     }
    ],
    "kurum_duyurusu": true,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2806,6 +4190,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": null
   },
   {
@@ -2833,6 +4218,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2860,6 +4257,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -2887,6 +4296,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": null
   },
   {
@@ -2914,6 +4324,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -2941,6 +4367,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -2968,6 +4406,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-11T00:36:45+03:00"
   },
   {
@@ -2995,6 +4445,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -3022,6 +4486,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -3049,6 +4527,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -3076,6 +4564,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -3103,6 +4601,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -3130,6 +4639,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -3157,6 +4667,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3184,6 +4695,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3211,6 +4730,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3238,6 +4765,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3265,6 +4800,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3292,6 +4835,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3319,6 +4870,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3346,6 +4898,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3373,6 +4933,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3400,6 +4968,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3427,6 +5003,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3454,6 +5038,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3481,6 +5066,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3508,6 +5101,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -3535,6 +5140,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -3562,6 +5181,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3589,6 +5216,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3616,6 +5251,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3643,6 +5286,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -3670,6 +5314,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 75,
+     "max": 75
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -3697,6 +5355,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -3724,6 +5392,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "ekpss"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3751,6 +5429,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3778,6 +5466,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3805,6 +5505,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3832,6 +5544,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3859,6 +5583,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3886,6 +5622,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -3913,6 +5664,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -3940,6 +5692,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -3967,6 +5731,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 75,
+     "max": 75
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -3994,6 +5772,24 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet",
+     "ustalik",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -4021,6 +5817,24 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet",
+     "ustalik",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -4048,6 +5862,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4075,6 +5900,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4102,6 +5938,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4129,6 +5976,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4156,6 +6014,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4183,6 +6052,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4210,6 +6090,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4237,6 +6128,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4264,6 +6166,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4291,6 +6204,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4318,6 +6242,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4345,6 +6280,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4372,6 +6318,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4399,6 +6356,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4426,6 +6394,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4453,6 +6432,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4480,6 +6470,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4507,6 +6508,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4534,6 +6546,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4561,6 +6584,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4588,6 +6622,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4615,6 +6660,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4642,6 +6698,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4669,6 +6736,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4696,6 +6774,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4723,6 +6812,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4750,6 +6850,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4777,6 +6888,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4804,6 +6926,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4831,6 +6964,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4858,6 +7002,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4885,6 +7040,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4912,6 +7078,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4939,6 +7116,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4966,6 +7154,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -4999,6 +7198,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5026,6 +7236,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -5053,6 +7277,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -5086,6 +7324,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -5113,6 +7365,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -5140,6 +7404,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -5167,6 +7443,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5194,6 +7480,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-12T00:27:22+03:00"
   },
   {
@@ -5221,6 +7508,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-12T00:27:22+03:00"
   },
   {
@@ -5248,6 +7547,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5275,6 +7575,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5302,6 +7614,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5335,6 +7659,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5362,6 +7700,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5389,6 +7740,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5416,6 +7780,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -5443,6 +7817,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -5470,6 +7856,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-10T00:11:46+03:00"
   },
   {
@@ -5497,6 +7895,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5524,6 +7934,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5551,6 +7973,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5578,6 +8012,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5605,6 +8040,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5638,6 +8087,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-14T18:50:11+03:00"
   },
   {
@@ -5665,6 +8115,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5692,6 +8156,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5719,6 +8197,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -5746,6 +8234,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -5773,6 +8272,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -5800,6 +8311,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5827,6 +8348,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5854,6 +8387,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5881,6 +8426,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5908,6 +8465,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -5935,6 +8504,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
@@ -5962,6 +8547,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -5989,6 +8590,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6016,6 +8627,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6043,6 +8666,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6070,6 +8705,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -6097,6 +8733,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -6124,6 +8761,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -6151,6 +8789,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -6178,6 +8817,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6205,6 +8845,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6232,6 +8873,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": null,
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6259,6 +8908,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6286,6 +8945,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6319,6 +8991,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6352,6 +9036,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -6379,6 +9075,17 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6406,6 +9113,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 70
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6433,6 +9156,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 70
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6460,6 +9199,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
@@ -6487,6 +9236,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -6514,6 +9271,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6541,6 +9308,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6568,6 +9345,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -6595,6 +9384,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -6622,6 +9423,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -6649,6 +9464,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -6676,6 +9505,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6703,6 +9542,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": null,
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6730,6 +9577,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6757,6 +9620,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6784,6 +9663,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6811,6 +9700,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6838,6 +9739,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6865,6 +9767,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6892,6 +9806,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "istege"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6919,6 +9845,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6946,6 +9873,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -6973,6 +9914,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7000,6 +9951,14 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": null,
+    "belgeler": null
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7027,6 +9986,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7054,6 +10014,16 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7081,6 +10051,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7108,6 +10092,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7135,6 +10132,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7162,6 +10171,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 75,
+     "max": 75
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7189,6 +10212,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7216,6 +10254,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -7243,6 +10293,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -7270,6 +10332,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-11T14:45:55+03:00"
   },
   {
@@ -7303,6 +10377,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -7330,6 +10416,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7357,6 +10455,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7384,6 +10495,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": null,
+    "belgeler": [
+     "ehliyet",
+     "ustalik",
+     "myk",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7411,6 +10537,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": null,
+    "belgeler": [
+     "ehliyet",
+     "ustalik",
+     "myk",
+     "guvenlik"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7438,6 +10579,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7465,6 +10620,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7492,6 +10659,19 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7519,6 +10699,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7546,6 +10738,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7573,6 +10777,7 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": null,
    "ilk_gorulme": null
   },
   {
@@ -7600,6 +10805,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": null
   },
   {
@@ -7627,6 +10844,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 55,
+     "max": 55
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7654,6 +10885,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 80
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
   },
   {
@@ -7681,6 +10927,21 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 80
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7708,6 +10969,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7735,6 +11010,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 65,
+     "max": 65
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7762,6 +11051,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": null
   },
   {
@@ -7789,6 +11092,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 65,
+     "max": 65
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7816,6 +11133,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet",
+     "dil"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7843,6 +11176,20 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7870,6 +11217,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7897,6 +11256,18 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": []
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7924,6 +11295,22 @@
     }
    ],
    "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 65,
+     "max": 65
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   }
  ],
