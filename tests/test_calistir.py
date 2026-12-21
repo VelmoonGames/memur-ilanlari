@@ -105,3 +105,20 @@ def test_normal_azalma_kabul():
     v2 = calistir(BUGUN, SONRA, {KAMUILAN: lambda: _n(KAMUILAN, 12)}, v1)
     assert v2["kaynak_durum"][KAMUILAN]["ok"] is True
     assert len(v2["ilanlar"]) == 12
+
+
+def test_sartlar_kayda_eklenir_ve_ayrinti_hatasi_listeyi_bozmaz():
+    from datetime import date, datetime, timezone
+
+    from toplayici.calistir import calistir
+    from toplayici.model import Ilan
+    i = Ilan(kaynak="iskur", kaynak_id="1", kurum="K", baslik="B", link="https://x", bitis=date(2026, 12, 25))
+    metin = "yasal işlem yapma hakları saklıdır Öğrenim ve Kişisel Bilgiler MAKİNE Lisans × İlan Geri"
+    simdi = datetime(2026, 12, 21, tzinfo=timezone.utc)
+    v = calistir(simdi.date(), simdi, {"iskur": lambda: [i]}, None, lambda ham: {"iskur:1": metin})
+    assert v["ilanlar"][0]["sartlar"]["ogrenim"] == ["lisans"]
+
+    def patla(ham):
+        raise RuntimeError
+    v = calistir(simdi.date(), simdi, {"iskur": lambda: [i]}, None, patla)
+    assert len(v["ilanlar"]) == 1 and v["ilanlar"][0]["sartlar"] is None

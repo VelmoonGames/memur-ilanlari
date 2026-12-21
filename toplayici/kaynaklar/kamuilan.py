@@ -38,6 +38,20 @@ def _kayit(a) -> tuple[str, str, str] | None:
     return _temiz(k.get_text()), baslik, tarih
 
 
+def _kid(kurum: str, baslik: str, tarih_ham: str) -> str:
+    return hashlib.sha1(f"{kurum}|{baslik}|{tarih_ham}".encode()).hexdigest()[:12]
+
+
+def ayrinti_yollari(icerik: str) -> dict[str, str]:
+    """{kaynak_id: ilanDetay.aspx?kod=...} — yollar yalnız sayfayı alan oturumda çalışır."""
+    yollar = {}
+    for a in BeautifulSoup(icerik, "html.parser").select('a[href^="ilanDetay"]'):
+        k = _kayit(a)
+        if k:
+            yollar.setdefault(_kid(*k), a["href"])
+    return yollar
+
+
 def parse(icerik: str, bugun: date) -> list[Ilan]:
     b = BeautifulSoup(icerik, "html.parser")
     gorulen: dict[str, Ilan] = {}
@@ -46,7 +60,7 @@ def parse(icerik: str, bugun: date) -> list[Ilan]:
         if not k or not k[0] or not k[1]:
             continue
         kurum, baslik, tarih_ham = k
-        kid = hashlib.sha1(f"{kurum}|{baslik}|{tarih_ham}".encode()).hexdigest()[:12]
+        kid = _kid(*k)
         if kid in gorulen:
             continue
         bas, bit = tr_aralik(tarih_ham, bugun)

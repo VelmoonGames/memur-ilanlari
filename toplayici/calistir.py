@@ -16,6 +16,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable
 
+from toplayici import sartlar
 from toplayici.birlestir import birlestir
 from toplayici.model import Ilan
 
@@ -39,7 +40,8 @@ class _AniDusus(Exception):
 
 
 def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], list[Ilan]]],
-             onceki: dict | None) -> dict:
+             onceki: dict | None,
+             metinler: Callable[[dict], dict[str, str | None]] | None = None) -> dict:
     onceki = onceki or {}
     simdi_s = simdi.isoformat()
     durum, ham = {}, {}
@@ -75,7 +77,15 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
                for i in tum}
 
     kayitlar = birlestir(tum)
+    try:
+        metin = metinler(ham) if metinler else {}
+    except Exception:  # noqa: BLE001 — şartlar okunamasa da liste yayımlanır
+        log.exception("ilan ayrıntıları okunamadı")
+        metin = {}
+    baslik = {i.anahtar: (i.kaynak, i.baslik) for i in tum}
     for k in kayitlar:
+        k["sartlar"] = sartlar.birlesik([sartlar.cikar(*baslik[x["anahtar"]], metin.get(x["anahtar"]))
+                                         for x in k["kaynaklar"]])
         zamanlar = [gorulme.get(x["anahtar"]) for x in k["kaynaklar"]]
         # Üyelerden biri bile eskiden beri biliniyorsa ilan yeni değildir.
         k["ilk_gorulme"] = None if any(z is None for z in zamanlar) else min(zamanlar)
@@ -181,6 +191,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _calistir_ve_yaz(yerel: bool) -> int:
+    from toplayici import ayrinti
     from toplayici.http import oturum
     from toplayici.kaynaklar import iskur, kamuilan, kariyer
     from toplayici.model import ISKUR, KAMUILAN, KARIYER
@@ -194,11 +205,14 @@ def _calistir_ve_yaz(yerel: bool) -> int:
         ISKUR: lambda: iskur.topla(s, bugun),
     }
     onceki = json.loads(VERI.read_text(encoding="utf-8")) if VERI.exists() else None
-    veri = calistir(bugun, simdi, kaynaklar, onceki)
+    veri = calistir(bugun, simdi, kaynaklar, onceki, lambda ham: ayrinti.metinler(ham, simdi))
     for ad, d in veri["kaynak_durum"].items():
         log.info("%s: %s, %s ilan%s", ad, "tamam" if d["ok"] else "HATA", d["adet"],
                  f" — {d['hata']}" if d["hata"] else "")
     log.info("toplam %d kayıt", len(veri["ilanlar"]))
+    okunan = [k["sartlar"] or {} for k in veri["ilanlar"]]
+    log.info("şartlar: öğrenim %d, KPSS %d ilanda okundu",
+             sum(bool(s.get("ogrenim")) for s in okunan), sum(bool(s.get("kpss")) for s in okunan))
 
     VERI.parent.mkdir(parents=True, exist_ok=True)
     gecici = VERI.with_suffix(".tmp")

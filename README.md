@@ -37,3 +37,10 @@ node --test tests/test_app.mjs
 python -m toplayici.calistir --yerel   # GitHub'a göndermeden dene
 python -m http.server -d docs          # sayfayı yerelde aç
 ```
+
+## Şart filtreleri (öğrenim, KPSS, belge)
+
+`toplayici/ayrinti.py` her ilanın ayrıntı sayfasını/PDF'ini bir kez okuyup `kayit/ayrinti.json`
+içinde saklar (48 saatte bir tazeler); `toplayici/sartlar.py` metinden şartları çıkarır. Emin
+olunamayan şart boş kalır ve sayfa o ilanı gizlemez. İŞKUR'da öğrenim ayrı bir alandır, diğer
+kaynaklarda metinden okunur ("İlanda geçen öğrenim").

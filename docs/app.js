@@ -14,6 +14,21 @@ export const KAYNAKLAR = {
   kamuilan: "kamuilan",
   iskur: "İŞKUR",
 };
+export const OGRENIM = [
+  ["ilkogretim", "İlköğretim"],
+  ["ortaogretim", "Ortaöğretim (lise)"],
+  ["onlisans", "Önlisans"],
+  ["lisans", "Lisans"],
+  ["lisansustu", "Yüksek lisans / doktora"],
+];
+export const BELGELER = [
+  ["ehliyet", "Ehliyet / SRC"],
+  ["ustalik", "Ustalık / kalfalık"],
+  ["myk", "Mesleki yeterlilik (MYK)"],
+  ["bilgisayar", "Bilgisayar sertifikası"],
+  ["dil", "Yabancı dil belgesi"],
+  ["guvenlik", "Güvenlik görevlisi kartı"],
+];
 const KISITLAMA = {
   engelli: "Yalnız engelli adaylar",
   eski_hukumlu: "Yalnız eski hükümlü / TMY",
@@ -33,11 +48,53 @@ export function katla(s) {
 
 export function varsayilanFiltre() {
   return { q: "", sehir: "", kaynak: "", kisitli: false,
+    ogrenim: "", kpss: null, kpssYok: false, belge: "",
     turler: new Set(["memur", "sozlesmeli", "isci", "diger"]) };
 }
 
 function aramaMetni(i) {
   return katla([i.kurum, i.baslik, i.sehir, i.kategori_ham, i.tarih_ham].join(" "));
+}
+
+// Şart filtreleri yalnız EMİN olunca eler: okunamayan şart (null) hiçbir zaman ilanı gizlemez.
+export function sartUygun(ilan, f) {
+  const s = ilan.sartlar || {};
+  if (f.ogrenim && s.ogrenim && !s.ogrenim.includes(f.ogrenim)) return false;
+  if (f.kpss !== null && s.kpss?.durum === "puan" && s.kpss.min > f.kpss) return false;
+  if (f.kpssYok && s.kpss && !["yok", "istege"].includes(s.kpss.durum)) return false;
+  if (f.belge && s.belgeler && !s.belgeler.includes(f.belge)) return false;
+  return true;
+}
+
+// "72,5" → 72.5; boş ya da 0–100 dışı → null (filtre uygulanmaz)
+export function puanOku(metin) {
+  const m = String(metin ?? "").trim().replace(",", ".");
+  if (!/^\d{1,3}(\.\d+)?$/.test(m)) return null;
+  const n = Number(m);
+  return n <= 100 ? n : null;
+}
+
+// Karttaki şart satırları: [{ yazi, eksik }]
+export function sartYazilari(ilan) {
+  const s = ilan.sartlar || {};
+  if (!s.ogrenim && !s.kpss && !s.belgeler) return [{ yazi: "Şartları okunamadı, ilana bakın", eksik: true }];
+  const l = [];
+  if (s.ogrenim) {
+    const ad = Object.fromEntries(OGRENIM);
+    l.push({ yazi: `${s.ogrenim_kesin ? "Öğrenim" : "İlanda geçen öğrenim"}: ${OGRENIM.filter(([k]) => s.ogrenim.includes(k)).map(([k]) => ad[k]).join(", ")}` });
+  } else l.push({ yazi: "Öğrenim şartı okunamadı, ilana bakın", eksik: true });
+  const k = s.kpss;
+  if (!k) l.push({ yazi: "KPSS şartı okunamadı, ilana bakın", eksik: true });
+  else if (k.durum === "yok") l.push({ yazi: "İlanda KPSS geçmiyor" });
+  else if (k.durum === "istege") l.push({ yazi: "KPSS puanı olmayan da başvurabilir" });
+  else if (k.durum === "ekpss") l.push({ yazi: "EKPSS (engelli sınavı) isteniyor" });
+  else if (k.durum === "var") l.push({ yazi: "KPSS isteniyor, taban puanı ilanda" });
+  else l.push({ yazi: k.min === k.max ? `KPSS: en az ${k.min}` : `KPSS: en az ${k.min}–${k.max}, kadroya göre` });
+  if (s.belgeler?.length) {
+    const ad = Object.fromEntries(BELGELER);
+    l.push({ yazi: `İlanda geçen belge: ${s.belgeler.map((b) => ad[b] || b).join(", ")}` });
+  }
+  return l;
 }
 
 export function filtrele(ilanlar, f) {
@@ -51,6 +108,7 @@ export function filtrele(ilanlar, f) {
     }
     if (!f.turler.has(i.tur)) return false;
     if (i.kisitlama && !f.kisitli) return false;
+    if (!sartUygun(i, f)) return false;
     if (f.kaynak && !i.kaynaklar.some((k) => k.kaynak === f.kaynak)) return false;
     // Şehir bilgisi olan ilanda yalnız o şehir geçerli (kurum başka ilde olabilir);
     // olmayanda kurum adında şehir geçiyorsa (ör. "ANKARA ÜNİVERSİTESİ") eşleşir.
@@ -208,6 +266,8 @@ function kart(ilan, bugun, simdiMs) {
       el("h3", { text: ilan.kurum }),
       el("p", { class: "baslik", text: ilan.baslik }),
       durum,
+      ilan.tur === "duyuru" ? null : el("ul", { class: "sartlar" },
+        ...sartYazilari(ilan).map((s) => el("li", { class: s.eksik ? "eksik" : "", text: s.yazi }))),
       detay.length ? el("p", { class: "detay", text: detay.join(" · ") }) : null),
     linkler);
 }
@@ -243,6 +303,10 @@ function filtreUrlden(f) {
   if (p.has("kaynak")) f.kaynak = p.get("kaynak");
   if (p.has("tur")) f.turler = new Set(p.get("tur").split(",").filter(Boolean));
   f.kisitli = p.get("kisitli") === "1";
+  if (OGRENIM.some(([k]) => k === p.get("ogrenim"))) f.ogrenim = p.get("ogrenim");
+  if (BELGELER.some(([k]) => k === p.get("belge"))) f.belge = p.get("belge");
+  f.kpss = puanOku(p.get("kpss"));
+  f.kpssYok = p.get("kpssyok") === "1";
   return f;
 }
 
@@ -255,6 +319,10 @@ function filtreUrlye(f) {
   const tur = [...f.turler].sort().join(",");
   if (tur !== vars) p.set("tur", tur);
   if (f.kisitli) p.set("kisitli", "1");
+  if (f.ogrenim) p.set("ogrenim", f.ogrenim);
+  if (f.kpss !== null) p.set("kpss", f.kpss);
+  if (f.kpssYok) p.set("kpssyok", "1");
+  if (f.belge) p.set("belge", f.belge);
   const s = p.toString();
   history.replaceState(null, "", s ? `?${s}` : location.pathname);
 }
@@ -281,6 +349,12 @@ async function baslat() {
   const kaynak = document.getElementById("kaynak");
   const kisitli = document.getElementById("kisitli");
   const turKutu = document.getElementById("turler");
+  const ogrenim = document.getElementById("ogrenim");
+  const kpss = document.getElementById("kpss");
+  const kpssYok = document.getElementById("kpssyok");
+  const belge = document.getElementById("belge");
+  for (const [k, ad] of OGRENIM) ogrenim.append(el("option", { value: k, text: ad }));
+  for (const [k, ad] of BELGELER) belge.append(el("option", { value: k, text: ad }));
 
   const sehirler = new Set();
   for (const i of veri.ilanlar) if (i.sehir) sehirler.add(i.sehir);
@@ -296,6 +370,8 @@ async function baslat() {
     turKutu.append(el("label", { class: "cip" }, cb, el("span", { text: ad })));
   }
   q.value = f.q; sehir.value = f.sehir; kaynak.value = f.kaynak; kisitli.checked = f.kisitli;
+  ogrenim.value = f.ogrenim; belge.value = f.belge; kpssYok.checked = f.kpssYok;
+  kpss.value = f.kpss === null ? "" : String(f.kpss).replace(".", ",");
 
   // Telefonda filtreler kapalı başlar; kaç filtrenin açık olduğu başlıkta yazar.
   const panel = document.getElementById("filtreler");
@@ -314,7 +390,7 @@ async function baslat() {
       ...g.ilanlar.map((i) => kart(i, bugun, simdiMs)))));
     if (!sonuc.length) liste.append(el("p", { class: "bos", text: "Bu filtrelere uyan ilan yok." }));
     const varsayilan = [...varsayilanFiltre().turler].sort().join();
-    const secili = [f.sehir, f.kaynak, f.kisitli, [...f.turler].sort().join() !== varsayilan].filter(Boolean).length;
+    const secili = [f.sehir, f.kaynak, f.kisitli, f.ogrenim, f.kpss !== null, f.kpssYok, f.belge, [...f.turler].sort().join() !== varsayilan].filter(Boolean).length;
     filtreSayisi.textContent = secili ? `(${secili} seçili)` : "";
     temizle.hidden = !secili && !f.q;
     filtreUrlye(f);
@@ -332,9 +408,19 @@ async function baslat() {
   sehir.addEventListener("change", () => { f.sehir = sehir.value; yenile(); });
   kaynak.addEventListener("change", () => { f.kaynak = kaynak.value; yenile(); });
   kisitli.addEventListener("change", () => { f.kisitli = kisitli.checked; yenile(); });
+  ogrenim.addEventListener("change", () => { f.ogrenim = ogrenim.value; yenile(); });
+  belge.addEventListener("change", () => { f.belge = belge.value; yenile(); });
+  kpssYok.addEventListener("change", () => { f.kpssYok = kpssYok.checked; yenile(); });
+  kpss.addEventListener("input", () => {
+    f.kpss = puanOku(kpss.value);
+    kpss.setAttribute("aria-invalid", String(Boolean(kpss.value.trim()) && f.kpss === null));
+    yenile();
+  });
   temizle.addEventListener("click", () => {
     Object.assign(f, varsayilanFiltre());
     q.value = ""; sehir.value = ""; kaynak.value = ""; kisitli.checked = false;
+    ogrenim.value = ""; belge.value = ""; kpss.value = ""; kpssYok.checked = false;
+    kpss.removeAttribute("aria-invalid");
     for (const cb of turKutu.querySelectorAll("input")) cb.checked = f.turler.has(cb.value);
     ciz();
   });

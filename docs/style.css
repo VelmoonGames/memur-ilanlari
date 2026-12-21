@@ -67,7 +67,7 @@ h1, h2, .gun { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, 
 
 /* Yerleşim */
 .duzen { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 48px; padding-top: 28px; padding-bottom: 64px; }
-aside { position: sticky; top: 104px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; padding: 4px; margin: -4px; }
+aside { position: sticky; top: 104px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; padding: 4px 10px 4px 4px; margin: -4px; scrollbar-width: thin; scrollbar-color: var(--cizgi) transparent; }
 summary { display: none; }
 .filtre-ic { display: grid; gap: 18px; }
 
@@ -76,6 +76,13 @@ select {
   width: 100%; height: 44px; padding: 0 12px; font: inherit; font-weight: 400;
   color: var(--yazi); background: var(--zemin); border: 1px solid var(--kenar); border-radius: 8px;
 }
+.alan input {
+  width: 100%; height: 44px; padding: 0 12px; font: inherit; font-weight: 400;
+  color: var(--yazi); background: var(--zemin); border: 1px solid var(--kenar); border-radius: 8px;
+}
+.alan input::placeholder { color: var(--soluk); opacity: 1; }
+.alan input[aria-invalid="true"] { border-color: var(--kirmizi); }
+.kpss { display: grid; gap: 10px; }
 .ipucu { margin-top: -10px; font-size: .84rem; color: var(--soluk); }
 fieldset { border: 0; padding: 0; margin: 0; }
 legend { padding: 0; margin-bottom: 8px; font-weight: 600; font-size: .95rem; }
@@ -91,7 +98,7 @@ legend { padding: 0; margin-bottom: 8px; font-weight: 600; font-size: .95rem; }
 .onay { display: flex; gap: 10px; font-size: .92rem; cursor: pointer; }
 .onay input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--ana); }
 
-select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible,
+select:focus-visible, .alan input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible,
 .onay input:focus-visible, .cip input:focus-visible + span { outline: 3px solid var(--ana); outline-offset: 2px; }
 
 /* Bilgi ve uyarı */
@@ -129,6 +136,8 @@ button:hover { background: var(--ton); }
 .kalan { margin-top: 8px; font-weight: 600; color: var(--ana); font-size: .95rem; }
 .kalan.acil, .kalan.belirsiz { color: var(--kirmizi); }
 .kalan.duyuru { color: var(--yazi); }
+.sartlar { list-style: none; margin: 6px 0 0; padding: 0; font-size: .93rem; }
+.sartlar .eksik { color: var(--soluk); font-style: italic; }
 .detay { margin-top: 4px; color: var(--soluk); font-size: .9rem; }
 
 .etiketler { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }

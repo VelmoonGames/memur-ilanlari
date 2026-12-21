@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla } from "../docs/app.js";
+import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla, sartUygun, puanOku, sartYazilari } from "../docs/app.js";
 
 const I = (o) => ({ id: o.id || "x", kurum: "K", baslik: "B", sehir: null, bitis: "2026-12-20",
   tarih_ham: "", kategori_ham: "", tur: "memur", kisitlama: "", ilk_gorulme: null,
@@ -140,4 +140,53 @@ test("test_grupla_kalan_sureye_gore", () => {
 
 test("test_grupla_bos_grup_gostermez", () => {
   assert.deepEqual(grupla([], "2026-12-09"), []);
+});
+
+const S = (sartlar) => I({ sartlar });
+const uy = (sartlar, o) => sartUygun(S(sartlar), F(o));
+
+test("test_okunamayan_sart_ilani_gizlemez", () => {
+  const hepsi = { ogrenim: "lisans", kpss: 10, kpssYok: true, belge: "ehliyet" };
+  assert.ok(uy(undefined, hepsi));
+  assert.ok(uy({ ogrenim: null, kpss: null, belgeler: null }, hepsi));
+  assert.equal(filtrele([S(undefined)], F(hepsi)).length, 1);
+});
+
+test("test_ogrenim_filtresi", () => {
+  const s = { ogrenim: ["onlisans", "lisans"], kpss: null, belgeler: [] };
+  assert.ok(uy(s, { ogrenim: "lisans" }));
+  assert.ok(uy(s, { ogrenim: "onlisans" }));
+  assert.ok(!uy(s, { ogrenim: "ortaogretim" }));
+});
+
+test("test_kpss_filtresi", () => {
+  const p = (min, max) => ({ ogrenim: null, belgeler: [], kpss: { durum: "puan", min, max } });
+  assert.ok(uy(p(60, 60), { kpss: 60 }));
+  assert.ok(!uy(p(70, 70), { kpss: 69.9 }));
+  assert.ok(uy(p(60, 80), { kpss: 65 })); // en düşük taban esas
+  const d = (durum) => ({ ogrenim: null, belgeler: [], kpss: { durum } });
+  assert.ok(uy(d("var"), { kpss: 10 }));
+  assert.ok(uy(d("yok"), { kpss: 10 }));
+  assert.ok(uy(d("yok"), { kpssYok: true }));
+  assert.ok(!uy(d("var"), { kpssYok: true }));
+  assert.ok(uy(d("istege"), { kpssYok: true })); // KPSS puanı olmayan da başvurabiliyor
+  assert.ok(!uy(p(60, 60), { kpssYok: true }));
+});
+
+test("test_belge_filtresi", () => {
+  assert.ok(uy({ belgeler: ["ehliyet"] }, { belge: "ehliyet" }));
+  assert.ok(!uy({ belgeler: [] }, { belge: "ehliyet" }));
+});
+
+test("test_puan_oku", () => {
+  assert.equal(puanOku("72,5"), 72.5);
+  assert.equal(puanOku(" 60 "), 60);
+  for (const x of ["", null, "abc", "101", "-5", "7 2"]) assert.equal(puanOku(x), null);
+});
+
+test("test_sart_yazilari", () => {
+  assert.deepEqual(sartYazilari(I({})).map((x) => x.yazi), ["Şartları okunamadı, ilana bakın"]);
+  assert.deepEqual(sartYazilari(S({ ogrenim: ["lisans", "onlisans"], ogrenim_kesin: true, kpss: { durum: "puan", min: 60, max: 70 }, belgeler: ["ehliyet"] })).map((x) => x.yazi),
+    ["Öğrenim: Önlisans, Lisans", "KPSS: en az 60–70, kadroya göre", "İlanda geçen belge: Ehliyet / SRC"]);
+  assert.ok(sartYazilari(S({ ogrenim: null, kpss: { durum: "yok" }, belgeler: [] }))[0].eksik);
 });
