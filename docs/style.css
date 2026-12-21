@@ -51,6 +51,15 @@ h1, h2, .gun { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, 
 .ust h1 { font-size: clamp(1.8rem, 4.5vw, 2.9rem); line-height: 1.08; font-weight: 700; letter-spacing: -.02em; }
 .ust p { margin-top: 8px; color: var(--ust-soluk); }
 .ust .guncelleme { margin-top: 2px; font-size: .9rem; }
+.sekmeler { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.sekmeler a {
+  display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 16px; border-radius: 8px;
+  color: #fff; font-weight: 600; text-decoration: none; border: 1px solid #8d9bf0;
+}
+.sekmeler a:hover { background: #3348c9; }
+.sekmeler a[aria-current] { background: #fff; border-color: #fff; color: #2338b5; }
+.sekmeler span { font-weight: 400; }
+.sekmeler a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 .arama { position: sticky; top: 0; z-index: 2; background: var(--ust); padding: 12px 0 16px; }
 .arama .ic { position: relative; }
 .arama svg {
@@ -154,6 +163,27 @@ button:hover { background: var(--ton); }
 }
 .dugme:hover { background: var(--ana); color: var(--ana-ustu); }
 
+/* KPSS tercih kadroları */
+.tercih-bilgi:not(:empty) { margin-bottom: 20px; }
+.tercih-bilgi h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+.tercih-bilgi .sure { margin: 4px 0 8px; font-weight: 600; color: var(--kirmizi); }
+.baglantilar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.kadro { grid-template-columns: 108px minmax(0, 1fr) 130px; }
+.kadro .takvim { padding-block: 12px; }
+.yer { margin-top: 3px; font-weight: 600; color: var(--ana); font-size: .95rem; }
+.kosullar { margin-top: 8px; font-size: .93rem; }
+.kosullar p { margin-top: 4px; }
+.kosullar ul { margin: 2px 0 0; padding-left: 20px; }
+.kosullar li { overflow-wrap: break-word; }
+.kosullar .eksik { color: var(--soluk); font-style: italic; }
+.kosullar a { color: var(--ana); }
+.kosullar details { border: 0; }
+.kosullar summary { display: list-item; padding: 4px 0; font-weight: 400; color: var(--ana); cursor: pointer; }
+.kod { font-size: .85rem; color: var(--soluk); }
+.kod strong { display: block; font-size: 1.1rem; color: var(--yazi); font-variant-numeric: tabular-nums; }
+.daha { display: block; width: 100%; margin-top: 8px; }
+.alan input:disabled { opacity: .6; }
+
 .bos { padding: 56px 16px; text-align: center; color: var(--soluk); }
 
 footer { background: var(--gri-ton); padding: 28px 0 36px; font-size: .92rem; color: var(--soluk); }
@@ -163,7 +193,7 @@ footer ul { display: flex; flex-wrap: wrap; gap: 4px 28px; list-style: none; mar
 @media (max-width: 1080px) {
   .duzen { gap: 32px; grid-template-columns: 240px minmax(0, 1fr); }
   .kart { grid-template-columns: 100px minmax(0, 1fr); gap: 12px 18px; }
-  .linkler { grid-column: 2; justify-items: start; }
+  .linkler, .kod { grid-column: 2; justify-items: start; }
   .link { max-width: 420px; }
   .dugme { display: inline-flex; }
 }
@@ -179,6 +209,8 @@ footer ul { display: flex; flex-wrap: wrap; gap: 4px 28px; list-style: none; mar
   .takvim { font-size: .78rem; padding-inline: 2px; }
   .gun { font-size: 2.1rem; }
   .linkler { grid-column: 1 / -1; justify-items: stretch; }
+  .kod { grid-column: 2; }
+  .sekmeler a { flex: 1 1 auto; justify-content: center; padding-inline: 12px; }
   .link { max-width: none; }
   .dugme { display: flex; }
 }

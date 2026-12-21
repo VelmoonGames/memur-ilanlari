@@ -12,8 +12,12 @@
 <header class="ust">
   <div class="ic">
     <h1>Kamu personel ilanları</h1>
-    <p>Kariyer Kapısı, kamuilan ve İŞKUR kamu ilanları tek listede.</p>
+    <p>Kariyer Kapısı, kamuilan ve İŞKUR ilanları ile ÖSYM tercih kadroları tek yerde.</p>
     <p id="guncelleme" class="guncelleme"></p>
+    <nav class="sekmeler" aria-label="Bölümler">
+      <a id="sekme-ilan" href="./" aria-current="page">İlanlar</a>
+      <a id="sekme-tercih" href="?sekme=tercih">KPSS tercih kadroları</a>
+    </nav>
   </div>
 </header>
 
@@ -24,7 +28,7 @@
   </div>
 </div>
 
-<div class="ic duzen">
+<div class="ic duzen" id="ilan-bolumu">
   <aside aria-label="Filtreler">
     <details id="filtreler" open>
       <summary>Filtreler <span id="filtre-sayisi"></span></summary>
@@ -66,6 +70,50 @@
       <button id="temizle" type="button">Filtreleri temizle</button>
     </div>
     <div id="liste"></div>
+  </main>
+</div>
+
+<div class="ic duzen" id="tercih-bolumu" hidden>
+  <aside aria-label="Kadro filtreleri" id="t-filtre-kutu">
+    <details id="t-filtreler" open>
+      <summary>Filtreler <span id="t-filtre-sayisi"></span></summary>
+      <div class="filtre-ic">
+        <label class="alan" for="t-duzey">KPSS'ye girdiğim öğrenim düzeyi
+          <select id="t-duzey"><option value="">Hepsi</option></select>
+        </label>
+        <label class="alan" for="t-bolum">Bölümüm
+          <input id="t-bolum" type="text" list="t-bolumler" placeholder="Örneğin muhasebe" autocomplete="off" aria-describedby="t-bolum-ipucu">
+        </label>
+        <datalist id="t-bolumler"></datalist>
+        <p class="ipucu" id="t-bolum-ipucu" aria-live="polite"></p>
+        <label class="onay"><input id="t-herbolum" type="checkbox"> <span>Yalnız her bölüme açık kadrolar</span></label>
+        <label class="alan" for="t-il">Şehir
+          <select id="t-il"><option value="">Tüm şehirler</option></select>
+        </label>
+        <label class="alan" for="t-cinsiyet">Cinsiyet şartı
+          <select id="t-cinsiyet"><option value="">Hepsini göster</option><option value="kadin">Kadınların başvurabildikleri</option><option value="erkek">Erkeklerin başvurabildikleri</option></select>
+        </label>
+        <label class="alan" for="t-istihdam">İstihdam şekli
+          <select id="t-istihdam"><option value="">Hepsi</option></select>
+        </label>
+        <label class="alan" for="t-belge">İstenen belge
+          <select id="t-belge"><option value="">Fark etmez</option></select>
+        </label>
+        <p class="ipucu">Belge seçince yalnız o belgeyi isteyen kadrolar kalır.</p>
+      </div>
+    </details>
+  </aside>
+
+  <main>
+    <div id="t-bilgi" class="tercih-bilgi"></div>
+    <div id="t-uyari"></div>
+    <p class="not"><strong>Bu sayfa resmi değildir.</strong> Tercih etmeden önce kadronun şartlarını ÖSYM kılavuzundan mutlaka okuyun.</p>
+    <div class="sonuc">
+      <p id="t-sayac" class="sayac" aria-live="polite">Yükleniyor…</p>
+      <button id="t-temizle" type="button" hidden>Filtreleri temizle</button>
+    </div>
+    <div id="t-liste"></div>
+    <button id="t-daha" class="daha" type="button" hidden></button>
   </main>
 </div>
 

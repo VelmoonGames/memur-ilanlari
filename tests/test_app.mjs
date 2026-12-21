@@ -1,6 +1,7 @@
+import { benzerBolumler, bolumBul, kadroFiltrele, tercihHali, varsayilanTercih } from "../docs/tercih.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla, sartUygun, puanOku, sartYazilari } from "../docs/app.js";
+import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla, sartUygun, puanOku, sartYazilari, osymLinki } from "../docs/app.js";
 
 const I = (o) => ({ id: o.id || "x", kurum: "K", baslik: "B", sehir: null, bitis: "2026-12-20",
   tarih_ham: "", kategori_ham: "", tur: "memur", kisitlama: "", ilk_gorulme: null,
@@ -189,4 +190,59 @@ test("test_sart_yazilari", () => {
   assert.deepEqual(sartYazilari(S({ ogrenim: ["lisans", "onlisans"], ogrenim_kesin: true, kpss: { durum: "puan", min: 60, max: 70 }, belgeler: ["ehliyet"] })).map((x) => x.yazi),
     ["Öğrenim: Önlisans, Lisans", "KPSS: en az 60–70, kadroya göre", "İlanda geçen belge: Ehliyet / SRC"]);
   assert.ok(sartYazilari(S({ ogrenim: null, kpss: { durum: "yok" }, belgeler: [] }))[0].eksik);
+});
+
+// ---- KPSS tercih kadroları
+const TV = {
+  kodlar: { 2001: "x", 3001: "x", 3173: "x", 4001: "x", 4431: "x", 4531: "x", 1101: "Cinsiyeti erkek olmak.",
+    1103: "Cinsiyeti kadın olmak.", 6506: "B Sınıfı Sürücü Belgesi sahibi olmak.", 7335: "Bakınız" },
+  bolumler: { ortaogretim: {}, onlisans: { "MUHASEBE": ["3173"] },
+    lisans: { "İŞLETME": ["4431"], "TURİZM İŞLETMECİLİĞİ": [], "AKTÜARYA / AKTÜERYA": ["4531"] } },
+  kadrolar: [
+    ["1", "lisans", "VAN", ["4431", "4531"]], ["2", "lisans", "ANKARA", ["4001", "1101"]],
+    ["3", "lisans", "ANKARA", ["4531", "6506"]], ["4", "onlisans", "IĞDIR", ["3173", "1103"]],
+    ["5", "lisans", "İZMİR", ["7335"]], ["6", "ortaogretim", "BURSA", ["2001"]],
+  ].map(([kod, duzey, il, nitelik]) => ({ kod, duzey, il, nitelik, unvan: "MEMUR", kurum: "K", ilce: "", birim: "", istihdam: "MEMUR", adet: 1 })),
+};
+const kodlari = (ek) => kadroFiltrele(TV, { ...varsayilanTercih(), ...ek }).map((k) => k.kod).sort().join("");
+
+test("kadro: düzey, il ve arama", () => {
+  assert.equal(kodlari({}), "123456");
+  assert.equal(kodlari({ duzey: "onlisans" }), "4");
+  assert.equal(kodlari({ il: "ANKARA" }), "23");
+  assert.equal(kodlari({ q: "igdir memur" }), "4");
+});
+
+test("kadro: bölüm ÖSYM eşlemesiyle; her bölüme açık ve öğrenim kodu olmayan kalır", () => {
+  assert.equal(kodlari({ duzey: "lisans", bolum: "işletme" }), "125");
+  assert.equal(kodlari({ duzey: "lisans", bolum: "aktüerya" }), "1235");
+  assert.equal(kodlari({ duzey: "lisans", bolum: "olmayan bölüm" }), "1235"); // eşleşme yok: filtre yok
+  assert.equal(kodlari({ duzey: "", bolum: "işletme" }), "123456"); // düzeysiz bölüm uygulanmaz
+});
+
+test("kadro: tam bölüm adı benzerlerini getirmez", () => {
+  assert.deepEqual(bolumBul(TV.bolumler.lisans, "İşletme"), ["İŞLETME"]);
+  assert.deepEqual(benzerBolumler(TV.bolumler.lisans, "işletme", ["İŞLETME"]), ["TURİZM İŞLETMECİLİĞİ"]);
+  assert.deepEqual(bolumBul(TV.bolumler.lisans, "işlet"), ["İŞLETME", "TURİZM İŞLETMECİLİĞİ"]);
+});
+
+test("kadro: cinsiyet, belge, her bölüme açık", () => {
+  assert.equal(kodlari({ cinsiyet: "kadin" }), "13456");
+  assert.equal(kodlari({ cinsiyet: "erkek" }), "12356");
+  assert.equal(kodlari({ belge: "surucu" }), "3");
+  assert.equal(kodlari({ herBolum: true }), "26");
+});
+
+test("tercih hali: başlamadan, açıkken, bitince", () => {
+  const o = { acik: true, baslangic: "2026-12-17T14:45", bitis: "2026-12-24T23:59" };
+  assert.equal(tercihHali(o, "2026-12-17T14:44"), "bekliyor");
+  assert.equal(tercihHali(o, "2026-12-24T23:59"), "acik");
+  assert.equal(tercihHali(o, "2026-12-25T00:00"), "bitti");
+  assert.equal(tercihHali({ acik: false }, "2026-12-21T10:00"), "yok");
+  assert.equal(tercihHali(undefined, "2026-12-21T10:00"), "yok");
+});
+
+test("ÖSYM linki yalnız osym.gov.tr", () => {
+  assert.ok(osymLinki("https://ais.osym.gov.tr") && osymLinki("https://osym.gov.tr/"));
+  assert.ok(!osymLinki("https://sahteosym.gov.tr/") && !osymLinki("yok"));
 });

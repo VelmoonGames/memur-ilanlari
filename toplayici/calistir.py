@@ -22,6 +22,7 @@ from toplayici.model import Ilan
 
 KOK = Path(__file__).resolve().parent.parent
 VERI = KOK / "docs" / "data" / "ilanlar.json"
+OSYM_VERI = KOK / "docs" / "data" / "osym.json"  # KPSS tercih kadroları; yalnız değişince yazılır
 KAYIT = KOK / "kayit" / "toplayici.log"
 SAKLAMA_GUN = 30  # bitişi bundan eski ilanlar dosyadan atılır
 # Önceki başarılı okumanın yarısından azı gelirse (ve önce en az 10 ilan varsa) site yapısı
@@ -95,6 +96,26 @@ def calistir(bugun: date, simdi: datetime, kaynaklar: dict[str, Callable[[], lis
             "ham": ham, "gorulme": gorulme}
 
 
+def osym_adimi(topla: Callable[[dict | None], dict | None], onceki: dict | None,
+               onceki_durum: dict | None, simdi: datetime) -> tuple[dict | None, dict]:
+    """KPSS tercih kadroları: (yazılacak veri ya da None, sayfada görünecek durum).
+
+    Okuma başarısızsa eski kadrolar tercih bitene kadar durur, sayfada uyarı çıkar.
+    """
+    simdi_s = simdi.isoformat()
+    try:
+        veri, hata, son = topla(onceki), None, simdi_s
+    except Exception as e:  # noqa: BLE001 — ÖSYM hatası ilanları etkilemez
+        log.exception("ÖSYM tercih kadroları okunamadı")
+        veri, hata = onceki, f"{type(e).__name__}: {e}"[:300]
+        son = (onceki_durum or {}).get("son_basari")
+    durum = {"ok": hata is None, "hata": hata, "son_basari": son, "acik": False}
+    if veri and veri["bitis"] >= simdi_s[:16]:
+        durum.update(acik=True, adet=len(veri["kadrolar"]),
+                     **{k: veri[k] for k in ("donem", "baslangic", "bitis")})
+    return (veri if veri != onceki else None), durum
+
+
 # pythonw ile görevden çalışırken git her çağrıda pencere açmasın.
 _PENCERESIZ = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -121,18 +142,19 @@ def _yayina_uygun(kok: Path) -> str | None:
     return None
 
 
-def _yayinla(simdi: datetime, kok: Path = KOK, veri: Path = VERI) -> None:
+def _yayinla(simdi: datetime, kok: Path = KOK, veri: Path = VERI, ek: Path = OSYM_VERI) -> None:
     engel = _yayina_uygun(kok)
     if engel:
         log.warning("yayınlanmadı: %s", engel)
         return
-    yol = veri.relative_to(kok).as_posix()
-    _git(kok, "add", "--", yol)
-    if _git(kok, "diff", "--cached", "--quiet", "--", yol).returncode == 0:
+    yollar = [y.relative_to(kok).as_posix() for y in (veri, ek)
+              if y.is_relative_to(kok) and y.exists()]
+    _git(kok, "add", "--", *yollar)
+    if _git(kok, "diff", "--cached", "--quiet", "--", *yollar).returncode == 0:
         log.info("veri değişmedi, commit yok")
         return
-    # Yalnız veri dosyası: kullanıcının hazırladığı başka değişiklikler commit'e girmez.
-    r = _git(kok, "commit", "-m", f"veri: {simdi:%Y-%m-%d %H:%M}", "--", yol)
+    # Yalnız veri dosyaları: kullanıcının hazırladığı başka değişiklikler commit'e girmez.
+    r = _git(kok, "commit", "-m", f"veri: {simdi:%Y-%m-%d %H:%M}", "--", *yollar)
     if r.returncode != 0:
         log.error("commit başarısız: %s", r.stderr.strip())
         return
@@ -190,10 +212,17 @@ def main(argv: list[str] | None = None) -> int:
         kilit_birak()
 
 
+def _yaz(yol: Path, metin: str) -> None:
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    gecici = yol.with_suffix(".tmp")
+    gecici.write_text(metin, encoding="utf-8")
+    gecici.replace(yol)  # yarım yazılmış dosya yayımlanmasın
+
+
 def _calistir_ve_yaz(yerel: bool) -> int:
     from toplayici import ayrinti
     from toplayici.http import oturum
-    from toplayici.kaynaklar import iskur, kamuilan, kariyer
+    from toplayici.kaynaklar import iskur, kamuilan, kariyer, osym
     from toplayici.model import ISKUR, KAMUILAN, KARIYER
 
     simdi = datetime.now().astimezone().replace(microsecond=0)
@@ -214,10 +243,17 @@ def _calistir_ve_yaz(yerel: bool) -> int:
     log.info("şartlar: öğrenim %d, KPSS %d ilanda okundu",
              sum(bool(s.get("ogrenim")) for s in okunan), sum(bool(s.get("kpss")) for s in okunan))
 
-    VERI.parent.mkdir(parents=True, exist_ok=True)
-    gecici = VERI.with_suffix(".tmp")
-    gecici.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
-    gecici.replace(VERI)  # yarım yazılmış dosya yayımlanmasın
+    osym_onceki = json.loads(OSYM_VERI.read_text(encoding="utf-8")) if OSYM_VERI.exists() else None
+    osym_veri, veri["osym"] = osym_adimi(
+        lambda eski: osym.topla(s, eski, simdi.isoformat()[:16]), osym_onceki,
+        (onceki or {}).get("osym"), simdi)
+    d = veri["osym"]
+    log.info("ÖSYM: %s", d["hata"] or (f"{d['donem']}, {d['adet']} kadro" if d["acik"]
+                                       else "açık KPSS tercihi yok"))
+
+    if osym_veri:
+        _yaz(OSYM_VERI, json.dumps(osym_veri, ensure_ascii=False, separators=(",", ":")))
+    _yaz(VERI, json.dumps(veri, ensure_ascii=False, indent=1))
     if not yerel:
         _yayinla(simdi)
     return 0

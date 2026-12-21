@@ -23,6 +23,7 @@ liste son hâlinde kalır; sayfanın üstünde "son güncelleme" saati görünü
 | Kariyer Kapısı | Sayfanın kendi kullandığı herkese açık veri | Linkler doğrudan ilana gider |
 | kamuilan.sbb.gov.tr | Ana sayfa | Site ilan linklerini oturuma bağlıyor; link ana sayfaya gider |
 | İŞKUR | "Kamu" araması | Ayrıntı/başvuru İŞKUR girişi ister. Engelli / eski hükümlü ilanları işaretli |
+| ÖSYM | Ana sayfadaki KPSS tercih duyurusu ve PDF tabloları | Yalnız tercih döneminde dolar; AİS'e girilmez |
 | ilan.gov.tr | — | Dahil değil: site otomatik erişimi engelliyor |
 
 Bir site o saat okunamazsa o sitenin son iyi verisi korunur ve sayfada uyarı çıkar.
@@ -44,3 +45,11 @@ python -m http.server -d docs          # sayfayı yerelde aç
 içinde saklar (48 saatte bir tazeler); `toplayici/sartlar.py` metinden şartları çıkarır. Emin
 olunamayan şart boş kalır ve sayfa o ilanı gizlemez. İŞKUR'da öğrenim ayrı bir alandır, diğer
 kaynaklarda metinden okunur ("İlanda geçen öğrenim").
+
+## KPSS tercih kadroları (ÖSYM)
+
+`toplayici/kaynaklar/osym.py` osym.gov.tr ana sayfasında açık bir KPSS tercihi bulursa kadro
+tablolarını, nitelik kodlarını ve bölüm listelerini okuyup `docs/data/osym.json` dosyasına yazar.
+Belgeler değişmedikçe yeniden indirilmez. Tek bir satır beklenen kalıba uymazsa hiçbir şey
+değiştirilmez, sayfada uyarı çıkar. Bölüm filtresi ÖSYM'nin kendi program kodlarını kullanır.
+`python -m toplayici.denetle` yayındaki her kadroyu PDF'in düz metniyle karşılaştırır.

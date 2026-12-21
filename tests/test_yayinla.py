@@ -84,3 +84,13 @@ def test_kilit(tmp_path):
     import os
     os.utime(k, (eski, eski))  # 1 saatlik takılı kilit
     assert kilit_al(k) is True
+
+
+def test_osym_dosyasi_da_yayinlanir(tmp_path):
+    origin, a = _origin_ile(tmp_path)
+    v = _veri(a, '{"x":1}')
+    o = v.with_name("osym.json")
+    o.write_text("{}", encoding="utf-8")
+    _yayinla(SIMDI, kok=a, veri=v, ek=o)
+    assert git(origin, "show", "--name-only", "--format=", "main").split() == [
+        "docs/data/ilanlar.json", "docs/data/osym.json"]

@@ -101,6 +101,47 @@ def kontrol_birlesik(veri: dict) -> list[str]:
     return sorunlar
 
 
+def kontrol_osym(kadrolar: list[dict], sayfa_metinleri: list[str]) -> list[str]:
+    """Tablo PDF'inin düz metni (hücrelere ayrılmadan) yayımlanan kadrolarla aynı mı?"""
+    def sik(x: str) -> str:
+        return re.sub(r"[\s-]+", "", x)
+
+    beklenen = {k["kod"]: k for k in kadrolar}
+    sorunlar, gorulen = [], set()
+    for metin in sayfa_metinleri:
+        metin = re.sub(r"ARANAN NİTELİKLER\*", "", metin.split("*Aranan")[0])
+        parca = re.split(r"(?<!\d)([123]\d{8})(?!\d)", metin)
+        for kod, satir in zip(parca[1::2], parca[2::2]):
+            gorulen.add(kod)
+            k = beklenen.get(kod)
+            if not k:
+                sorunlar.append(f"ösym: {kod} tabloda var, yayında yok")
+                continue
+            bizde = sik("".join([k["kurum"], k["istihdam"], k["unvan"], k["il"], k["ilce"], k["birim"],
+                                 k["teskilat"], k["sinif"], k["derece"], str(k["adet"]), *k["nitelik"]]))
+            onlarda = re.sub(r"^\d{5}", "", sik(satir))  # baştaki SBB kayıt no
+            if bizde != onlarda:
+                sorunlar.append(f"ösym: {kod} → {bizde} ≠ {onlarda}")
+    sorunlar += [f"ösym: {kod} yayında var, tabloda yok" for kod in sorted(set(beklenen) - gorulen)]
+    return sorunlar
+
+
+def _osym_denetle(s, durum: dict) -> tuple[int, list[str]]:
+    import io
+
+    from pypdf import PdfReader
+
+    from toplayici.calistir import OSYM_VERI
+    from toplayici.http import getir
+
+    if not durum.get("acik"):
+        return 0, []
+    v = json.loads(OSYM_VERI.read_text(encoding="utf-8"))
+    metinler = [p.extract_text() for ad, url in v["belgeler"].items() if ad.startswith("tablo-")
+                for p in PdfReader(io.BytesIO(getir(s, url).content)).pages]
+    return len(v["kadrolar"]), kontrol_osym(v["kadrolar"], metinler)
+
+
 def main() -> int:
     from toplayici.calistir import VERI
     from toplayici.http import getir, oturum
@@ -117,14 +158,10 @@ def main() -> int:
     sorunlar += kontrol_kariyer(veri["ham"].get(KARIYER, []), r.text)
     sorunlar += kontrol_kamuilan(veri["ham"].get(KAMUILAN, []), getir(s, kamuilan.ANA).text)
 
-    sayfa = iskur._postback(s, getir(s, iskur.URL).text, iskur.ARA_HEDEF)
-    hepsi = sayfa
-    for _ in range(iskur.SAYFA_SINIRI - 1):
-        hedef = iskur.sonraki_hedef(sayfa)
-        if not hedef:
-            break
-        sayfa = iskur._postback(s, sayfa, hedef)
-        hepsi += sayfa
+    hepsi = "".join(iskur.sayfalari_getir(s))
+    fark = iskur.toplam_kayit(hepsi) - len(veri["ham"].get(ISKUR, []))
+    if fark > 0:
+        sorunlar.append(f"iskur: kaynakta {fark} ilan daha var, yayında yok")
     sorunlar += kontrol_iskur(veri["ham"].get(ISKUR, []), hepsi)
     # Farklı mesleklerden birkaç linki oturum açmamış biri gibi gerçekten aç.
     ornek = list({k["baslik"]: k for k in veri["ham"].get(ISKUR, [])}.values())[:ORNEK_LINK]
@@ -134,8 +171,11 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             sorunlar.append(f"iskur: {_ad(k)} → link açılmadı: {e}")
 
+    kadro, osym_sorun = _osym_denetle(s, veri.get("osym") or {})
+    sorunlar += osym_sorun
+
     toplam = sum(len(v) for v in veri["ham"].values())
-    print(f"Denetlenen: {len(veri['ilanlar'])} yayımlanan kayıt, {toplam} kaynak kaydı")
+    print(f"Denetlenen: {len(veri['ilanlar'])} yayımlanan kayıt, {toplam} kaynak kaydı, {kadro} ÖSYM kadrosu")
     for x in sorunlar:
         print("  SORUN:", x)
     print("Sorun yok." if not sorunlar else f"{len(sorunlar)} sorun.")

@@ -1,6 +1,8 @@
 // Kamu ilan paneli — arama/filtre mantığı (saf fonksiyonlar, node ile test edilir)
 // ve sayfa çizimi (yalnız tarayıcıda çalışır).
 
+import { DUZEYLER, tercihHali, tercihSekmesi, varsayilanTercih } from "./tercih.js";
+
 export const TURLER = [
   ["memur", "Memur / kadro"],
   ["sozlesmeli", "Sözleşmeli"],
@@ -191,9 +193,17 @@ export function guvenliLink(url) {
   }
 }
 
+export function osymLinki(url) {
+  try {
+    return /(^|\.)osym\.gov\.tr$/.test(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
+
 // ---------------------------------------------------------------- sayfa
 
-function el(etiket, ozellik = {}, ...cocuklar) {
+export function el(etiket, ozellik = {}, ...cocuklar) {
   const e = document.createElement(etiket);
   for (const [k, v] of Object.entries(ozellik)) {
     if (k === "class") e.className = v;
@@ -219,7 +229,7 @@ function linkDugmesi(k, ilan) {
   return kutu;
 }
 
-function kart(ilan, bugun, simdiMs) {
+function kart(ilan, bugun, simdiMs, tercihAcik) {
   const etiketler = el("div", { class: "etiketler" },
     el("span", { class: `etiket tur-${ilan.tur}`, text: Object.fromEntries(TURLER)[ilan.tur] || ilan.tur }));
   if (yeniMi(ilan, simdiMs)) etiketler.append(el("span", { class: "etiket yeni", text: "YENİ" }));
@@ -254,6 +264,9 @@ function kart(ilan, bugun, simdiMs) {
   if (ilan.kaynak === "iskur") detay.push(`İlan no: ${ilan.kaynak_id}`);
 
   const linkler = el("div", { class: "linkler" });
+  if (tercihAcik && ilan.kaynaklar.some((k) => osymLinki(k.link))) {
+    linkler.append(el("div", { class: "link" }, el("a", { class: "dugme", href: "?sekme=tercih", text: "KPSS tercih kadrolarına bak" })));
+  }
   for (const k of ilan.kaynaklar) {
     const d = linkDugmesi(k, ilan);
     if (d) linkler.append(d);
@@ -281,7 +294,9 @@ function durumCiz(veri, simdiMs) {
     `Son güncelleme: ${g.getDate()} ${AYLAR[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`;
   if (saatOnce >= 3) {
     const sure = saatOnce >= 48 ? `${Math.floor(saatOnce / 24)} gündür` : `${saatOnce} saattir`;
-    uyarilar.append(el("p", { class: "uyari", text: `Liste ${sure} güncellenmedi. Toplayan bilgisayar kapalı olabilir; yeni ilanlar eksik olabilir.` }));
+    for (const kutu of [uyarilar, document.getElementById("t-uyari")]) {
+      kutu.append(el("p", { class: "uyari", text: `Liste ${sure} güncellenmedi. Toplayan bilgisayar kapalı olabilir; yeni ilanlar eksik olabilir.` }));
+    }
   }
   for (const [ad, d] of Object.entries(veri.kaynak_durum)) {
     const isim = KAYNAKLAR[ad] || ad;
@@ -293,6 +308,7 @@ function durumCiz(veri, simdiMs) {
       kaynaklar.append(el("li", { text: `${isim}: şu an okunamıyor` }));
     }
   }
+  if (veri.osym?.acik) kaynaklar.append(el("li", { text: `ÖSYM ${veri.osym.donem} tercihi: ${veri.osym.adet.toLocaleString("tr-TR")} kadro` }));
   kaynaklar.append(el("li", { text: "ilan.gov.tr listeye dahil değil" }));
 }
 
@@ -323,8 +339,67 @@ function filtreUrlye(f) {
   if (f.kpss !== null) p.set("kpss", f.kpss);
   if (f.kpssYok) p.set("kpssyok", "1");
   if (f.belge) p.set("belge", f.belge);
+  adresYaz(p);
+}
+
+function adresYaz(p) {
   const s = p.toString();
   history.replaceState(null, "", s ? `?${s}` : location.pathname);
+}
+
+const dar = typeof matchMedia === "undefined" ? null : matchMedia("(max-width: 800px)");
+
+// Telefonda filtreler kapalı başlar; kaç filtrenin açık olduğu başlıkta yazar.
+function telefondaKapat(panel) {
+  const ayarla = () => { panel.open = !dar.matches; };
+  dar.addEventListener("change", ayarla);
+  ayarla();
+}
+
+// Filtre değişince, liste aşağı kaydırılmışsa sonuçların başına dön.
+function sonucBasinaDon(bolum, panel) {
+  const ust = document.querySelector(".arama").offsetHeight;
+  const fark = bolum.querySelector(".sonuc").getBoundingClientRect().top - ust;
+  const telefondaFiltreAcik = dar.matches && panel.contains(document.activeElement);
+  if (fark < 0 && !telefondaFiltreAcik) scrollBy(0, fark - 8);
+}
+
+async function tercihAc(osym, simdi) {
+  document.title = "KPSS Tercih Kadroları";
+  document.getElementById("ilan-bolumu").hidden = true;
+  const bolum = document.getElementById("tercih-bolumu");
+  bolum.hidden = false;
+  document.getElementById("sekme-ilan").removeAttribute("aria-current");
+  document.getElementById("sekme-tercih").setAttribute("aria-current", "page");
+  const f = tercihUrlden(varsayilanTercih());
+  const q = document.getElementById("q");
+  q.placeholder = "Unvan, kurum, şehir ya da ÖSYM kodu ara";
+  q.setAttribute("aria-label", "Kadrolarda ara");
+  q.value = f.q;
+  let hazir = false;
+  const ciz = await tercihSekmesi(osym, simdi, f, () => {
+    tercihUrlye(f);
+    if (hazir) sonucBasinaDon(bolum, document.getElementById("t-filtreler"));
+  });
+  hazir = true;
+  if (ciz) q.addEventListener("input", () => { f.q = q.value; ciz(); });
+}
+
+const TERCIH_ALANLARI = ["q", "il", "duzey", "bolum", "cinsiyet", "istihdam", "belge"];
+
+function tercihUrlden(f) {
+  const p = new URLSearchParams(location.search);
+  for (const k of TERCIH_ALANLARI) f[k] = p.get(k) || "";
+  if (!DUZEYLER.some(([k]) => k === f.duzey)) f.duzey = "";
+  f.herBolum = p.get("herbolum") === "1";
+  return f;
+}
+
+function tercihUrlye(f) {
+  const p = new URLSearchParams({ sekme: "tercih" });
+  for (const k of TERCIH_ALANLARI) if (f[k]) p.set(k, f[k]);
+  if (f.herBolum) p.set("herbolum", "1");
+  adresYaz(p);
 }
 
 async function baslat() {
@@ -342,6 +417,16 @@ async function baslat() {
   const simdiMs = Date.now();
   const { bugun, saat } = turkiyeZamani(new Date());
   durumCiz(veri, simdiMs);
+
+  const simdi = `${bugun}T${saat}`;
+  const hal = tercihHali(veri.osym, simdi);
+  const tercihte = new URLSearchParams(location.search).get("sekme") === "tercih";
+  if (hal === "acik" || hal === "bekliyor") document.getElementById("sekme-tercih").append(el("span", { text: veri.osym.adet.toLocaleString("tr-TR") }));
+  telefondaKapat(document.getElementById(tercihte ? "t-filtreler" : "filtreler"));
+  if (tercihte) {
+    await tercihAc(veri.osym, simdi);
+    return;
+  }
 
   const f = filtreUrlden({ ...varsayilanFiltre(), bugun, saat });
   const q = document.getElementById("q");
@@ -373,12 +458,7 @@ async function baslat() {
   ogrenim.value = f.ogrenim; belge.value = f.belge; kpssYok.checked = f.kpssYok;
   kpss.value = f.kpss === null ? "" : String(f.kpss).replace(".", ",");
 
-  // Telefonda filtreler kapalı başlar; kaç filtrenin açık olduğu başlıkta yazar.
   const panel = document.getElementById("filtreler");
-  const dar = matchMedia("(max-width: 800px)");
-  const panelAyarla = () => { panel.open = !dar.matches; };
-  dar.addEventListener("change", panelAyarla);
-  panelAyarla();
   const filtreSayisi = document.getElementById("filtre-sayisi");
   const temizle = document.getElementById("temizle");
 
@@ -387,7 +467,7 @@ async function baslat() {
     sayac.textContent = `${sonuc.length} ilan gösteriliyor`;
     liste.replaceChildren(...grupla(sonuc, bugun).map((g) => el("section", { class: "grup" },
       el("h2", {}, g.ad, el("span", { text: `${g.ilanlar.length} ${g.ilanlar[0].tur === "duyuru" ? "duyuru" : "ilan"}` })),
-      ...g.ilanlar.map((i) => kart(i, bugun, simdiMs)))));
+      ...g.ilanlar.map((i) => kart(i, bugun, simdiMs, hal === "acik")))));
     if (!sonuc.length) liste.append(el("p", { class: "bos", text: "Bu filtrelere uyan ilan yok." }));
     const varsayilan = [...varsayilanFiltre().turler].sort().join();
     const secili = [f.sehir, f.kaynak, f.kisitli, f.ogrenim, f.kpss !== null, f.kpssYok, f.belge, [...f.turler].sort().join() !== varsayilan].filter(Boolean).length;
@@ -395,14 +475,9 @@ async function baslat() {
     temizle.hidden = !secili && !f.q;
     filtreUrlye(f);
   }
-  // Filtre değişince, liste aşağı kaydırılmışsa sonuçların başına dön.
-  const sonucBasi = document.querySelector(".sonuc");
   function yenile() {
     ciz();
-    const ust = document.querySelector(".arama").offsetHeight;
-    const fark = sonucBasi.getBoundingClientRect().top - ust;
-    const telefondaFiltreAcik = dar.matches && panel.contains(document.activeElement);
-    if (fark < 0 && !telefondaFiltreAcik) scrollBy(0, fark - 8);
+    sonucBasinaDon(document.getElementById("ilan-bolumu"), panel);
   }
   q.addEventListener("input", () => { f.q = q.value; yenile(); });
   sehir.addEventListener("change", () => { f.sehir = sehir.value; yenile(); });
