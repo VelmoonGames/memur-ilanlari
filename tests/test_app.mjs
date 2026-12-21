@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi } from "../docs/app.js";
+import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla } from "../docs/app.js";
 
 const I = (o) => ({ id: o.id || "x", kurum: "K", baslik: "B", sehir: null, bitis: "2026-12-20",
   tarih_ham: "", kategori_ham: "", tur: "memur", kisitlama: "", ilk_gorulme: null,
@@ -119,4 +119,25 @@ test("buton_yazisi_linkin_gittigi_siteyi_soyler", () => {
   assert.equal(butonYazisi({ kaynak: "kariyerkapisi", link: "https://www.turkiye.gov.tr/x" }), "Başvuru sayfasını aç (turkiye.gov.tr)");
   assert.equal(butonYazisi({ kaynak: "kamuilan", link: "https://kamuilan.sbb.gov.tr/" }), "kamuilan'da bul");
   assert.equal(butonYazisi({ kaynak: "iskur", link: "https://esube.iskur.gov.tr/x" }), "İŞKUR'da aç");
+});
+
+test("test_grupla_kalan_sureye_gore", () => {
+  const g = grupla([
+    I({ id: "bugun", bitis: "2026-12-09" }), I({ id: "iki", bitis: "2026-12-11" }),
+    I({ id: "uc", bitis: "2026-12-12" }), I({ id: "yedi", bitis: "2026-12-16" }),
+    I({ id: "sekiz", bitis: "2026-12-17" }), I({ id: "yok", bitis: null }),
+    I({ id: "iptal", bitis: "2026-12-09", tur: "duyuru" }),
+  ], "2026-12-09");
+  assert.deepEqual(g.map((x) => [x.ad, x.ilanlar.map((i) => i.id)]), [
+    ["Bugün son gün", ["bugun"]],
+    ["2 gün içinde bitiyor", ["iki"]],
+    ["7 gün içinde bitiyor", ["uc", "yedi"]],
+    ["Daha sonra bitiyor", ["sekiz"]],
+    ["Son tarihi okunamayanlar", ["yok"]],
+    ["İptal ve düzeltme duyuruları", ["iptal"]],
+  ]);
+});
+
+test("test_grupla_bos_grup_gostermez", () => {
+  assert.deepEqual(grupla([], "2026-12-09"), []);
 });

@@ -105,6 +105,25 @@ export function saatMetni(tarihHam) {
   return `${m[1]}:${m[2]}`;
 }
 
+// Listeyi kalan süreye göre bölümler; sıra korunur. Duyurular başvuru ilanı
+// olmadığı için tarihleri ne olursa olsun en sonda, ayrı bölümde durur.
+export function grupla(ilanlar, bugun) {
+  const gruplar = [
+    ["Bugün son gün", []],
+    ["2 gün içinde bitiyor", []],
+    ["7 gün içinde bitiyor", []],
+    ["Daha sonra bitiyor", []],
+    ["Son tarihi okunamayanlar", []],
+    ["İptal ve düzeltme duyuruları", []],
+  ];
+  for (const i of ilanlar) {
+    const k = kalanGun(i, bugun);
+    const sira = i.tur === "duyuru" ? 5 : k === null ? 4 : k <= 0 ? 0 : k <= 2 ? 1 : k <= 7 ? 2 : 3;
+    gruplar[sira][1].push(i);
+  }
+  return gruplar.filter(([, l]) => l.length).map(([ad, l]) => ({ ad, ilanlar: l }));
+}
+
 export function guvenliLink(url) {
   try {
     const u = new URL(url);
@@ -112,11 +131,6 @@ export function guvenliLink(url) {
   } catch {
     return null;
   }
-}
-
-function tarihYaz(iso) {
-  const [y, a, g] = iso.split("-").map(Number);
-  return `${g} ${AYLAR[a - 1]} ${y}`;
 }
 
 // ---------------------------------------------------------------- sayfa
@@ -156,17 +170,23 @@ function kart(ilan, bugun, simdiMs) {
 
   const kalan = kalanGun(ilan, bugun);
   const saat = saatMetni(ilan.tarih_ham);
-  let tarih;
+  let takvim, durum;
   if (ilan.tur === "duyuru") {
-    tarih = el("p", { class: "tarih bilinmiyor", text: "Bu bir iptal / düzeltme / sonuç duyurusudur, başvuru ilanı değildir. Ayrıntı için duyuruyu okuyun." });
+    takvim = el("div", { class: "takvim duyuru", text: "Başvuru ilanı değil" });
+    durum = el("p", { class: "kalan duyuru", text: "Bu bir iptal / düzeltme / sonuç duyurusudur, başvuru ilanı değildir. Ayrıntı için duyuruyu okuyun." });
   } else if (ilan.bitis) {
+    const [yil, ay, gun] = ilan.bitis.split("-").map(Number);
+    const acil = kalan <= 2 ? " acil" : "";
+    takvim = el("div", { class: `takvim${acil}` },
+      el("span", { text: "Son başvuru" }),
+      el("span", { class: "gun", text: String(gun) }),
+      el("span", { text: `${AYLAR[ay - 1]} ${yil}` }));
     const kalanYazi = kalan > 0 ? `${kalan} gün kaldı`
-      : saat ? "bugün son gün" : "bugün son gün, kapanış saatini ilanda kontrol edin";
-    tarih = el("p", { class: kalan <= 2 ? "tarih acil" : "tarih" },
-      el("strong", { text: "Son başvuru: " }),
-      `${tarihYaz(ilan.bitis)}${saat ? `, saat ${saat}` : ""} (${kalanYazi})`);
+      : saat ? "Bugün son gün" : "Bugün son gün, kapanış saatini ilanda kontrol edin";
+    durum = el("p", { class: `kalan${acil}`, text: kalanYazi + (saat ? `, kapanış saati ${saat}` : "") });
   } else {
-    tarih = el("p", { class: "tarih bilinmiyor", text: "Son başvuru tarihi okunamadı: tarihi kaynakta kontrol edin." });
+    takvim = el("div", { class: "takvim belirsiz", text: "Son tarih okunamadı" });
+    durum = el("p", { class: "kalan belirsiz", text: "Son başvuru tarihi okunamadı: tarihi kaynakta kontrol edin." });
   }
 
   const detay = [];
@@ -182,37 +202,38 @@ function kart(ilan, bugun, simdiMs) {
   }
 
   return el("article", { class: "kart" },
-    etiketler,
-    el("h3", { text: ilan.kurum }),
-    el("p", { class: "baslik", text: ilan.baslik }),
-    tarih,
-    detay.length ? el("p", { class: "detay", text: detay.join(" · ") }) : null,
+    takvim,
+    el("div", {},
+      etiketler,
+      el("h3", { text: ilan.kurum }),
+      el("p", { class: "baslik", text: ilan.baslik }),
+      durum,
+      detay.length ? el("p", { class: "detay", text: detay.join(" · ") }) : null),
     linkler);
 }
 
 function durumCiz(veri, simdiMs) {
-  const kutu = document.getElementById("durum");
-  kutu.replaceChildren();
+  const uyarilar = document.getElementById("uyarilar");
+  const kaynaklar = document.getElementById("kaynaklar");
   const g = new Date(veri.guncelleme);
   const saatOnce = Math.floor((simdiMs - g.getTime()) / 3600000);
-  kutu.append(el("p", {},
-    el("strong", { text: "Son güncelleme: " }),
-    `${g.getDate()} ${AYLAR[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`));
+  document.getElementById("guncelleme").textContent =
+    `Son güncelleme: ${g.getDate()} ${AYLAR[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`;
   if (saatOnce >= 3) {
-    kutu.append(el("p", { class: "uyari", text: `Liste ${saatOnce} saattir güncellenmedi. Toplayan bilgisayar kapalı olabilir; yeni ilanlar eksik olabilir.` }));
+    const sure = saatOnce >= 48 ? `${Math.floor(saatOnce / 24)} gündür` : `${saatOnce} saattir`;
+    uyarilar.append(el("p", { class: "uyari", text: `Liste ${sure} güncellenmedi. Toplayan bilgisayar kapalı olabilir; yeni ilanlar eksik olabilir.` }));
   }
-  const ul = el("ul", { class: "kaynak-durum" });
   for (const [ad, d] of Object.entries(veri.kaynak_durum)) {
     const isim = KAYNAKLAR[ad] || ad;
     if (d.ok) {
-      ul.append(el("li", { class: "ok", text: `${isim}: ${d.adet} ilan` }));
+      kaynaklar.append(el("li", { text: `${isim}: ${d.adet} ilan` }));
     } else {
       const son = d.son_basari ? new Date(d.son_basari).toLocaleString("tr-TR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "hiç";
-      ul.append(el("li", { class: "hata", text: `${isim} şu an okunamıyor. Gösterilen ilanları en son ${son} alındı.` }));
+      uyarilar.append(el("p", { class: "uyari", text: `${isim} şu an okunamıyor. Gösterilen ilanları en son ${son} alındı.` }));
+      kaynaklar.append(el("li", { text: `${isim}: şu an okunamıyor` }));
     }
   }
-  ul.append(el("li", { class: "yok", text: "ilan.gov.tr listeye dahil değil" }));
-  kutu.append(ul);
+  kaynaklar.append(el("li", { text: "ilan.gov.tr listeye dahil değil" }));
 }
 
 function filtreUrlden(f) {
@@ -270,24 +291,48 @@ async function baslat() {
     cb.checked = f.turler.has(k);
     cb.addEventListener("change", () => {
       cb.checked ? f.turler.add(k) : f.turler.delete(k);
-      ciz();
+      yenile();
     });
-    turKutu.append(el("label", { class: "secim" }, cb, ` ${ad}`));
+    turKutu.append(el("label", { class: "cip" }, cb, el("span", { text: ad })));
   }
   q.value = f.q; sehir.value = f.sehir; kaynak.value = f.kaynak; kisitli.checked = f.kisitli;
+
+  // Telefonda filtreler kapalı başlar; kaç filtrenin açık olduğu başlıkta yazar.
+  const panel = document.getElementById("filtreler");
+  const dar = matchMedia("(max-width: 800px)");
+  const panelAyarla = () => { panel.open = !dar.matches; };
+  dar.addEventListener("change", panelAyarla);
+  panelAyarla();
+  const filtreSayisi = document.getElementById("filtre-sayisi");
+  const temizle = document.getElementById("temizle");
 
   function ciz() {
     const sonuc = filtrele(veri.ilanlar, f);
     sayac.textContent = `${sonuc.length} ilan gösteriliyor`;
-    liste.replaceChildren(...sonuc.map((i) => kart(i, bugun, simdiMs)));
+    liste.replaceChildren(...grupla(sonuc, bugun).map((g) => el("section", { class: "grup" },
+      el("h2", {}, g.ad, el("span", { text: `${g.ilanlar.length} ${g.ilanlar[0].tur === "duyuru" ? "duyuru" : "ilan"}` })),
+      ...g.ilanlar.map((i) => kart(i, bugun, simdiMs)))));
     if (!sonuc.length) liste.append(el("p", { class: "bos", text: "Bu filtrelere uyan ilan yok." }));
+    const varsayilan = [...varsayilanFiltre().turler].sort().join();
+    const secili = [f.sehir, f.kaynak, f.kisitli, [...f.turler].sort().join() !== varsayilan].filter(Boolean).length;
+    filtreSayisi.textContent = secili ? `(${secili} seçili)` : "";
+    temizle.hidden = !secili && !f.q;
     filtreUrlye(f);
   }
-  q.addEventListener("input", () => { f.q = q.value; ciz(); });
-  sehir.addEventListener("change", () => { f.sehir = sehir.value; ciz(); });
-  kaynak.addEventListener("change", () => { f.kaynak = kaynak.value; ciz(); });
-  kisitli.addEventListener("change", () => { f.kisitli = kisitli.checked; ciz(); });
-  document.getElementById("temizle").addEventListener("click", () => {
+  // Filtre değişince, liste aşağı kaydırılmışsa sonuçların başına dön.
+  const sonucBasi = document.querySelector(".sonuc");
+  function yenile() {
+    ciz();
+    const ust = document.querySelector(".arama").offsetHeight;
+    const fark = sonucBasi.getBoundingClientRect().top - ust;
+    const telefondaFiltreAcik = dar.matches && panel.contains(document.activeElement);
+    if (fark < 0 && !telefondaFiltreAcik) scrollBy(0, fark - 8);
+  }
+  q.addEventListener("input", () => { f.q = q.value; yenile(); });
+  sehir.addEventListener("change", () => { f.sehir = sehir.value; yenile(); });
+  kaynak.addEventListener("change", () => { f.kaynak = kaynak.value; yenile(); });
+  kisitli.addEventListener("change", () => { f.kisitli = kisitli.checked; yenile(); });
+  temizle.addEventListener("click", () => {
     Object.assign(f, varsayilanFiltre());
     q.value = ""; sehir.value = ""; kaynak.value = ""; kisitli.checked = false;
     for (const cb of turKutu.querySelectorAll("input")) cb.checked = f.turler.has(cb.value);

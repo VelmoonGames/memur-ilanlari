@@ -5,36 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kamu Personel İlanları</title>
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Kamu Personel İlanları</h1>
-  <p class="alt">Kariyer Kapısı, kamuilan ve İŞKUR kamu ilanları tek listede. Saatte bir güncellenir.</p>
-  <div id="durum" class="durum"></div>
-  <p class="not"><strong>Bu sayfa resmi değildir.</strong> Başvurmadan önce ilanın asıl sayfasını mutlaka okuyun; şartlar ve tarihler orada yazar.</p>
+<header class="ust">
+  <div class="ic">
+    <h1>Kamu personel ilanları</h1>
+    <p>Kariyer Kapısı, kamuilan ve İŞKUR kamu ilanları tek listede.</p>
+    <p id="guncelleme" class="guncelleme"></p>
+  </div>
 </header>
 
-<section class="filtreler" aria-label="Filtreler">
-  <input id="q" type="search" placeholder="Ara: kurum, unvan, şehir… (ör. zabıta, ankara, avukat)" autocomplete="off">
-  <div class="satir">
-    <label>Şehir
-      <select id="sehir"><option value="">Tümü</option></select>
-    </label>
-    <label>Kaynak
-      <select id="kaynak"><option value="">Tümü</option></select>
-    </label>
+<div class="arama" role="search">
+  <div class="ic">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="q" type="search" aria-label="İlanlarda ara" placeholder="Kurum, unvan ya da şehir ara" autocomplete="off">
   </div>
-  <fieldset id="turler"><legend>Tür</legend></fieldset>
-  <label class="secim"><input id="kisitli" type="checkbox"> Yalnız engelli / eski hükümlü adaylara açık ilanları da göster</label>
-  <p class="ipucu">Şehir seçiliyken, bakanlık gibi şehri belirtilmeyen ilanlar görünmez; onları arama kutusuyla bulun. Süresi geçen ilanlar gösterilmez.</p>
-  <div class="satir">
-    <span id="sayac" class="sayac">Yükleniyor…</span>
-    <button id="temizle" type="button">Filtreleri temizle</button>
-  </div>
-</section>
+</div>
 
-<main id="liste"></main>
+<div class="ic duzen">
+  <aside aria-label="Filtreler">
+    <details id="filtreler" open>
+      <summary>Filtreler <span id="filtre-sayisi"></span></summary>
+      <div class="filtre-ic">
+        <label class="alan" for="sehir">Şehir
+          <select id="sehir"><option value="">Tüm şehirler</option></select>
+        </label>
+        <p class="ipucu">Şehir seçiliyken, bakanlık gibi şehri belirtilmeyen ilanlar görünmez; onları arama kutusuyla bulun.</p>
+        <label class="alan" for="kaynak">Kaynak
+          <select id="kaynak"><option value="">Tüm kaynaklar</option></select>
+        </label>
+        <fieldset>
+          <legend>İlan türü</legend>
+          <div id="turler" class="cipler"></div>
+        </fieldset>
+        <label class="onay"><input id="kisitli" type="checkbox"> <span>Yalnız engelli / eski hükümlü adaylara açık ilanları da göster</span></label>
+      </div>
+    </details>
+  </aside>
+
+  <main>
+    <p class="not"><strong>Bu sayfa resmi değildir.</strong> Başvurmadan önce ilanın asıl sayfasını mutlaka okuyun; şartlar ve tarihler orada yazar.</p>
+    <div id="uyarilar"></div>
+    <div class="sonuc">
+      <p id="sayac" class="sayac" aria-live="polite">Yükleniyor…</p>
+      <button id="temizle" type="button">Filtreleri temizle</button>
+    </div>
+    <div id="liste"></div>
+  </main>
+</div>
+
+<footer>
+  <div class="ic">
+    <h2>Kaynaklar</h2>
+    <ul id="kaynaklar"></ul>
+    <p>Süresi geçen ilanlar gösterilmez.</p>
+  </div>
+</footer>
 
 <script type="module" src="app.js"></script>
 </body>
