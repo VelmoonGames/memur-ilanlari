@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-21T14:18:48+03:00",
+ "guncelleme": "2026-12-21T15:57:41+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-21T14:18:48+03:00",
-   "adet": 56,
+   "son_basari": "2026-12-21T15:57:41+03:00",
+   "adet": 57,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-21T14:18:48+03:00",
+   "son_basari": "2026-12-21T15:57:41+03:00",
    "adet": 123,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-21T14:18:48+03:00",
+   "son_basari": "2026-12-21T15:57:41+03:00",
    "adet": 120,
    "hata": null
   }
@@ -5403,6 +5403,34 @@
     "belgeler": []
    },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "bb122087-4ebe-45f8-81b7-81511740466f",
+   "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "PERSONEL ALIM İLANI (12 KİŞİLİK)",
+   "link": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
+   "sehir": null,
+   "baslangic": "2026-12-21",
+   "bitis": "2026-12-25",
+   "tarih_ham": "2026-12-25T23:59:00",
+   "adet": null,
+   "kategori_ham": "Sürekli İşçi,",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:bb122087-4ebe-45f8-81b7-81511740466f",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:bb122087-4ebe-45f8-81b7-81511740466f",
+     "link": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": null,
+   "ilk_gorulme": "2026-12-21T15:57:41+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -11723,6 +11751,21 @@
    },
    {
     "kaynak": "kariyerkapisi",
+    "kaynak_id": "bb122087-4ebe-45f8-81b7-81511740466f",
+    "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+    "baslik": "PERSONEL ALIM İLANI (12 KİŞİLİK)",
+    "link": "https://esube.iskur.gov.tr/istihdam/AcikisilanAra.aspx",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2026-12-25",
+    "tarih_ham": "2026-12-25T23:59:00",
+    "adet": null,
+    "kategori_ham": "Sürekli İşçi,",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
     "kaynak_id": "5136b022-b233-438f-bba7-6bcfa2c22b13",
     "kurum": "TARIM VE ORMAN BAKANLIĞI",
     "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
@@ -15835,6 +15878,7 @@
   "kariyerkapisi:0e649e12-a1b8-4d2f-a855-540f983ac98e": null,
   "kariyerkapisi:54ca1398-d1f3-4153-b224-432afdb2fbfc": "2026-12-14T00:11:46+03:00",
   "kariyerkapisi:8ca8433e-0245-4e67-b8e2-391d25512311": "2026-12-21T13:30:51+03:00",
+  "kariyerkapisi:bb122087-4ebe-45f8-81b7-81511740466f": "2026-12-21T15:57:41+03:00",
   "kariyerkapisi:5136b022-b233-438f-bba7-6bcfa2c22b13": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:94601122-d801-4b92-903d-5af34ac94338": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:6c29ceff-ac22-42b4-8f81-d71c4cea21d4": "2026-12-14T13:36:27+03:00",
@@ -16109,8 +16153,8 @@
   "iskur:00009934115": "2026-12-21T13:30:51+03:00"
  },
  "osym": {
-  "ok": true,
-  "hata": null,
+  "ok": false,
+  "hata": "OsymHatasi: tercih süresi bitmeden duyuru ana sayfadan kalktı",
   "son_basari": "2026-12-21T14:18:48+03:00",
   "acik": true,
   "adet": 1822,
