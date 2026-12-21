@@ -122,6 +122,7 @@ def test_belge_degismediyse_yeniden_indirilmez(monkeypatch):
 
 
 def test_tercih_bitince_none_erken_kalkarsa_hata(monkeypatch):
+    monkeypatch.setattr(osym.time, "sleep", lambda _: None)
     _site(monkeypatch, (F / "ana.html").read_bytes())
     ilk = osym.topla(None, None, "2026-12-21T14:00")
     assert osym.topla(None, ilk, "2026-12-25T00:00") is None
@@ -157,3 +158,17 @@ def test_denetim_duz_metinle_karsilastirir():
     assert kontrol_osym(kadrolar, metin) == []
     assert kontrol_osym([{**kadrolar[0], "adet": 99}, *kadrolar[1:]], metin)
     assert kontrol_osym(kadrolar[1:], metin)
+
+
+def test_ana_sayfa_bir_kez_baska_sayfa_verirse_yeniden_bakilir(monkeypatch):
+    """osym.gov.tr ara sıra hosgeldiniz.html'e yönlendiriyor."""
+    monkeypatch.setattr(osym.time, "sleep", lambda _: None)
+    ana = (F / "ana.html").read_bytes()
+    _site(monkeypatch, ana)
+    ilk = osym.topla(None, None, "2026-12-21T14:00")
+    sayfalar = [b"<html>hosgeldiniz</html>", ana]
+    asil = osym.getir
+    monkeypatch.setattr(osym, "getir", lambda s, url, *a, **k: type("R", (), {"content": sayfalar.pop(0)})
+                        if url == osym.ANA else asil(s, url, *a, **k))
+    assert osym.topla(None, ilk, "2026-12-21T15:00") == ilk
+    assert not sayfalar

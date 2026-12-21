@@ -8,13 +8,14 @@ from __future__ import annotations
 
 import io
 import re
+import time
 from datetime import datetime
 
 import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from toplayici.http import getir
+from toplayici.http import TEKRAR_BEKLEME_SN, getir
 
 ANA = "https://www.osym.gov.tr/"
 AIS = "https://ais.osym.gov.tr/"
@@ -287,7 +288,12 @@ def coz(tercih: dict, pdf: dict[str, bytes]) -> dict:
 
 def topla(s: requests.Session, onceki: dict | None, simdi: str) -> dict | None:
     """Açık KPSS tercihi; yoksa None. Belgeler değişmediyse önceki sonuç aynen döner."""
-    tercih = tercih_bul(getir(s, ANA).content)
+    # Site ara sıra ana sayfa yerine başka sayfa veriyor: süren tercih kaybolmuşsa yeniden bakılır.
+    for bekle in (0, *TEKRAR_BEKLEME_SN[1:]):
+        time.sleep(bekle)
+        tercih = tercih_bul(getir(s, ANA).content)
+        if tercih or not (onceki and onceki["bitis"] > simdi):
+            break
     if tercih is None or tercih["bitis"] < simdi:
         if onceki and onceki["bitis"] > simdi:
             raise OsymHatasi("tercih süresi bitmeden duyuru ana sayfadan kalktı")
