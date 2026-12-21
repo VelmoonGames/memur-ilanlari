@@ -31,6 +31,11 @@ export function tercihHali(osym, simdi) {
   return simdi < osym.baslangic ? "bekliyor" : "acik";
 }
 
+// Site ara sıra bağlantıyı kesiyor: tek kaçan güncelleme için değil, 3 saattir okunamıyorsa uyar.
+export function osymEskidi(osym, simdiMs) {
+  return Boolean(osym) && !osym.ok && !(simdiMs - Date.parse(osym.son_basari) < 3 * 3600000);
+}
+
 // Yazılan bölümün ÖSYM'deki karşılıkları. Tam ad yazıldıysa yalnız o, değilse adında geçenler.
 export function bolumBul(bolumler, metin) {
   const m = katla(metin);
@@ -177,7 +182,7 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
   const $ = (id) => document.getElementById(id);
   const liste = $("t-liste"), sayac = $("t-sayac"), bilgi = $("t-bilgi"), daha = $("t-daha");
   const hal = tercihHali(osym, simdi);
-  if (osym && !osym.ok) $("t-uyari").append(el("p", { class: "uyari", text: "ÖSYM şu an okunamıyor. Gösterilenler eski olabilir, ÖSYM'nin sitesinden kontrol edin." }));
+  if (osymEskidi(osym, Date.now())) $("t-uyari").append(el("p", { class: "uyari", text: "ÖSYM şu an okunamıyor. Gösterilenler eski olabilir, ÖSYM'nin sitesinden kontrol edin." }));
   if (hal === "yok" || hal === "bitti") {
     $("t-filtre-kutu").hidden = true;
     sayac.textContent = "Şu an açık KPSS tercihi yok. Yeni tercih dönemi başlayınca kadrolar burada görünür.";

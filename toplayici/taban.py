@@ -17,7 +17,8 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from toplayici.kaynaklar.osym import ANA, DUZEYLER, OsymHatasi, _BELGE, _duz, _kucuk, nitelik_kodlari, tablo_oku
+from toplayici.kaynaklar.osym import (ANA, DUZEYLER, OsymHatasi, _BELGE, _duz, _kucuk, getir,
+                                       nitelik_kodlari, tablo_oku)
 
 HEDEF = Path(__file__).resolve().parent.parent / "docs" / "data" / "taban.json"
 _ORTAK = "-bazi-kamu-kurum-ve-kurulus"
@@ -110,7 +111,7 @@ def topla(getir_) -> dict:
 
 def main() -> int:
     from toplayici.calistir import _yaz
-    from toplayici.http import getir, oturum
+    from toplayici.http import oturum
     s = oturum()
     veri = topla(lambda url: getir(s, url).content)
     _yaz(HEDEF, json.dumps(veri, ensure_ascii=False, separators=(",", ":")))

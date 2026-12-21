@@ -7,7 +7,7 @@ import requests
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) memur-ilan-paneli/1.0"
 BEKLEME_SN = 1.0
-TEKRAR_BEKLEME_SN = (0, 3, 8)  # her denemeden önce ek bekleme; ÖSYM ara sıra bağlantıyı kesiyor
+TEKRAR_BEKLEME_SN = (0, 2, 4, 8)  # her denemeden önce ek bekleme; ÖSYM ara sıra bağlantıyı kesiyor
 ZAMAN_ASIMI_SN = 30
 
 

@@ -15,7 +15,8 @@ import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from toplayici.http import TEKRAR_BEKLEME_SN, getir
+from toplayici import http
+from toplayici.http import TEKRAR_BEKLEME_SN
 
 ANA = "https://www.osym.gov.tr/"
 AIS = "https://ais.osym.gov.tr/"
@@ -51,6 +52,11 @@ HAKKARİ HATAY IĞDIR ISPARTA İSTANBUL İZMİR KAHRAMANMARAŞ KARABÜK KARAMAN 
 KIRIKKALE KIRKLARELİ KIRŞEHİR KİLİS KOCAELİ KONYA KÜTAHYA MALATYA MANİSA MARDİN MERSİN MUĞLA MUŞ
 NEVŞEHİR NİĞDE ORDU OSMANİYE RİZE SAKARYA SAMSUN SİİRT SİNOP SİVAS ŞANLIURFA ŞIRNAK TEKİRDAĞ TOKAT
 TRABZON TUNCELİ UŞAK VAN YALOVA YOZGAT ZONGULDAK""".split())
+
+
+def getir(s: requests.Session, url: str, method: str = "GET", **kw) -> requests.Response:
+    """Her istek yeni bağlantıyla: belge sunucusu açık kalan bağlantıdaki ikinci isteği kesiyor."""
+    return http.getir(s, url, method, headers={"Connection": "close"}, **kw)
 
 
 class OsymHatasi(Exception):

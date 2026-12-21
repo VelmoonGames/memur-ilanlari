@@ -1,5 +1,5 @@
 import { bilgiDegistir, cozumle, ilanBilgisi, ilanBul, ilanDegistir, ilanlariAyir, kadroBul, kadroDegistir, kadroTasi, kodMetni, tercihBilgisi } from "../docs/kayit.js";
-import { benzerBolumler, bolumBul, kadroFiltrele, tabanKur, tercihHali, varsayilanTercih } from "../docs/tercih.js";
+import { benzerBolumler, bolumBul, kadroFiltrele, osymEskidi, tabanKur, tercihHali, varsayilanTercih } from "../docs/tercih.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla, sartUygun, puanOku, sartYazilari, osymLinki } from "../docs/app.js";
@@ -319,4 +319,13 @@ test("taban: yalnız aynı düzey, unvan, öğrenim ve cinsiyet; yakından uzağ
   assert.deepEqual(bul(K(["3001", "1101"])).map((x) => x.puan), [60]);
   assert.deepEqual(bul(K(["3200"])).map((x) => x.puan), [63]);
   assert.deepEqual(bul(K(["3001", "3200"])), []);
+});
+
+test("ÖSYM uyarısı yalnız 3 saattir okunamıyorsa", () => {
+  const s = Date.parse("2026-12-21T20:00:00+03:00");
+  assert.equal(osymEskidi({ ok: false, son_basari: "2026-12-21T18:00:00+03:00" }, s), false);
+  assert.equal(osymEskidi({ ok: false, son_basari: "2026-12-21T16:00:00+03:00" }, s), true);
+  assert.equal(osymEskidi({ ok: false, son_basari: null }, s), true);
+  assert.equal(osymEskidi({ ok: true, son_basari: null }, s), false);
+  assert.equal(osymEskidi(undefined, s), false);
 });
