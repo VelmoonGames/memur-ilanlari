@@ -184,6 +184,11 @@ button:hover { background: var(--ton); }
 .daha { display: block; width: 100%; margin-top: 8px; }
 .alan input:disabled { opacity: .6; }
 
+.taban { border: 0; margin-top: 8px; font-size: .93rem; }
+.taban summary { display: list-item; padding: 6px 0; font-weight: 400; color: var(--ana); cursor: pointer; }
+.taban ul { margin: 2px 0 6px; padding-left: 20px; }
+.taban p { color: var(--soluk); font-size: .9rem; }
+
 /* Kaydettiklerim ve hatırlanan bilgiler */
 .kaydet[aria-pressed="true"] { background: var(--ton); border-color: var(--ana); }
 .kod .kaydet { margin-top: 10px; padding: 0 12px; }

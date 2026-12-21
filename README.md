@@ -59,3 +59,10 @@ değiştirilmez, sayfada uyarı çıkar. Bölüm filtresi ÖSYM'nin kendi progra
 `docs/kayit.js` kaydedilen ilanları/kadroları ve son girilen öğrenim, puan, şehir, bölüm ve
 cinsiyet bilgisini yalnız o cihazın tarayıcısında (`localStorage`, anahtar `memur-panel`) tutar.
 Bağlantıyla gelen filtreler hatırlanan bilginin yerine geçer; "Unut" ya da "Filtreleri temizle" bilgiyi siler.
+
+## Önceki taban puanlar
+
+`docs/data/taban.json` önceki tercih dönemlerinin en küçük puanlarını tutar; saatlik görev bu dosyaya dokunmaz.
+Yeni bir dönemin puanları yayımlanınca `toplayici/taban.py` içindeki `DONEMLER` listesine iki sayfanın adresi
+eklenir ve `python -m toplayici.taban` çalıştırılır. Kod, kurum, il, unvan ve kontenjan iki belgede aynı
+değilse dosya yazılmaz. Sayfada yalnız düzeyi, unvanı, öğrenim kodları ve cinsiyet şartı aynı kadrolar gösterilir.

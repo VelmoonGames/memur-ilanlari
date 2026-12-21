@@ -1,5 +1,5 @@
 import { bilgiDegistir, cozumle, ilanBilgisi, ilanBul, ilanDegistir, ilanlariAyir, kadroBul, kadroDegistir, kadroTasi, kodMetni, tercihBilgisi } from "../docs/kayit.js";
-import { benzerBolumler, bolumBul, kadroFiltrele, tercihHali, varsayilanTercih } from "../docs/tercih.js";
+import { benzerBolumler, bolumBul, kadroFiltrele, tabanKur, tercihHali, varsayilanTercih } from "../docs/tercih.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { katla, filtrele, varsayilanFiltre, yeniMi, kalanGun, saatMetni, guvenliLink, turkiyeZamani, butonYazisi, grupla, sartUygun, puanOku, sartYazilari, osymLinki } from "../docs/app.js";
@@ -303,4 +303,20 @@ test("hatırlama: yalnız değişen alan; düzey değişince bölüm unutulur", 
   assert.deepEqual(tercihBilgisi(c), { duzey: "", bolum: "", il: "ANKARA", cinsiyet: "" });
   assert.equal(ilanBilgisi(bilgiDegistir(b, "kpss", null)).kpss, null);
   assert.deepEqual(ilanBilgisi({}), { ogrenim: "", sehir: "", kpss: null });
+});
+
+test("taban: yalnız aynı düzey, unvan, öğrenim ve cinsiyet; yakından uzağa; değişen kod sayılmaz", () => {
+  const taban = { donemler: [{ ad: "D1", sinav: "2024 KPSS" }, { ad: "D0", sinav: "2024 KPSS" }],
+    kodlar: [{ 3001: "Herhangi  bir", 3200: "Muhasebe" }, { 3001: "HERHANGİ BİR", 3200: "Eski metin" }],
+    satirlar: [
+      [0, "onlisans", "MEMUR", "3001", "", "BAŞKA", "ANKARA", 80], [1, "onlisans", "MEMUR", "3001", "", "KURUM", "İZMİR", 85],
+      [1, "onlisans", "MEMUR", "3001", "", "KURUM", "ANKARA", 70.5], [0, "onlisans", "MEMUR", "3001", "1101", "KURUM", "ANKARA", 60],
+      [0, "onlisans", "TEKNİKER", "3001", "", "KURUM", "ANKARA", 61], [1, "onlisans", "MEMUR", "3200", "", "KURUM", "ANKARA", 62],
+      [0, "onlisans", "MEMUR", "3200", "", "UZAK", "VAN", 63]] };
+  const bul = tabanKur(taban, { 3001: "Herhangi bir", 3200: "Muhasebe", 6225: "x" });
+  const K = (nitelik) => ({ duzey: "onlisans", unvan: "MEMUR", kurum: "KURUM", il: "ANKARA", nitelik });
+  assert.deepEqual(bul(K(["3001", "6225"])).map((x) => x.puan), [70.5, 85, 80]);
+  assert.deepEqual(bul(K(["3001", "1101"])).map((x) => x.puan), [60]);
+  assert.deepEqual(bul(K(["3200"])).map((x) => x.puan), [63]);
+  assert.deepEqual(bul(K(["3001", "3200"])), []);
 });

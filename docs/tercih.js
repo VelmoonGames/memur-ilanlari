@@ -79,7 +79,53 @@ export function kadroFiltrele(veri, f) {
   }).sort((a, b) => a.il.localeCompare(b.il, "tr") || a.kurum.localeCompare(b.kurum, "tr") || a.kod.localeCompare(b.kod));
 }
 
+// Önceki dönemlerin benzer kadroları: düzey, unvan, öğrenim kodları ve cinsiyet şartı birebir aynı olanlar.
+// Kod metni o dönemden beri değiştiyse kadro benzer sayılmaz. Dönen fonksiyon: kadro → yakından uzağa sıralı liste.
+export function tabanKur(taban, kodlar) {
+  const dizin = new Map();
+  for (const [no, duzey, unvan, ogrenim, cinsiyet, kurum, il, puan] of taban.satirlar) {
+    if (ogrenim.split(" ").some((n) => katla(taban.kodlar[no][n]) !== katla(kodlar[n]))) continue;
+    const a = [duzey, unvan, ogrenim, cinsiyet].join("|");
+    if (!dizin.has(a)) dizin.set(a, []);
+    dizin.get(a).push({ donem: taban.donemler[no].ad, sinav: taban.donemler[no].sinav, no, kurum, il, puan });
+  }
+  return (k) => {
+    const cinsiyet = k.nitelik.find((n) => n === ERKEK || n === KADIN) || "";
+    const l = dizin.get([k.duzey, k.unvan, ogrenimKodlari(k).sort().join(" "), cinsiyet].join("|")) || [];
+    const uzak = (x) => (x.kurum === k.kurum ? 0 : 2) + (x.il === k.il ? 0 : 1);
+    return [...l].sort((a, b) => uzak(a) - uzak(b) || a.no - b.no || a.puan - b.puan);
+  };
+}
+
 // ---------------------------------------------------------------- sayfa
+
+// Kadrolar ve (varsa) eski taban puanlar. Taban puan dosyası yüklenemezse kadrolar yine gösterilir.
+export async function kadroVerisiAl(osym) {
+  const al = async (ad) => {
+    const r = await fetch(`data/${ad}.json?t=${encodeURIComponent(osym.son_basari || "")}`);
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  };
+  const [veri, taban] = await Promise.all([al("osym"), al("taban").catch(() => null)]);
+  if (taban) veri.tabanBul = tabanKur(taban, veri.kodlar);
+  return veri;
+}
+
+const puanYaz = (p) => p.toFixed(2).replace(".", ",");
+const TABAN_SATIR = 6;
+
+function tabanKutusu(k, veri) {
+  if (!veri.tabanBul) return null;
+  const l = veri.tabanBul(k);
+  if (!l.length) return el("p", { class: "detay", text: "Önceki iki dönemde benzer kadro bulunamadı." });
+  const p = l.map((x) => x.puan), en = Math.min(...p), cok = Math.max(...p);
+  const ayrinti = l.slice(0, TABAN_SATIR).map((x) => `${puanYaz(x.puan)}: ${x.kurum}, ${x.il} (${x.donem})`);
+  const kalan = l.length - ayrinti.length;
+  return el("details", { class: "taban" },
+    el("summary", {}, "Önceki taban puanlar: ", el("strong", { text: en === cok ? puanYaz(en) : `${puanYaz(en)} – ${puanYaz(cok)}` }), ` (${l.length} benzer kadro)`),
+    kosulListesi(ayrinti),
+    el("p", { text: `${kalan > 0 ? `Listede en yakın ${ayrinti.length} kadro var, ${kalan} kadro daha bulundu. ` : ""}Unvanı ve öğrenim şartı aynı kadrolara son yerleşenin puanı, ${[...new Set(l.map((x) => x.sinav))].join(" ve ")} puanıyla. Sınav ve adaylar değişti, bu yüzden yalnız fikir verir.` }));
+}
 
 const kisi = (l) => l.reduce((t, k) => t + k.adet, 0).toLocaleString("tr-TR");
 
@@ -118,6 +164,7 @@ export function kadroKarti(k, veri, kilavuz, islem) {
       el("p", { class: "baslik", text: k.kurum }),
       el("p", { class: "yer", text: yer }),
       sart,
+      tabanKutusu(k, veri),
       el("p", { class: "detay", text: detay })),
     el("div", { class: "kod" }, "ÖSYM kodu", el("strong", { text: k.kod }), islem));
 }
@@ -138,9 +185,7 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
   }
   let veri;
   try {
-    const r = await fetch(`data/osym.json?t=${encodeURIComponent(osym.son_basari || "")}`);
-    if (!r.ok) throw new Error(r.status);
-    veri = await r.json();
+    veri = await kadroVerisiAl(osym);
   } catch {
     sayac.textContent = "Kadro listesi yüklenemedi. Sayfayı yenileyin.";
     return null;
@@ -150,7 +195,7 @@ export async function tercihSekmesi(osym, simdi, f, degisti) {
   bilgi.append(
     el("h2", { text: `${veri.donem} tercihleri` }),
     el("p", { class: "sure", text: hal === "bekliyor" ? `Tercihler ${tarihYaz(veri.baslangic)} itibarıyla başlıyor.` : `Son tercih: ${tarihYaz(veri.bitis)}` }),
-    el("p", { text: "Tercih, KPSS puanı olanlar içindir ve ÖSYM'nin sitesinde ÖSYM koduyla yapılır. Yerleştirme puan sırasına göre olur, bu yüzden taban puan önceden belli değildir." }),
+    el("p", { text: "Tercih, KPSS puanı olanlar içindir ve ÖSYM'nin sitesinde ÖSYM koduyla yapılır. Yerleştirme puan sırasına göre olur, bu yüzden taban puan önceden belli değildir. Kartlardaki önceki taban puanlar başka bir sınavın puanlarıdır, tercihinizi yalnız onlara göre yapmayın." }),
     el("div", { class: "baglantilar" }, baglanti("Tercihi ÖSYM AİS'te yap", "https://ais.osym.gov.tr/"), kilavuz && baglanti("Tercih kılavuzu", kilavuz)));
 
   for (const il of [...new Set(veri.kadrolar.map((k) => k.il))].sort((a, b) => a.localeCompare(b, "tr"))) $("t-il").append(el("option", { value: il, text: il }));

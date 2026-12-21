@@ -38,8 +38,8 @@ _BELGE = [
 ]
 _SUTUN = {
     "ÖSYM KODU": "kod", "KURUM ADI": "kurum", "İSTİHDAM ŞEKLİ": "istihdam",
-    "KADRO-ÜNVANI": "unvan", "İL": "il", "İLÇE": "ilce", "BİRİM ADI": "birim",
-    "TEŞKİLAT": "teskilat", "HİZMET SINIFI": "sinif", "DERECE": "derece", "ADET": "adet",
+    "KADRO-ÜNVANI": "unvan", "KADRO-ÜNVAN": "unvan", "İL": "il", "İLÇE": "ilce", "BİRİM ADI": "birim",
+    "TEŞKİLAT": "teskilat", "HİZMET SINIFI": "sinif", "SINIFI": "sinif", "DERECE": "derece", "ADET": "adet",
 }
 _ZORUNLU = {"kod", "kurum", "istihdam", "unvan", "il", "adet"}
 ISTIHDAM = re.compile(r"MEMUR|(?:[A-ZÇĞİÖŞÜ/0-9().]+ )?SÖZLEŞMELİ PERSONEL|(?:SÜREKLİ )?İŞÇİ")
@@ -196,7 +196,7 @@ def tablo_oku(pdf: bytes, duzey: str) -> list[dict]:
             raise OsymHatasi(f"{duzey} tablosu, sayfa {no}: sütun başlıkları bulunamadı")
         basliklar = satirlar[bas]
         adlar = [_SUTUN.get(b) for b in basliklar]
-        nitler = [i for i, b in enumerate(basliklar) if re.fullmatch(r"Nit ?\d+", b)]
+        nitler = [i for i, b in enumerate(basliklar) if re.fullmatch(r"(?:Nit ?)?\d{1,2}", b)]
         if not _ZORUNLU <= set(adlar) or not nitler:
             raise OsymHatasi(f"{duzey} tablosu, sayfa {no}: sütunlar değişmiş: {basliklar}")
         for s in satirlar[bas + 1:]:

@@ -1,7 +1,7 @@
 // Bu cihazda saklananlar: kaydedilen ilanlar/kadrolar ve hatırlanan arama bilgileri.
 // Hiçbiri sunucuya gitmez (localStorage). Üstteki saf fonksiyonlar node ile test edilir.
 import { el, kapandi, kart } from "./app.js";
-import { kadroKarti, tercihHali } from "./tercih.js";
+import { kadroKarti, kadroVerisiAl, tercihHali } from "./tercih.js";
 
 const ANAHTAR = "memur-panel";
 const BILGI = ["ogrenim", "kpss", "sehir", "bolum", "cinsiyet"];
@@ -175,9 +175,7 @@ export async function kayitliSekmesi(veri, simdi, bugun, saat, simdiMs) {
   let kadroVeri = null, kadroHata = false;
   if (oku().kadro.some((k) => k.donem === osym?.donem) && hal !== "yok" && hal !== "bitti") {
     try {
-      const r = await fetch(`data/osym.json?t=${encodeURIComponent(osym.son_basari || "")}`);
-      if (!r.ok) throw new Error(r.status);
-      kadroVeri = await r.json();
+      kadroVeri = await kadroVerisiAl(osym);
     } catch { kadroHata = true; }
   }
 
