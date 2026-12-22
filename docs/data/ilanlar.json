@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-22T14:52:44+03:00",
+ "guncelleme": "2026-12-22T15:33:56+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-22T14:52:44+03:00",
+   "son_basari": "2026-12-22T15:33:56+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-22T14:52:44+03:00",
+   "son_basari": "2026-12-22T15:33:56+03:00",
    "adet": 124,
    "hata": null
   },
@@ -17,7 +17,7 @@
    "ok": false,
    "son_basari": "2026-12-22T02:33:36+03:00",
    "adet": 160,
-   "hata": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'Varolan bir bağlantı uzaktaki bir ana bilgisayar tarafından zorla kapatıldı', None, 10054, None))"
+   "hata": "HTTPError: 503 Server Error: Service Unavailable for url: https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
   }
  },
  "ilanlar": [
@@ -18210,7 +18210,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-22T14:52:44+03:00",
+  "son_basari": "2026-12-22T15:33:56+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
