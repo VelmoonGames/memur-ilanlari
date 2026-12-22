@@ -1,66 +1,26 @@
 {
- "guncelleme": "2026-12-23T01:00:57+03:00",
+ "guncelleme": "2026-12-23T01:33:36+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T01:00:57+03:00",
+   "son_basari": "2026-12-23T01:33:36+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T01:00:57+03:00",
+   "son_basari": "2026-12-23T01:33:36+03:00",
    "adet": 118,
    "hata": null
   },
   "iskur": {
-   "ok": false,
-   "son_basari": "2026-12-22T02:33:36+03:00",
+   "ok": true,
+   "son_basari": "2026-12-23T01:33:36+03:00",
    "adet": 160,
-   "hata": "HTTPError: 503 Server Error: Service Unavailable for url: https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+   "hata": null
   }
  },
  "ilanlar": [
-  {
-   "kaynak": "iskur",
-   "kaynak_id": "00009941874",
-   "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
-   "baslik": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
-   "sehir": "KONYA",
-   "baslangic": null,
-   "bitis": "2026-12-22",
-   "tarih_ham": "22.12.2026",
-   "adet": 1,
-   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İlçe Geneli Başvuru (KONYA / YUNAK)",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "iskur:00009941874",
-   "tur": "isci",
-   "kaynaklar": [
-    {
-     "kaynak": "iskur",
-     "anahtar": "iskur:00009941874",
-     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "onlisans"
-    ],
-    "ogrenim_kesin": true,
-    "kpss": {
-     "durum": "yok"
-    },
-    "belgeler": [
-     "ehliyet",
-     "bilgisayar"
-    ]
-   },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
   {
    "kaynak": "kamuilan",
    "kaynak_id": "5b55f376fe0d",
@@ -4072,6 +4032,47 @@
     ]
    },
    "ilk_gorulme": "2026-12-14T13:36:27+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009944735",
+   "kurum": "MERSİN YENİŞEHİR BELEDİYE BAŞKANLIĞI",
+   "baslik": "Beden İşçisi (Genel)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Em4AlyXtVq2Zyub%2bb1tlIw%3d%3d",
+   "sehir": "MERSİN",
+   "baslangic": null,
+   "bitis": "2026-12-28",
+   "tarih_ham": "28.12.2026",
+   "adet": 70,
+   "kategori_ham": "Kamu / Geçici / Tam Zamanlı · İlçe Geneli Başvuru (MERSİN / YENİŞEHİR)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009944735",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009944735",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Em4AlyXtVq2Zyub%2bb1tlIw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ilkogretim",
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-23T01:33:36+03:00"
   },
   {
    "kaynak": "kariyerkapisi",
@@ -15172,6 +15173,21 @@
   "iskur": [
    {
     "kaynak": "iskur",
+    "kaynak_id": "00009944735",
+    "kurum": "MERSİN YENİŞEHİR BELEDİYE BAŞKANLIĞI",
+    "baslik": "Beden İşçisi (Genel)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Em4AlyXtVq2Zyub%2bb1tlIw%3d%3d",
+    "sehir": "MERSİN",
+    "baslangic": null,
+    "bitis": "2026-12-28",
+    "tarih_ham": "28.12.2026",
+    "adet": 70,
+    "kategori_ham": "Kamu / Geçici / Tam Zamanlı · İlçe Geneli Başvuru (MERSİN / YENİŞEHİR)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
     "kaynak_id": "00009940450",
     "kurum": "T.C. SAĞLIK BAKANLIĞI",
     "baslik": "Temizlik Görevlisi",
@@ -17554,21 +17570,6 @@
     "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KAYSERİ / MELİKGAZİ)",
     "link_kalici": true,
     "kisitlama": "engelli"
-   },
-   {
-    "kaynak": "iskur",
-    "kaynak_id": "00009941874",
-    "kurum": "YUNAK BELEDİYE BAŞKANLIĞI",
-    "baslik": "Elektronik Haberleşme (Telekomünikasyon) Teknikeri",
-    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=cMuJiiH4JwkVW3pTiC44%2bA%3d%3d",
-    "sehir": "KONYA",
-    "baslangic": null,
-    "bitis": "2026-12-22",
-    "tarih_ham": "22.12.2026",
-    "adet": 1,
-    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İlçe Geneli Başvuru (KONYA / YUNAK)",
-    "link_kalici": true,
-    "kisitlama": ""
    }
   ]
  },
@@ -17745,6 +17746,7 @@
   "kamuilan:09e45685b301": null,
   "kamuilan:eaadec49df92": null,
   "kamuilan:2d23ee1e3031": null,
+  "iskur:00009944735": "2026-12-23T01:33:36+03:00",
   "iskur:00009940450": "2026-12-22T02:33:36+03:00",
   "iskur:00009940678": "2026-12-22T02:33:36+03:00",
   "iskur:00009940550": "2026-12-22T02:33:36+03:00",
@@ -17903,13 +17905,12 @@
   "iskur:00009939305": "2026-12-21T13:30:51+03:00",
   "iskur:00009939322": "2026-12-21T13:30:51+03:00",
   "iskur:00009942540": "2026-12-21T13:30:51+03:00",
-  "iskur:00009942580": "2026-12-21T13:30:51+03:00",
-  "iskur:00009941874": "2026-12-21T13:30:51+03:00"
+  "iskur:00009942580": "2026-12-21T13:30:51+03:00"
  },
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T01:00:57+03:00",
+  "son_basari": "2026-12-23T01:33:36+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
