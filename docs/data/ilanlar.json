@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-23T13:19:20+03:00",
+ "guncelleme": "2026-12-23T13:33:36+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T13:19:20+03:00",
+   "son_basari": "2026-12-23T13:33:36+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T13:19:20+03:00",
+   "son_basari": "2026-12-23T13:33:36+03:00",
    "adet": 119,
    "hata": null
   },
   "iskur": {
-   "ok": false,
-   "son_basari": "2026-12-23T01:33:36+03:00",
+   "ok": true,
+   "son_basari": "2026-12-23T13:33:36+03:00",
    "adet": 160,
-   "hata": "ValueError: İŞKUR listesi eksik geliyor: 120 ilan okundu, İŞKUR'un yazdığı toplam {160, 120}"
+   "hata": null
   }
  },
  "ilanlar": [
@@ -17964,7 +17964,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T13:19:20+03:00",
+  "son_basari": "2026-12-23T13:33:36+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
