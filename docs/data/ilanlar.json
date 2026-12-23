@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-23T01:33:36+03:00",
+ "guncelleme": "2026-12-23T13:13:46+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T01:33:36+03:00",
+   "son_basari": "2026-12-23T13:13:46+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T01:33:36+03:00",
-   "adet": 118,
+   "son_basari": "2026-12-23T13:13:46+03:00",
+   "adet": 119,
    "hata": null
   },
   "iskur": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-23T01:33:36+03:00",
    "adet": 160,
-   "hata": null
+   "hata": "ValueError: İŞKUR listesi eksik geliyor: 120 ilan okundu, İŞKUR'un yazdığı toplam {160, 120}"
   }
  },
  "ilanlar": [
@@ -190,49 +190,6 @@
    ],
    "kurum_duyurusu": false,
    "sartlar": null,
-   "ilk_gorulme": null
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-   "kurum": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "baslik": "4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-   "sehir": null,
-   "baslangic": "2026-12-09",
-   "bitis": "2026-12-23",
-   "tarih_ham": "2026-12-23T13:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim",
-     "onlisans",
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "puan",
-     "min": 60,
-     "max": 60
-    },
-    "belgeler": [
-     "ehliyet"
-    ]
-   },
    "ilk_gorulme": null
   },
   {
@@ -11299,6 +11256,50 @@
    "ilk_gorulme": "2026-12-23T00:54:34+03:00"
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "kurum": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "sehir": null,
+   "baslangic": "2026-12-23",
+   "bitis": "2027-01-06",
+   "tarih_ham": "2027-01-06T13:00:00",
+   "adet": null,
+   "kategori_ham": "Sözleşmeli Personel İlanları",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:77de54d9-3a42-4d02-95f7-5d843fba5a11",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:77de54d9-3a42-4d02-95f7-5d843fba5a11",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ilkogretim",
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "guvenlik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-23T13:13:46+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "5c196f13bac9",
    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
@@ -11338,6 +11339,43 @@
     ]
    },
    "ilk_gorulme": "2026-12-22T00:50:57+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "64b2ce67dd97",
+   "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+   "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-23",
+   "bitis": "2027-01-06",
+   "tarih_ham": "23 Aralık - 6 Ocak",
+   "adet": null,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:64b2ce67dd97",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:64b2ce67dd97",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-23T13:13:46+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -12589,21 +12627,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-    "kurum": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "baslik": "4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-    "sehir": null,
-    "baslangic": "2026-12-09",
-    "bitis": "2026-12-23",
-    "tarih_ham": "2026-12-23T13:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "6d916fc5-05d8-4480-b0ba-fde8bce2c571",
     "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
     "baslik": "20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU",
@@ -13272,6 +13295,21 @@
     "baslangic": "2026-12-21",
     "bitis": "2027-01-04",
     "tarih_ham": "2027-01-04T18:00:00",
+    "adet": null,
+    "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "77de54d9-3a42-4d02-95f7-5d843fba5a11",
+    "kurum": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+    "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+    "sehir": null,
+    "baslangic": "2026-12-23",
+    "bitis": "2027-01-06",
+    "tarih_ham": "2027-01-06T13:00:00",
     "adet": null,
     "kategori_ham": "Sözleşmeli Personel İlanları",
     "link_kalici": true,
@@ -14196,6 +14234,51 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "64b2ce67dd97",
+    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-23",
+    "bitis": "2027-01-06",
+    "tarih_ham": "23 Aralık - 6 Ocak",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "5c196f13bac9",
+    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-22",
+    "bitis": "2027-01-06",
+    "tarih_ham": "22 Aralık - 6 Ocak",
+    "adet": 2,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "51386b7e1eb4",
+    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-22",
+    "bitis": "2027-01-05",
+    "tarih_ham": "22 Aralık - 5 Ocak",
+    "adet": 17,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "4f64f9597954",
     "kurum": "SİİRT ÜNİVERSİTESİ",
     "baslik": "58 ÖĞRETİM ELEMANI ALACAK",
@@ -14301,30 +14384,30 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "5c196f13bac9",
-    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
-    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
+    "kaynak_id": "ae4de4edb517",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2026-12-22",
-    "bitis": "2027-01-06",
-    "tarih_ham": "22 Aralık - 6 Ocak",
-    "adet": 2,
+    "baslangic": "2026-12-21",
+    "bitis": "2027-01-05",
+    "tarih_ham": "21 Aralık - 5 Ocak",
+    "adet": 5,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "51386b7e1eb4",
-    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
-    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
+    "kaynak_id": "d5892ebb5180",
+    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
+    "baslik": "1 ARAŞTIRMA GÖREVLİSİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2026-12-22",
+    "baslangic": "2026-12-21",
     "bitis": "2027-01-05",
-    "tarih_ham": "22 Aralık - 5 Ocak",
-    "adet": 17,
+    "tarih_ham": "21 Aralık - 5 Ocak",
+    "adet": 1,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -14370,36 +14453,6 @@
     "bitis": "2027-01-04",
     "tarih_ham": "21 Aralık - 4 Ocak",
     "adet": 6,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "ae4de4edb517",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-05",
-    "tarih_ham": "21 Aralık - 5 Ocak",
-    "adet": 5,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "d5892ebb5180",
-    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
-    "baslik": "1 ARAŞTIRMA GÖREVLİSİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-05",
-    "tarih_ham": "21 Aralık - 5 Ocak",
-    "adet": 1,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -17574,7 +17627,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5": null,
   "kariyerkapisi:6d916fc5-05d8-4480-b0ba-fde8bce2c571": null,
   "kariyerkapisi:976153f5-4389-4e48-bbc9-15e646572b48": "2026-12-11T00:36:45+03:00",
   "kariyerkapisi:05df4018-1e84-446c-a0b1-df574f8647f1": "2026-12-21T13:30:51+03:00",
@@ -17620,6 +17672,7 @@
   "kariyerkapisi:8b68c185-3965-4745-8d95-c855af9ef0ca": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:cf61ced7-43f8-45d4-ba72-ba73e2a2327e": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:915adc42-fec7-44d3-8d32-e06ee2a1b327": "2026-12-21T13:30:51+03:00",
+  "kariyerkapisi:77de54d9-3a42-4d02-95f7-5d843fba5a11": "2026-12-23T13:13:46+03:00",
   "kariyerkapisi:1db8aa27-5562-4aba-9392-d02382e84c8f": null,
   "kariyerkapisi:28d3c018-8533-4786-914c-4566328ad160": "2026-12-11T14:45:55+03:00",
   "kariyerkapisi:3b413041-ee84-4df1-994e-a41d7838ac79": "2026-12-21T13:30:51+03:00",
@@ -17681,6 +17734,9 @@
   "kamuilan:ed24697d5609": null,
   "kamuilan:fd8cc9218bc6": null,
   "kamuilan:0089ecfe8ecb": "2026-12-23T00:54:34+03:00",
+  "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
+  "kamuilan:5c196f13bac9": "2026-12-22T00:50:57+03:00",
+  "kamuilan:51386b7e1eb4": "2026-12-22T00:50:57+03:00",
   "kamuilan:4f64f9597954": "2026-12-22T00:50:57+03:00",
   "kamuilan:db0ba0785105": "2026-12-22T00:50:57+03:00",
   "kamuilan:d09bf731d8da": "2026-12-22T00:50:57+03:00",
@@ -17688,13 +17744,11 @@
   "kamuilan:13bb62e878ac": "2026-12-22T14:52:44+03:00",
   "kamuilan:6f00a396a8f6": "2026-12-22T14:52:44+03:00",
   "kamuilan:1d49066db46b": "2026-12-22T00:50:57+03:00",
-  "kamuilan:5c196f13bac9": "2026-12-22T00:50:57+03:00",
-  "kamuilan:51386b7e1eb4": "2026-12-22T00:50:57+03:00",
+  "kamuilan:ae4de4edb517": "2026-12-21T13:30:51+03:00",
+  "kamuilan:d5892ebb5180": "2026-12-21T13:30:51+03:00",
   "kamuilan:7e8980921f70": "2026-12-21T13:30:51+03:00",
   "kamuilan:9ba9c94eb097": "2026-12-21T13:30:51+03:00",
   "kamuilan:d614246aa7c0": "2026-12-21T13:30:51+03:00",
-  "kamuilan:ae4de4edb517": "2026-12-21T13:30:51+03:00",
-  "kamuilan:d5892ebb5180": "2026-12-21T13:30:51+03:00",
   "kamuilan:f4d66fc63372": "2026-12-21T13:30:51+03:00",
   "kamuilan:24878b048cb4": "2026-12-21T13:30:51+03:00",
   "kamuilan:caeb8b8178f3": "2026-12-21T13:30:51+03:00",
@@ -17910,7 +17964,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T01:33:36+03:00",
+  "son_basari": "2026-12-23T13:13:46+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
