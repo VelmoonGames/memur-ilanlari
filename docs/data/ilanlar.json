@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-23T16:33:34+03:00",
+ "guncelleme": "2026-12-23T17:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T16:33:34+03:00",
+   "son_basari": "2026-12-23T17:33:34+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T16:33:34+03:00",
+   "son_basari": "2026-12-23T17:33:34+03:00",
    "adet": 125,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-23T16:33:34+03:00",
+   "son_basari": "2026-12-23T17:33:34+03:00",
    "adet": 160,
    "hata": null
   }
@@ -18292,7 +18292,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T16:33:34+03:00",
+  "son_basari": "2026-12-23T17:33:34+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
