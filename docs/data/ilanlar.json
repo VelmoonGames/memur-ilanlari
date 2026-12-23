@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-23T13:33:36+03:00",
+ "guncelleme": "2026-12-23T14:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T13:33:36+03:00",
+   "son_basari": "2026-12-23T14:33:34+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T13:33:36+03:00",
-   "adet": 119,
+   "son_basari": "2026-12-23T14:33:34+03:00",
+   "adet": 123,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-23T13:33:36+03:00",
+   "son_basari": "2026-12-23T14:33:34+03:00",
    "adet": 160,
    "hata": null
   }
@@ -12419,6 +12419,156 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "720fc64a5e90",
+   "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
+   "baslik": "4 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-01-27",
+   "bitis": "2027-01-29",
+   "tarih_ham": "27 Ocak - 29 Ocak",
+   "adet": 4,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:720fc64a5e90",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:720fc64a5e90",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-23T14:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "683d360a4c7c",
+   "kurum": "PAZARYOLU BELEDİYE BAŞKANLIĞI",
+   "baslik": "1 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-01",
+   "bitis": "2027-02-03",
+   "tarih_ham": "1 Şubat - 3 Şubat",
+   "adet": 1,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:683d360a4c7c",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:683d360a4c7c",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": null,
+   "ilk_gorulme": "2026-12-23T14:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "04b2e5d22edf",
+   "kurum": "SARAYKENT BELEDİYE BAŞKANLIĞI",
+   "baslik": "5 İTFAİYE ERİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-01",
+   "bitis": "2027-02-03",
+   "tarih_ham": "1 Şubat - 3 Şubat",
+   "adet": 5,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:04b2e5d22edf",
+   "tur": "diger",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:04b2e5d22edf",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 55,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-23T14:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "5c546805c4fa",
+   "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "baslik": "12 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-01",
+   "bitis": "2027-02-05",
+   "tarih_ham": "1 Şubat - 5 Şubat",
+   "adet": 12,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:5c546805c4fa",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:5c546805c4fa",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-23T14:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "165a60d8dc4a",
    "kurum": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
    "baslik": "146 MEMUR ALACAK",
@@ -14234,6 +14384,66 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "683d360a4c7c",
+    "kurum": "PAZARYOLU BELEDİYE BAŞKANLIĞI",
+    "baslik": "1 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-01",
+    "bitis": "2027-02-03",
+    "tarih_ham": "1 Şubat - 3 Şubat",
+    "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "720fc64a5e90",
+    "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
+    "baslik": "4 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-01-27",
+    "bitis": "2027-01-29",
+    "tarih_ham": "27 Ocak - 29 Ocak",
+    "adet": 4,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "5c546805c4fa",
+    "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+    "baslik": "12 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-01",
+    "bitis": "2027-02-05",
+    "tarih_ham": "1 Şubat - 5 Şubat",
+    "adet": 12,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "04b2e5d22edf",
+    "kurum": "SARAYKENT BELEDİYE BAŞKANLIĞI",
+    "baslik": "5 İTFAİYE ERİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-01",
+    "bitis": "2027-02-03",
+    "tarih_ham": "1 Şubat - 3 Şubat",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "64b2ce67dd97",
     "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
     "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
@@ -14414,21 +14624,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "7e8980921f70",
-    "kurum": "TARSUS ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-05",
-    "tarih_ham": "21 Aralık - 5 Ocak",
-    "adet": 7,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "9ba9c94eb097",
     "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -14453,6 +14648,21 @@
     "bitis": "2027-01-04",
     "tarih_ham": "21 Aralık - 4 Ocak",
     "adet": 6,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "7e8980921f70",
+    "kurum": "TARSUS ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2027-01-05",
+    "tarih_ham": "21 Aralık - 5 Ocak",
+    "adet": 7,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -17734,6 +17944,10 @@
   "kamuilan:ed24697d5609": null,
   "kamuilan:fd8cc9218bc6": null,
   "kamuilan:0089ecfe8ecb": "2026-12-23T00:54:34+03:00",
+  "kamuilan:683d360a4c7c": "2026-12-23T14:33:34+03:00",
+  "kamuilan:720fc64a5e90": "2026-12-23T14:33:34+03:00",
+  "kamuilan:5c546805c4fa": "2026-12-23T14:33:34+03:00",
+  "kamuilan:04b2e5d22edf": "2026-12-23T14:33:34+03:00",
   "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
   "kamuilan:5c196f13bac9": "2026-12-22T00:50:57+03:00",
   "kamuilan:51386b7e1eb4": "2026-12-22T00:50:57+03:00",
@@ -17746,9 +17960,9 @@
   "kamuilan:1d49066db46b": "2026-12-22T00:50:57+03:00",
   "kamuilan:ae4de4edb517": "2026-12-21T13:30:51+03:00",
   "kamuilan:d5892ebb5180": "2026-12-21T13:30:51+03:00",
-  "kamuilan:7e8980921f70": "2026-12-21T13:30:51+03:00",
   "kamuilan:9ba9c94eb097": "2026-12-21T13:30:51+03:00",
   "kamuilan:d614246aa7c0": "2026-12-21T13:30:51+03:00",
+  "kamuilan:7e8980921f70": "2026-12-21T13:30:51+03:00",
   "kamuilan:f4d66fc63372": "2026-12-21T13:30:51+03:00",
   "kamuilan:24878b048cb4": "2026-12-21T13:30:51+03:00",
   "kamuilan:caeb8b8178f3": "2026-12-21T13:30:51+03:00",
@@ -17964,7 +18178,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T13:33:36+03:00",
+  "son_basari": "2026-12-23T14:33:34+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
