@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-23T14:33:34+03:00",
+ "guncelleme": "2026-12-23T15:33:35+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-23T14:33:34+03:00",
+   "son_basari": "2026-12-23T15:33:35+03:00",
    "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-23T14:33:34+03:00",
-   "adet": 123,
+   "son_basari": "2026-12-23T15:33:35+03:00",
+   "adet": 125,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-23T14:33:34+03:00",
+   "son_basari": "2026-12-23T15:33:35+03:00",
    "adet": 160,
    "hata": null
   }
@@ -12569,6 +12569,47 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "64557aa7e719",
+   "kurum": "DİKİLİ (İZMİR) BELEDİYE BAŞKANLIĞI",
+   "baslik": "3 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-08",
+   "bitis": "2027-02-10",
+   "tarih_ham": "8 Şubat - 10 Şubat",
+   "adet": 3,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:64557aa7e719",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:64557aa7e719",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-23T15:33:35+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "165a60d8dc4a",
    "kurum": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
    "baslik": "146 MEMUR ALACAK",
@@ -12609,6 +12650,47 @@
     ]
    },
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "b7fe1130ce19",
+   "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
+   "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-15",
+   "bitis": "2027-02-17",
+   "tarih_ham": "15 Şubat - 17 Şubat",
+   "adet": 1,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:b7fe1130ce19",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:b7fe1130ce19",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 80,
+     "max": 80
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-23T15:33:35+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -14399,6 +14481,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "64557aa7e719",
+    "kurum": "DİKİLİ (İZMİR) BELEDİYE BAŞKANLIĞI",
+    "baslik": "3 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-08",
+    "bitis": "2027-02-10",
+    "tarih_ham": "8 Şubat - 10 Şubat",
+    "adet": 3,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "720fc64a5e90",
     "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
     "baslik": "4 MEMUR ALACAK",
@@ -14408,6 +14505,21 @@
     "bitis": "2027-01-29",
     "tarih_ham": "27 Ocak - 29 Ocak",
     "adet": 4,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "b7fe1130ce19",
+    "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
+    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-15",
+    "bitis": "2027-02-17",
+    "tarih_ham": "15 Şubat - 17 Şubat",
+    "adet": 1,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -17945,7 +18057,9 @@
   "kamuilan:fd8cc9218bc6": null,
   "kamuilan:0089ecfe8ecb": "2026-12-23T00:54:34+03:00",
   "kamuilan:683d360a4c7c": "2026-12-23T14:33:34+03:00",
+  "kamuilan:64557aa7e719": "2026-12-23T15:33:35+03:00",
   "kamuilan:720fc64a5e90": "2026-12-23T14:33:34+03:00",
+  "kamuilan:b7fe1130ce19": "2026-12-23T15:33:35+03:00",
   "kamuilan:5c546805c4fa": "2026-12-23T14:33:34+03:00",
   "kamuilan:04b2e5d22edf": "2026-12-23T14:33:34+03:00",
   "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
@@ -18178,7 +18292,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-23T14:33:34+03:00",
+  "son_basari": "2026-12-23T15:33:35+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
