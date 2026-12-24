@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-24T19:54:43+03:00",
+ "guncelleme": "2026-12-24T20:00:16+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-24T19:54:43+03:00",
+   "son_basari": "2026-12-24T20:00:16+03:00",
    "adet": 55,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-24T19:54:43+03:00",
+   "son_basari": "2026-12-24T20:00:16+03:00",
    "adet": 123,
    "hata": null
   },
   "iskur": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-24T19:54:43+03:00",
    "adet": 160,
-   "hata": null
+   "hata": "HTTPError: 503 Server Error: Service Unavailable for url: https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
   }
  },
  "ilanlar": [
@@ -18251,7 +18251,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-24T19:54:43+03:00",
+  "son_basari": "2026-12-24T20:00:16+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
