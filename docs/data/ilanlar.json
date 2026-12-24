@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-24T22:33:34+03:00",
+ "guncelleme": "2026-12-24T23:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-24T22:33:34+03:00",
-   "adet": 55,
+   "son_basari": "2026-12-24T23:33:34+03:00",
+   "adet": 54,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-24T22:33:34+03:00",
+   "son_basari": "2026-12-24T23:33:34+03:00",
    "adet": 123,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-24T22:33:34+03:00",
+   "son_basari": "2026-12-24T23:33:34+03:00",
    "adet": 160,
    "hata": null
   }
@@ -325,34 +325,6 @@
     },
     "belgeler": null
    },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "05df4018-1e84-446c-a0b1-df574f8647f1",
-   "kurum": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
-   "baslik": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI",
-   "link": "https://ais.osym.gov.tr",
-   "sehir": null,
-   "baslangic": "2026-12-17",
-   "bitis": "2026-12-24",
-   "tarih_ham": "2026-12-24T23:00:00",
-   "adet": null,
-   "kategori_ham": "Merkezi Yerleştirme (ÖSYM)",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:05df4018-1e84-446c-a0b1-df574f8647f1",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:05df4018-1e84-446c-a0b1-df574f8647f1",
-     "link": "https://ais.osym.gov.tr",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -12834,21 +12806,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "05df4018-1e84-446c-a0b1-df574f8647f1",
-    "kurum": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
-    "baslik": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI",
-    "link": "https://ais.osym.gov.tr",
-    "sehir": null,
-    "baslangic": "2026-12-17",
-    "bitis": "2026-12-24",
-    "tarih_ham": "2026-12-24T23:00:00",
-    "adet": null,
-    "kategori_ham": "Merkezi Yerleştirme (ÖSYM)",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
     "kurum": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ)",
     "baslik": "ÖSYM Merkezi Yerleştirme",
@@ -17909,7 +17866,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:05df4018-1e84-446c-a0b1-df574f8647f1": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:68b4a31f-65fc-48cc-bd15-eef8ff700446": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:6fd982a6-5939-4288-890d-804a87695cba": "2026-12-21T13:30:51+03:00",
@@ -18251,7 +18207,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-24T22:33:34+03:00",
+  "son_basari": "2026-12-24T23:33:34+03:00",
   "acik": true,
   "adet": 1822,
   "donem": "KPSS-2026/2",
