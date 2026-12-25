@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-25T17:33:34+03:00",
+ "guncelleme": "2026-12-25T19:05:15+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-25T17:33:34+03:00",
-   "adet": 44,
+   "son_basari": "2026-12-25T19:05:15+03:00",
+   "adet": 43,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-25T17:33:34+03:00",
+   "son_basari": "2026-12-25T19:05:15+03:00",
    "adet": 129,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-25T17:33:34+03:00",
+   "son_basari": "2026-12-25T19:05:15+03:00",
    "adet": 160,
    "hata": null
   }
@@ -2015,28 +2015,22 @@
    "ilk_gorulme": null
   },
   {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "kaynak": "kamuilan",
+   "kaynak_id": "fc5639683d6b",
    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-   "baslik": "ALAN UZMANI ALIM İLANI 2026",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "baslik": "11 SÖZLEŞMELİ ALAN UZMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
    "sehir": null,
    "baslangic": "2026-12-02",
    "bitis": "2026-12-25",
-   "tarih_ham": "2026-12-25T18:00:00",
+   "tarih_ham": "2 Aralık - 25 Aralık",
    "adet": 11,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
+   "kategori_ham": "",
+   "link_kalici": false,
    "kisitlama": "",
-   "id": "kariyerkapisi:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "id": "kamuilan:fc5639683d6b",
    "tur": "sozlesmeli",
    "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-     "link_kalici": true
-    },
     {
      "kaynak": "kamuilan",
      "anahtar": "kamuilan:fc5639683d6b",
@@ -12702,21 +12696,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-    "kurum": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-    "baslik": "ALAN UZMANI ALIM İLANI 2026",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-    "sehir": null,
-    "baslangic": "2026-12-02",
-    "bitis": "2026-12-25",
-    "tarih_ham": "2026-12-25T18:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "0e649e12-a1b8-4d2f-a855-540f983ac98e",
     "kurum": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI",
     "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
@@ -17702,7 +17681,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c": null,
   "kariyerkapisi:0e649e12-a1b8-4d2f-a855-540f983ac98e": null,
   "kariyerkapisi:54ca1398-d1f3-4153-b224-432afdb2fbfc": "2026-12-14T00:11:46+03:00",
   "kariyerkapisi:8ca8433e-0245-4e67-b8e2-391d25512311": "2026-12-21T13:30:51+03:00",
@@ -18039,7 +18017,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-25T17:33:34+03:00",
+  "son_basari": "2026-12-25T19:05:15+03:00",
   "acik": false
  }
 }
