@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-25T16:33:34+03:00",
+ "guncelleme": "2026-12-25T17:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-25T16:33:34+03:00",
+   "son_basari": "2026-12-25T17:33:34+03:00",
    "adet": 44,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-25T16:33:34+03:00",
+   "son_basari": "2026-12-25T17:33:34+03:00",
    "adet": 129,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-25T16:33:34+03:00",
+   "son_basari": "2026-12-25T17:33:34+03:00",
    "adet": 160,
    "hata": null
   }
@@ -12619,45 +12619,6 @@
   },
   {
    "kaynak": "kamuilan",
-   "kaynak_id": "6402ed0e6133",
-   "kurum": "İÇİŞLERİ BAKANLIĞI",
-   "baslik": "10 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
-   "link": "https://kamuilan.sbb.gov.tr/",
-   "sehir": null,
-   "baslangic": "2027-03-26",
-   "bitis": "2027-04-02",
-   "tarih_ham": "26 Mart - 2 Nisan",
-   "adet": 10,
-   "kategori_ham": "",
-   "link_kalici": false,
-   "kisitlama": "",
-   "id": "kamuilan:6402ed0e6133",
-   "tur": "memur",
-   "kaynaklar": [
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:6402ed0e6133",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "var"
-    },
-    "belgeler": [
-     "dil"
-    ]
-   },
-   "ilk_gorulme": "2026-12-25T00:33:34+03:00"
-  },
-  {
-   "kaynak": "kamuilan",
    "kaynak_id": "76f0d9b65d8e",
    "kurum": "İÇİŞLERİ BAKANLIĞI",
    "baslik": "15 İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI ALACAK",
@@ -12696,6 +12657,45 @@
     ]
    },
    "ilk_gorulme": "2026-12-25T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "4e3cf2e7dff8",
+   "kurum": "İÇİŞLERİ BAKANLIĞI",
+   "baslik": "20 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-03-29",
+   "bitis": "2027-04-02",
+   "tarih_ham": "29 Mart - 2 Nisan",
+   "adet": 20,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:4e3cf2e7dff8",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:4e3cf2e7dff8",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2026-12-25T17:33:34+03:00"
   }
  ],
  "ham": {
@@ -13394,21 +13394,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "6402ed0e6133",
-    "kurum": "İÇİŞLERİ BAKANLIĞI",
-    "baslik": "10 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2027-03-26",
-    "bitis": "2027-04-02",
-    "tarih_ham": "26 Mart - 2 Nisan",
-    "adet": 10,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "76f0d9b65d8e",
     "kurum": "İÇİŞLERİ BAKANLIĞI",
     "baslik": "15 İÇİŞLERİ BAKANLIĞI DERNEKLER DENETÇİ YARDIMCISI ALACAK",
@@ -13433,6 +13418,21 @@
     "bitis": "2027-03-26",
     "tarih_ham": "22 Mart - 26 Mart",
     "adet": 10,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "4e3cf2e7dff8",
+    "kurum": "İÇİŞLERİ BAKANLIĞI",
+    "baslik": "20 İL PLANLAMA UZMAN YARDIMCISI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-03-29",
+    "bitis": "2027-04-02",
+    "tarih_ham": "29 Mart - 2 Nisan",
+    "adet": 20,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -17748,9 +17748,9 @@
   "kariyerkapisi:45d71c25-ba9a-4c3c-ba52-f008548990c9": "2026-12-21T13:30:51+03:00",
   "kamuilan:8f08ea91a092": "2026-12-25T13:40:55+03:00",
   "kamuilan:f9574cf0c563": "2026-12-25T13:40:55+03:00",
-  "kamuilan:6402ed0e6133": "2026-12-25T00:33:34+03:00",
   "kamuilan:76f0d9b65d8e": "2026-12-25T00:33:34+03:00",
   "kamuilan:a665f526ee2f": "2026-12-25T00:33:34+03:00",
+  "kamuilan:4e3cf2e7dff8": "2026-12-25T17:33:34+03:00",
   "kamuilan:9b37e171feb4": "2026-12-25T13:40:55+03:00",
   "kamuilan:b34c4b2dae16": "2026-12-25T00:33:34+03:00",
   "kamuilan:28c551aaeadf": "2026-12-24T13:26:44+03:00",
@@ -18039,7 +18039,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-25T16:33:34+03:00",
+  "son_basari": "2026-12-25T17:33:34+03:00",
   "acik": false
  }
 }
