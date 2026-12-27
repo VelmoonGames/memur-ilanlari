@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-27T17:33:34+03:00",
+ "guncelleme": "2026-12-27T19:43:09+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-27T17:33:34+03:00",
+   "son_basari": "2026-12-27T19:43:09+03:00",
    "adet": 39,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-27T17:33:34+03:00",
+   "son_basari": "2026-12-27T19:43:09+03:00",
    "adet": 116,
    "hata": null
   },
   "iskur": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-27T17:33:34+03:00",
    "adet": 119,
-   "hata": null
+   "hata": "ReadTimeout: HTTPSConnectionPool(host='esube.iskur.gov.tr', port=443): Read timed out. (read timeout=30)"
   }
  },
  "ilanlar": [
@@ -14921,7 +14921,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-27T17:33:34+03:00",
+  "son_basari": "2026-12-27T19:43:09+03:00",
   "acik": false
  }
 }
