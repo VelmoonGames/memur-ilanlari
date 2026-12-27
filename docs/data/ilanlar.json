@@ -1,151 +1,26 @@
 {
- "guncelleme": "2026-12-27T23:33:34+03:00",
+ "guncelleme": "2026-12-28T00:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-27T23:33:34+03:00",
-   "adet": 39,
+   "son_basari": "2026-12-28T00:33:34+03:00",
+   "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-27T23:33:34+03:00",
-   "adet": 116,
+   "son_basari": "2026-12-28T00:33:34+03:00",
+   "adet": 124,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-27T23:33:34+03:00",
-   "adet": 119,
+   "son_basari": "2026-12-28T00:33:34+03:00",
+   "adet": 197,
    "hata": null
   }
  },
  "ilanlar": [
-  {
-   "kaynak": "kamuilan",
-   "kaynak_id": "0e7a4ee20124",
-   "kurum": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ",
-   "baslik": "8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
-   "link": "https://kamuilan.sbb.gov.tr/",
-   "sehir": null,
-   "baslangic": "2026-12-17",
-   "bitis": "2026-12-27",
-   "tarih_ham": "17 Aralık - 27 Aralık",
-   "adet": 8,
-   "kategori_ham": "",
-   "link_kalici": false,
-   "kisitlama": "",
-   "id": "kamuilan:0e7a4ee20124",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:0e7a4ee20124",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "istege"
-    },
-    "belgeler": [
-     "dil"
-    ]
-   },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "5136b022-b233-438f-bba7-6bcfa2c22b13",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI",
-   "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
-   "sehir": null,
-   "baslangic": "2026-12-14",
-   "bitis": "2026-12-27",
-   "tarih_ham": "2026-12-27T23:59:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:5136b022-b233-438f-bba7-6bcfa2c22b13",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:5136b022-b233-438f-bba7-6bcfa2c22b13",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "istege"
-    },
-    "belgeler": [
-     "dil"
-    ]
-   },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "94601122-d801-4b92-903d-5af34ac94338",
-   "kurum": "TARIM VE ORMAN BAKANLIĞI",
-   "baslik": "TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
-   "sehir": null,
-   "baslangic": "2026-12-21",
-   "bitis": "2026-12-27",
-   "tarih_ham": "2026-12-27T23:59:00",
-   "adet": 2,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:94601122-d801-4b92-903d-5af34ac94338",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:94601122-d801-4b92-903d-5af34ac94338",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
-     "link_kalici": true
-    },
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:7920c3e701b2",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim",
-     "onlisans",
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "yok"
-    },
-    "belgeler": [
-     "ehliyet"
-    ]
-   },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
   {
    "kaynak": "kamuilan",
    "kaynak_id": "21726aeafe7f",
@@ -784,6 +659,43 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "165ce2a9db8d",
+   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
+   "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-14",
+   "bitis": "2026-12-28",
+   "tarih_ham": "14 Aralık - 28 Aralık",
+   "adet": 6,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:165ce2a9db8d",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:165ce2a9db8d",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-14T00:11:46+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "eae62ef85098",
    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
@@ -810,43 +722,6 @@
    "sartlar": {
     "ogrenim": [
      "lisans",
-     "lisansustu"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "yok"
-    },
-    "belgeler": []
-   },
-   "ilk_gorulme": "2026-12-14T00:11:46+03:00"
-  },
-  {
-   "kaynak": "kamuilan",
-   "kaynak_id": "165ce2a9db8d",
-   "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
-   "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
-   "link": "https://kamuilan.sbb.gov.tr/",
-   "sehir": null,
-   "baslangic": "2026-12-14",
-   "bitis": "2026-12-28",
-   "tarih_ham": "14 Aralık - 28 Aralık",
-   "adet": 6,
-   "kategori_ham": "",
-   "link_kalici": false,
-   "kisitlama": "",
-   "id": "kamuilan:165ce2a9db8d",
-   "tur": "akademik",
-   "kaynaklar": [
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:165ce2a9db8d",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
      "lisansustu"
     ],
     "ogrenim_kesin": false,
@@ -6194,6 +6069,34 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "2fe230327bec",
+   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
+   "baslik": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-15",
+   "bitis": "2026-12-29",
+   "tarih_ham": "15 Aralık - 29 Aralık",
+   "adet": 5,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:2fe230327bec",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:2fe230327bec",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": null,
+   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "61420c4558bc",
    "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
@@ -6225,34 +6128,6 @@
     "kpss": null,
     "belgeler": null
    },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kamuilan",
-   "kaynak_id": "2fe230327bec",
-   "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
-   "baslik": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
-   "link": "https://kamuilan.sbb.gov.tr/",
-   "sehir": null,
-   "baslangic": "2026-12-15",
-   "bitis": "2026-12-29",
-   "tarih_ham": "15 Aralık - 29 Aralık",
-   "adet": 5,
-   "kategori_ham": "",
-   "link_kalici": false,
-   "kisitlama": "",
-   "id": "kamuilan:2fe230327bec",
-   "tur": "akademik",
-   "kaynaklar": [
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:2fe230327bec",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -7193,6 +7068,164 @@
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945361",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Uzakyol Birinci Zabiti",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XXFqZ16GW4oyRWN7w4ybZw%3d%3d",
+   "sehir": "İSTANBUL",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 24,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945361",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945361",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XXFqZ16GW4oyRWN7w4ybZw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945374",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Uzakyol İkinci Mühendisi/Makinisti",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d",
+   "sehir": "İSTANBUL",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 24,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945374",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945374",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945383",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Gemici",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l4kHgUz5kpN6fFMukzQaMg%3d%3d",
+   "sehir": "İSTANBUL",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 24,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945383",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945383",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l4kHgUz5kpN6fFMukzQaMg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945399",
+   "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+   "baslik": "Gemi Yağcısı",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2vcn%2be0t5Dq8ToK26eNU0Q%3d%3d",
+   "sehir": "İSTANBUL",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 24,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945399",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945399",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2vcn%2be0t5Dq8ToK26eNU0Q%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "24878b048cb4",
    "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
@@ -7369,6 +7402,3047 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "ecedcf43d490",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+   "baslik": "9 SüREKLİ İŞÇİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-04",
+   "tarih_ham": "28 Aralık - 4 Ocak",
+   "adet": 9,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:ecedcf43d490",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:ecedcf43d490",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "090586abfec8",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+   "baslik": "50 ENGELLİ VE ESKİ HÜKÜMLÜ SÜREKLİ İŞÇİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-04",
+   "tarih_ham": "28 Aralık - 4 Ocak",
+   "adet": 50,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "kisitli",
+   "id": "kamuilan:090586abfec8",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:090586abfec8",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk",
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "1c716a332480",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+   "baslik": "200 SüREKLİ İŞÇİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-04",
+   "tarih_ham": "28 Aralık - 4 Ocak",
+   "adet": 200,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:1c716a332480",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:1c716a332480",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ilkogretim",
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ehliyet",
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941700",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wioYp3ozjFNgttn69v%2fTfg%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941700",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941700",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wioYp3ozjFNgttn69v%2fTfg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941737",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=K9ls%2bp%2bc6Dd%2bbClqIrt8FQ%3d%3d",
+   "sehir": "VAN",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (VAN / ERCİŞ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941737",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941737",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=K9ls%2bp%2bc6Dd%2bbClqIrt8FQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941738",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Büro İşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SZYcG2h6KkbgTmi0Fjqsew%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941738",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941738",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SZYcG2h6KkbgTmi0Fjqsew%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941750",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UokdbGoYhVeMsumBXeq9EA%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 6,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941750",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941750",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UokdbGoYhVeMsumBXeq9EA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941753",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3xUe1LP8QGtdMhG%2fa3b63A%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941753",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941753",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3xUe1LP8QGtdMhG%2fa3b63A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941757",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sY2weQM9t8RcrpkQOkW9SQ%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941757",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941757",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sY2weQM9t8RcrpkQOkW9SQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941761",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e8CaTxu5CHbJEeMuN4F7iA%3d%3d",
+   "sehir": "YOZGAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941761",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941761",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e8CaTxu5CHbJEeMuN4F7iA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941821",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IxQjJgnXUwzTELgdDE5d4A%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941821",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941821",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IxQjJgnXUwzTELgdDE5d4A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941825",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kq%2beSEUqbH%2bInE9PSeYiBw%3d%3d",
+   "sehir": "BURDUR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 5,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941825",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941825",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kq%2beSEUqbH%2bInE9PSeYiBw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941836",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sUmfp8gwJPKDV6kkqsQPjw%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 6,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941836",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941836",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sUmfp8gwJPKDV6kkqsQPjw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941837",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Büro İşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iENz2WKuJjWjxrr%2bxZiiWQ%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941837",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941837",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iENz2WKuJjWjxrr%2bxZiiWQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941848",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=So3rS0bDvpdgUDFyo1Y2kQ%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009941848",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941848",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=So3rS0bDvpdgUDFyo1Y2kQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941977",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Büro İşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=z4OVItNnDwiF9GhLId%2b12w%3d%3d",
+   "sehir": "BURDUR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941977",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941977",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=z4OVItNnDwiF9GhLId%2b12w%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941983",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Büro İşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YipKnHqzJ%2bAoOrY2R14t8A%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941983",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941983",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YipKnHqzJ%2bAoOrY2R14t8A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941985",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Büro İşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=17ekFUEw1btsKI%2f2rpAZdQ%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941985",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941985",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=17ekFUEw1btsKI%2f2rpAZdQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009941992",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Telefon Santral Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ATescdBbfaLRJzIm2OKN%2bg%3d%3d",
+   "sehir": "BALIKESİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009941992",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009941992",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ATescdBbfaLRJzIm2OKN%2bg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009942339",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Telefon Santral Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCpGuibiisH1%2blWj%2b2Kvrg%3d%3d",
+   "sehir": "YOZGAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "engelli",
+   "id": "iskur:00009942339",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009942339",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCpGuibiisH1%2blWj%2b2Kvrg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "bilgisayar"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945016",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2mjW4n9T3dGxrCN%2biPlcJQ%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 4,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945016",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945016",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2mjW4n9T3dGxrCN%2biPlcJQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945017",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Xho1tRncMaJirygRyluLmQ%3d%3d",
+   "sehir": "BURDUR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945017",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945017",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Xho1tRncMaJirygRyluLmQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945018",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4EmEAezAAGhbBbzKxlLFfg%3d%3d",
+   "sehir": "ELAZIĞ",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 8,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945018",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945018",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4EmEAezAAGhbBbzKxlLFfg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945019",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5UiBwMqM8I6t%2bwpgmskTCQ%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945019",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945019",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5UiBwMqM8I6t%2bwpgmskTCQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945020",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hfEI4MO2tqOfC%2b2xaE4FTg%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945020",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945020",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hfEI4MO2tqOfC%2b2xaE4FTg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945021",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkLNWE%2fTdVsea50%2fiZkHSA%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945021",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945021",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkLNWE%2fTdVsea50%2fiZkHSA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945022",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9aFL9mb69vHWuY8g4L3xGQ%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 8,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945022",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945022",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9aFL9mb69vHWuY8g4L3xGQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945023",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jUbQANcEQvpEsJd0plagDg%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945023",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945023",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jUbQANcEQvpEsJd0plagDg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945024",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qTllDIWTbdH2wFfuf3pGTw%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945024",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945024",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qTllDIWTbdH2wFfuf3pGTw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945025",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pPkiJ5kanA4lrRZfJVVN4w%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945025",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945025",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pPkiJ5kanA4lrRZfJVVN4w%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945026",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R5opXPlH2SEh25v7p5uhwA%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945026",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945026",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R5opXPlH2SEh25v7p5uhwA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945027",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BF%2f%2b6wv7aIAJXs7Bcai1xw%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945027",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945027",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BF%2f%2b6wv7aIAJXs7Bcai1xw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945028",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YG%2fuMUrCDjEvaKupfpSLkw%3d%3d",
+   "sehir": "BALIKESİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 5,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945028",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945028",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YG%2fuMUrCDjEvaKupfpSLkw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945029",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Elektrik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wGLhOiYUC7ZaHLsP9dXFSw%3d%3d",
+   "sehir": "YOZGAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945029",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945029",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wGLhOiYUC7ZaHLsP9dXFSw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945030",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EMn51ncg%2bQ2dYPJgPWdlgA%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945030",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945030",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EMn51ncg%2bQ2dYPJgPWdlgA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945031",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=W4PA05rvigGowhdimSbRzg%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945031",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945031",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=W4PA05rvigGowhdimSbRzg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945032",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9JtOkLSQnmxRqvg3DpLYsg%3d%3d",
+   "sehir": "ELAZIĞ",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 4,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945032",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945032",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9JtOkLSQnmxRqvg3DpLYsg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945033",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0TS7jE5No3hgFsRkIywlKw%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945033",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945033",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0TS7jE5No3hgFsRkIywlKw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945034",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z8eZvtfEnuU94twvx4Zekw%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 4,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945034",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945034",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z8eZvtfEnuU94twvx4Zekw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945035",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Mekaniker-Buhar Kazanları",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hr%2bd8vPJtpUdn0fRzI3SUw%3d%3d",
+   "sehir": "BALIKESİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 4,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945035",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945035",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hr%2bd8vPJtpUdn0fRzI3SUw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945036",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Metal Teknolojisi Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3NJyXuYh0UVvWdvtWRtygg%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945036",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945036",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3NJyXuYh0UVvWdvtWRtygg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945037",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Metal Teknolojisi Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xMEEggl7i3L00v0b6Me4zg%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945037",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945037",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xMEEggl7i3L00v0b6Me4zg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009945038",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Karbonizasyon İşçisi (Şeker Tasfiyesi)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QDx037mhKr%2fvRv%2bZEcSG5w%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009945038",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009945038",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QDx037mhKr%2fvRv%2bZEcSG5w%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947053",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EgJutfnenObz2juezhnrQA%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947053",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947053",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EgJutfnenObz2juezhnrQA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947056",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qrR11qpruX6R7rErcSyisA%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947056",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947056",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qrR11qpruX6R7rErcSyisA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947060",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5BeSfsJ9QNWfR8wIBUuN6A%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947060",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947060",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5BeSfsJ9QNWfR8wIBUuN6A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947063",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3TDvSvbIyhrjftB3K%2fH1Dg%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947063",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947063",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3TDvSvbIyhrjftB3K%2fH1Dg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947066",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=J3iEcNAkkFZhJZnXdKce8g%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947066",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947066",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=J3iEcNAkkFZhJZnXdKce8g%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947072",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A8TQ7LsC9nVu87n46wTtiQ%3d%3d",
+   "sehir": "BALIKESİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 6,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947072",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947072",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A8TQ7LsC9nVu87n46wTtiQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947074",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İş Makineleri Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=L1Qh97KqRFxBzeinpyzVLw%3d%3d",
+   "sehir": "YOZGAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947074",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947074",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=L1Qh97KqRFxBzeinpyzVLw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947084",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LFdWNyHr7T1dm6JqnjXKEA%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947084",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947084",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LFdWNyHr7T1dm6JqnjXKEA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947087",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IvcS1k3czf%2b2fqvblKuDUQ%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947087",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947087",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IvcS1k3czf%2b2fqvblKuDUQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947089",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A%2f1ghyhgERK41ujqC1x%2fpQ%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947089",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947089",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A%2f1ghyhgERK41ujqC1x%2fpQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947098",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ht7Jxy02dBJB%2fmSHITnLvg%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947098",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947098",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ht7Jxy02dBJB%2fmSHITnLvg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947108",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kvj9v1hg3MqwDjsUET20gw%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947108",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947108",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kvj9v1hg3MqwDjsUET20gw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947109",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "İnşaat Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8q8%2f%2fHqgfh0gMGJ1v%2fuc9w%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947109",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947109",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8q8%2f%2fHqgfh0gMGJ1v%2fuc9w%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947912",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Kalorifer Ateşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1ZGbQgwwJa9JAUp8YIEExA%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947912",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947912",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1ZGbQgwwJa9JAUp8YIEExA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947919",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Şoför (Yolcu Taşıma)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QcqsMPKspGWkJkBl%2f0%2fTkw%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947919",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947919",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QcqsMPKspGWkJkBl%2f0%2fTkw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947945",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Buhar Kazanı Operatörü/Kazan Ateşçisi",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xw3aduAGa6edj%2bNzzr%2fUww%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947945",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947945",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xw3aduAGa6edj%2bNzzr%2fUww%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ilkogretim",
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009947995",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Şoför-Yük Taşıma",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2UrvAUZK1gJDcdwdIbU50A%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009947995",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009947995",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2UrvAUZK1gJDcdwdIbU50A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948005",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l8nm9cBjoSgqgfVnDX0o7Q%3d%3d",
+   "sehir": "AĞRI",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948005",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948005",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l8nm9cBjoSgqgfVnDX0o7Q%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948010",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s%2f8XD7u4kC1%2bq4WKWGDQAA%3d%3d",
+   "sehir": "BURDUR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 1,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948010",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948010",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s%2f8XD7u4kC1%2bq4WKWGDQAA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948012",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Eyl49Qg1psMpnB6Fgubnhg%3d%3d",
+   "sehir": "ELAZIĞ",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 5,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948012",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948012",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Eyl49Qg1psMpnB6Fgubnhg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948017",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmAj8bUXVKH2ep%2bI0RIFMA%3d%3d",
+   "sehir": "VAN",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 22,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (VAN / VAN MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948017",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948017",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmAj8bUXVKH2ep%2bI0RIFMA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948022",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BX8KazaQgdY4wkBeKfI3iA%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 9,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / KONYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948022",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948022",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BX8KazaQgdY4wkBeKfI3iA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948023",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=T2VdjdN%2fZNpWvbwtgitHTw%3d%3d",
+   "sehir": "KONYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 7,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / KONYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948023",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948023",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=T2VdjdN%2fZNpWvbwtgitHTw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948026",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MxwzwDhSgWaqcrTEmdkinQ%3d%3d",
+   "sehir": "ESKİŞEHİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 7,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948026",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948026",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MxwzwDhSgWaqcrTEmdkinQ%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948029",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9bAbdh9aBDfuPF8lYdH6pw%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 7,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948029",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948029",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9bAbdh9aBDfuPF8lYdH6pw%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948032",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xZmhcCVG3f%2fYdBYOGRuQfg%3d%3d",
+   "sehir": "MALATYA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 8,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948032",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948032",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xZmhcCVG3f%2fYdBYOGRuQfg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948036",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ell2ePTw0jooPhIooHCW1Q%3d%3d",
+   "sehir": "BALIKESİR",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 8,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / BALIKESİR MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948036",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948036",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ell2ePTw0jooPhIooHCW1Q%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948040",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Juf3PHkV9R8XmHlplDnMmA%3d%3d",
+   "sehir": "YOZGAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 6,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948040",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948040",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Juf3PHkV9R8XmHlplDnMmA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948042",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZJTGTnPRd3RxPSFTDXyx%2bg%3d%3d",
+   "sehir": "KARS",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 3,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948042",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948042",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZJTGTnPRd3RxPSFTDXyx%2bg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948047",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Endüstriyel Mekanik Teknisyeni",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8BLyMMF9ntmp68qnFav11A%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 5,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948047",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948047",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8BLyMMF9ntmp68qnFav11A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948208",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Dökümcü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=KSBTE5TIsK40Ht7l3ZEBEA%3d%3d",
+   "sehir": "TOKAT",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 7,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (TOKAT / TOKAT MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948208",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948208",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=KSBTE5TIsK40Ht7l3ZEBEA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009948483",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Vinç Operatörü",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=U3TaKKNA2ZDpvHO8wHH4yA%3d%3d",
+   "sehir": "ANKARA",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "iskur:00009948483",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009948483",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=U3TaKKNA2ZDpvHO8wHH4yA%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009949684",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bntFQjdh6PdH8nAvT8zpbg%3d%3d",
+   "sehir": "KASTAMONU",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 2,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009949684",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009949684",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bntFQjdh6PdH8nAvT8zpbg%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "iskur",
+   "kaynak_id": "00009949694",
+   "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+   "baslik": "Marangoz(İnşaat Marangozu)",
+   "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jXBz90gEPbrZyFfKF0oA6A%3d%3d",
+   "sehir": "UŞAK",
+   "baslangic": null,
+   "bitis": "2027-01-04",
+   "tarih_ham": "04.01.2027",
+   "adet": 4,
+   "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (UŞAK / UŞAK MERKEZ)",
+   "link_kalici": true,
+   "kisitlama": "eski_hukumlu",
+   "id": "iskur:00009949694",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "iskur",
+     "anahtar": "iskur:00009949694",
+     "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jXBz90gEPbrZyFfKF0oA6A%3d%3d",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": true,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "ustalik",
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "f4d66fc63372",
    "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
    "baslik": "95 ÖĞRETİM ÜYESİ ALACAK",
@@ -7406,6 +10480,34 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "d614246aa7c0",
+   "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+   "baslik": "6 ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-21",
+   "bitis": "2027-01-04",
+   "tarih_ham": "21 Aralık - 4 Ocak",
+   "adet": 6,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:d614246aa7c0",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:d614246aa7c0",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": null,
+   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "9ba9c94eb097",
    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -7437,34 +10539,6 @@
     "kpss": null,
     "belgeler": null
    },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kamuilan",
-   "kaynak_id": "d614246aa7c0",
-   "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
-   "baslik": "6 ÖĞRETİM ELEMANI ALACAK",
-   "link": "https://kamuilan.sbb.gov.tr/",
-   "sehir": null,
-   "baslangic": "2026-12-21",
-   "bitis": "2027-01-04",
-   "tarih_ham": "21 Aralık - 4 Ocak",
-   "adet": 6,
-   "kategori_ham": "",
-   "link_kalici": false,
-   "kisitlama": "",
-   "id": "kamuilan:d614246aa7c0",
-   "tur": "akademik",
-   "kaynaklar": [
-    {
-     "kaynak": "kamuilan",
-     "anahtar": "kamuilan:d614246aa7c0",
-     "link": "https://kamuilan.sbb.gov.tr/",
-     "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": null,
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
@@ -9260,6 +12334,165 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "faee67ac2624",
+   "kurum": "MERSİN ÜNİVERSİTESİ",
+   "baslik": "3 ÖĞRETİM ÜYESİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-11",
+   "tarih_ham": "28 Aralık - 11 Ocak",
+   "adet": 3,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:faee67ac2624",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:faee67ac2624",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": true,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "ddd969bed6a8",
+   "kurum": "MERSİN ÜNİVERSİTESİ",
+   "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-11",
+   "tarih_ham": "28 Aralık - 11 Ocak",
+   "adet": 5,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:ddd969bed6a8",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:ddd969bed6a8",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": true,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "4ff876d446f0",
+   "kurum": "STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+   "baslik": "38 STRATEJİ VE BÜTÇE UZMAN YARDIMCISI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-11",
+   "tarih_ham": "28 Aralık - 11 Ocak",
+   "adet": 38,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:4ff876d446f0",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:4ff876d446f0",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "023b4b66833e",
+   "kurum": "UŞAK ÜNİVERSİTESİ",
+   "baslik": "15 SÖZLEŞMELİ PERSONEL ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-11",
+   "tarih_ham": "28 Aralık - 11 Ocak",
+   "adet": 15,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:023b4b66833e",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:023b4b66833e",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet",
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "9b37e171feb4",
    "kurum": "ŞIRNAK ÜNİVERSİTESİ",
    "baslik": "16 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -9328,6 +12561,122 @@
     ]
    },
    "ilk_gorulme": "2026-12-25T13:40:55+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "4b1efdff5b30",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+   "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-12",
+   "tarih_ham": "28 Aralık - 12 Ocak",
+   "adet": 5,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:4b1efdff5b30",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:4b1efdff5b30",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "c335497ddcaf",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+   "baslik": "8 ADET ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-12",
+   "tarih_ham": "28 Aralık - 12 Ocak",
+   "adet": 8,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:c335497ddcaf",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:c335497ddcaf",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "30c113fa40c1",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+   "baslik": "6 SÖZLEŞMELİ PERSONEL ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-13",
+   "tarih_ham": "28 Aralık - 13 Ocak",
+   "adet": 6,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:30c113fa40c1",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:30c113fa40c1",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T00:33:34+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -10528,36 +13877,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "5136b022-b233-438f-bba7-6bcfa2c22b13",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
-    "sehir": null,
-    "baslangic": "2026-12-14",
-    "bitis": "2026-12-27",
-    "tarih_ham": "2026-12-27T23:59:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
-    "kaynak_id": "94601122-d801-4b92-903d-5af34ac94338",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2026-12-27",
-    "tarih_ham": "2026-12-27T23:59:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
     "kurum": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
     "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
@@ -11115,6 +14434,96 @@
   "kamuilan": [
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "ecedcf43d490",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+    "baslik": "9 SüREKLİ İŞÇİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-04",
+    "tarih_ham": "28 Aralık - 4 Ocak",
+    "adet": 9,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "090586abfec8",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+    "baslik": "50 ENGELLİ VE ESKİ HÜKÜMLÜ SÜREKLİ İŞÇİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-04",
+    "tarih_ham": "28 Aralık - 4 Ocak",
+    "adet": 50,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "1c716a332480",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+    "baslik": "200 SüREKLİ İŞÇİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-04",
+    "tarih_ham": "28 Aralık - 4 Ocak",
+    "adet": 200,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "4ff876d446f0",
+    "kurum": "STRATEJİ VE BÜTÇE BAŞKANLIĞI",
+    "baslik": "38 STRATEJİ VE BÜTÇE UZMAN YARDIMCISI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-11",
+    "tarih_ham": "28 Aralık - 11 Ocak",
+    "adet": 38,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "30c113fa40c1",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "6 SÖZLEŞMELİ PERSONEL ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-13",
+    "tarih_ham": "28 Aralık - 13 Ocak",
+    "adet": 6,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "023b4b66833e",
+    "kurum": "UŞAK ÜNİVERSİTESİ",
+    "baslik": "15 SÖZLEŞMELİ PERSONEL ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-11",
+    "tarih_ham": "28 Aralık - 11 Ocak",
+    "adet": 15,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "8f08ea91a092",
     "kurum": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
     "baslik": "52 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -11385,21 +14794,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "7920c3e701b2",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "baslik": "2 SÖZLEŞMELİ GEMİ ADAMI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2026-12-27",
-    "tarih_ham": "21 Aralık - 27 Aralık",
-    "adet": 2,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "45e7935da7b4",
     "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
     "baslik": "6 HAZİNE VE MALİYE MÜFETTİŞ YARDIMCISI ALACAKTIR",
@@ -11439,21 +14833,6 @@
     "bitis": "2027-01-04",
     "tarih_ham": "17 Aralık - 4 Ocak",
     "adet": 9,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "0e7a4ee20124",
-    "kurum": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ",
-    "baslik": "8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-17",
-    "bitis": "2026-12-27",
-    "tarih_ham": "17 Aralık - 27 Aralık",
-    "adet": 8,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -11820,6 +15199,66 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "4b1efdff5b30",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-12",
+    "tarih_ham": "28 Aralık - 12 Ocak",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "faee67ac2624",
+    "kurum": "MERSİN ÜNİVERSİTESİ",
+    "baslik": "3 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-11",
+    "tarih_ham": "28 Aralık - 11 Ocak",
+    "adet": 3,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "ddd969bed6a8",
+    "kurum": "MERSİN ÜNİVERSİTESİ",
+    "baslik": "5 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-11",
+    "tarih_ham": "28 Aralık - 11 Ocak",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "c335497ddcaf",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "8 ADET ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-12",
+    "tarih_ham": "28 Aralık - 12 Ocak",
+    "adet": 8,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "a155121d99ed",
     "kurum": "KONYA TEKNİK ÜNİVERSİTESİ",
     "baslik": "10 ÖĞRETİM ÜYESİ ALACAK",
@@ -11829,21 +15268,6 @@
     "bitis": "2027-01-09",
     "tarih_ham": "26 Aralık - 9 Ocak",
     "adet": 10,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "90dd55626bac",
-    "kurum": "DÜZCE ÜNİVERSİTESİ",
-    "baslik": "42 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-25",
-    "bitis": "2027-01-08",
-    "tarih_ham": "25 Aralık - 8 Ocak",
-    "adet": 42,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -11865,6 +15289,51 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "90dd55626bac",
+    "kurum": "DÜZCE ÜNİVERSİTESİ",
+    "baslik": "42 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-25",
+    "bitis": "2027-01-08",
+    "tarih_ham": "25 Aralık - 8 Ocak",
+    "adet": 42,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "66772d64f6cc",
+    "kurum": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
+    "baslik": "28 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-25",
+    "bitis": "2027-01-08",
+    "tarih_ham": "25 Aralık - 8 Ocak",
+    "adet": 28,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "42e53ce4eb56",
+    "kurum": "KIRKLARELİ ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-25",
+    "bitis": "2027-01-08",
+    "tarih_ham": "25 Aralık - 8 Ocak",
+    "adet": 17,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "efc05ca322ca",
     "kurum": "MİLLİ SAVUNMA ÜNİVERSİTESİ",
     "baslik": "61 ÖĞRETİM ELEMANI ALACAK",
@@ -11874,6 +15343,21 @@
     "bitis": "2027-01-08",
     "tarih_ham": "25 Aralık - 8 Ocak",
     "adet": 61,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "cb55286a5e34",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-25",
+    "bitis": "2027-01-11",
+    "tarih_ham": "25 Aralık - 11 Ocak",
+    "adet": 5,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -11910,45 +15394,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "cb55286a5e34",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5 ADET ÖĞRETİM ELEMANI ALACAK",
+    "kaynak_id": "f968a966c922",
+    "kurum": "IĞDIR ÜNİVERSİTESİ",
+    "baslik": "39 ÖĞRETİM ÜYESİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2026-12-25",
-    "bitis": "2027-01-11",
-    "tarih_ham": "25 Aralık - 11 Ocak",
-    "adet": 5,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "42e53ce4eb56",
-    "kurum": "KIRKLARELİ ÜNİVERSİTESİ",
-    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-25",
+    "baslangic": "2026-12-24",
     "bitis": "2027-01-08",
-    "tarih_ham": "25 Aralık - 8 Ocak",
-    "adet": 17,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "66772d64f6cc",
-    "kurum": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ",
-    "baslik": "28 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-25",
-    "bitis": "2027-01-08",
-    "tarih_ham": "25 Aralık - 8 Ocak",
-    "adet": 28,
+    "tarih_ham": "24 Aralık - 8 Ocak",
+    "adet": 39,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -11964,21 +15418,6 @@
     "bitis": "2027-01-05",
     "tarih_ham": "24 Aralık - 5 Ocak",
     "adet": null,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "f968a966c922",
-    "kurum": "IĞDIR ÜNİVERSİTESİ",
-    "baslik": "39 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-24",
-    "bitis": "2027-01-08",
-    "tarih_ham": "24 Aralık - 8 Ocak",
-    "adet": 39,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12030,30 +15469,30 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "5c546805c4fa",
-    "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
-    "baslik": "12 MEMUR ALACAK",
+    "kaynak_id": "b7fe1130ce19",
+    "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
+    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2027-02-01",
-    "bitis": "2027-02-05",
-    "tarih_ham": "1 Şubat - 5 Şubat",
-    "adet": 12,
+    "baslangic": "2027-02-15",
+    "bitis": "2027-02-17",
+    "tarih_ham": "15 Şubat - 17 Şubat",
+    "adet": 1,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "04b2e5d22edf",
-    "kurum": "SARAYKENT BELEDİYE BAŞKANLIĞI",
-    "baslik": "5 İTFAİYE ERİ ALACAK",
+    "kaynak_id": "64557aa7e719",
+    "kurum": "DİKİLİ (İZMİR) BELEDİYE BAŞKANLIĞI",
+    "baslik": "3 MEMUR ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2027-02-01",
-    "bitis": "2027-02-03",
-    "tarih_ham": "1 Şubat - 3 Şubat",
-    "adet": 5,
+    "baslangic": "2027-02-08",
+    "bitis": "2027-02-10",
+    "tarih_ham": "8 Şubat - 10 Şubat",
+    "adet": 3,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12090,30 +15529,45 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "64557aa7e719",
-    "kurum": "DİKİLİ (İZMİR) BELEDİYE BAŞKANLIĞI",
-    "baslik": "3 MEMUR ALACAK",
+    "kaynak_id": "5c546805c4fa",
+    "kurum": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+    "baslik": "12 MEMUR ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2027-02-08",
-    "bitis": "2027-02-10",
-    "tarih_ham": "8 Şubat - 10 Şubat",
-    "adet": 3,
+    "baslangic": "2027-02-01",
+    "bitis": "2027-02-05",
+    "tarih_ham": "1 Şubat - 5 Şubat",
+    "adet": 12,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "b7fe1130ce19",
-    "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
-    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
+    "kaynak_id": "04b2e5d22edf",
+    "kurum": "SARAYKENT BELEDİYE BAŞKANLIĞI",
+    "baslik": "5 İTFAİYE ERİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2027-02-15",
-    "bitis": "2027-02-17",
-    "tarih_ham": "15 Şubat - 17 Şubat",
-    "adet": 1,
+    "baslangic": "2027-02-01",
+    "bitis": "2027-02-03",
+    "tarih_ham": "1 Şubat - 3 Şubat",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "51386b7e1eb4",
+    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-22",
+    "bitis": "2027-01-05",
+    "tarih_ham": "22 Aralık - 5 Ocak",
+    "adet": 17,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12135,15 +15589,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "5c196f13bac9",
-    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
-    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
+    "kaynak_id": "1d49066db46b",
+    "kurum": "MERSİN ÜNİVERSİTESİ",
+    "baslik": "İPTAL İLANI",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-22",
-    "bitis": "2027-01-06",
-    "tarih_ham": "22 Aralık - 6 Ocak",
-    "adet": 2,
+    "bitis": "2026-12-29",
+    "tarih_ham": "22 Aralık - 29 Aralık",
+    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12180,15 +15634,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "1d49066db46b",
-    "kurum": "MERSİN ÜNİVERSİTESİ",
-    "baslik": "İPTAL İLANI",
+    "kaynak_id": "4f64f9597954",
+    "kurum": "SİİRT ÜNİVERSİTESİ",
+    "baslik": "58 ÖĞRETİM ELEMANI ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-22",
-    "bitis": "2026-12-29",
-    "tarih_ham": "22 Aralık - 29 Aralık",
-    "adet": null,
+    "bitis": "2027-01-05",
+    "tarih_ham": "22 Aralık - 5 Ocak",
+    "adet": 58,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12210,36 +15664,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "51386b7e1eb4",
-    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
-    "baslik": "17 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-22",
-    "bitis": "2027-01-05",
-    "tarih_ham": "22 Aralık - 5 Ocak",
-    "adet": 17,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "4f64f9597954",
-    "kurum": "SİİRT ÜNİVERSİTESİ",
-    "baslik": "58 ÖĞRETİM ELEMANI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-22",
-    "bitis": "2027-01-05",
-    "tarih_ham": "22 Aralık - 5 Ocak",
-    "adet": 58,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "ce72905c77c1",
     "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
@@ -12255,45 +15679,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "ae4de4edb517",
-    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "kaynak_id": "5c196f13bac9",
+    "kurum": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ",
+    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-05",
-    "tarih_ham": "21 Aralık - 5 Ocak",
-    "adet": 5,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "7e8980921f70",
-    "kurum": "TARSUS ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-05",
-    "tarih_ham": "21 Aralık - 5 Ocak",
-    "adet": 7,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "9ba9c94eb097",
-    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
-    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-21",
-    "bitis": "2027-01-04",
-    "tarih_ham": "21 Aralık - 4 Ocak",
-    "adet": 6,
+    "baslangic": "2026-12-22",
+    "bitis": "2027-01-06",
+    "tarih_ham": "22 Aralık - 6 Ocak",
+    "adet": 2,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12330,6 +15724,51 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "9ba9c94eb097",
+    "kurum": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
+    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2027-01-04",
+    "tarih_ham": "21 Aralık - 4 Ocak",
+    "adet": 6,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "ae4de4edb517",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
+    "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2027-01-05",
+    "tarih_ham": "21 Aralık - 5 Ocak",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "7e8980921f70",
+    "kurum": "TARSUS ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-21",
+    "bitis": "2027-01-05",
+    "tarih_ham": "21 Aralık - 5 Ocak",
+    "adet": 7,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "f4d66fc63372",
     "kurum": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ",
     "baslik": "95 ÖĞRETİM ÜYESİ ALACAK",
@@ -12360,21 +15799,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "f027170844d4",
-    "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
-    "baslik": "18 ÖĞRETİM ÜYESİ ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-18",
-    "bitis": "2027-01-04",
-    "tarih_ham": "18 Aralık - 4 Ocak",
-    "adet": 18,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "e5d738929024",
     "kurum": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -12399,6 +15823,21 @@
     "bitis": "2027-01-04",
     "tarih_ham": "18 Aralık - 4 Ocak",
     "adet": 40,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "f027170844d4",
+    "kurum": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
+    "baslik": "18 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-18",
+    "bitis": "2027-01-04",
+    "tarih_ham": "18 Aralık - 4 Ocak",
+    "adet": 18,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12465,21 +15904,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "93d1b7204c1e",
-    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ",
-    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-16",
-    "bitis": "2026-12-30",
-    "tarih_ham": "16 Aralık - 30 Aralık",
-    "adet": 2,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "dd006a9faf5f",
     "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
@@ -12504,6 +15928,21 @@
     "bitis": "2026-12-30",
     "tarih_ham": "16 Aralık - 30 Aralık",
     "adet": 64,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "93d1b7204c1e",
+    "kurum": "BOĞAZİÇİ ÜNİVERSİTESİ",
+    "baslik": "2 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-16",
+    "bitis": "2026-12-30",
+    "tarih_ham": "16 Aralık - 30 Aralık",
+    "adet": 2,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12585,15 +16024,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "61420c4558bc",
+    "kaynak_id": "2fe230327bec",
     "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
-    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
+    "baslik": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-15",
     "bitis": "2026-12-29",
     "tarih_ham": "15 Aralık - 29 Aralık",
-    "adet": 4,
+    "adet": 5,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12615,15 +16054,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "2fe230327bec",
+    "kaynak_id": "61420c4558bc",
     "kurum": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ",
-    "baslik": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
+    "baslik": "4 ÖĞRETİM ÜYESİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-15",
     "bitis": "2026-12-29",
     "tarih_ham": "15 Aralık - 29 Aralık",
-    "adet": 5,
+    "adet": 4,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12645,30 +16084,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "eae62ef85098",
-    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
-    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
+    "kaynak_id": "4f67590f036f",
+    "kurum": "ŞIRNAK ÜNİVERSİTESİ",
+    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-14",
     "bitis": "2026-12-28",
     "tarih_ham": "14 Aralık - 28 Aralık",
-    "adet": 7,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "9cb537efee06",
-    "kurum": "KAFKAS ÜNİVERSİTESİ",
-    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-14",
-    "bitis": "2026-12-28",
-    "tarih_ham": "14 Aralık - 28 Aralık",
-    "adet": null,
+    "adet": 6,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12690,6 +16114,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "9cb537efee06",
+    "kurum": "KAFKAS ÜNİVERSİTESİ",
+    "baslik": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-14",
+    "bitis": "2026-12-28",
+    "tarih_ham": "14 Aralık - 28 Aralık",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "165ce2a9db8d",
     "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
     "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
@@ -12705,15 +16144,15 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "4f67590f036f",
-    "kurum": "ŞIRNAK ÜNİVERSİTESİ",
-    "baslik": "6 ÖĞRETİM ÜYESİ ALACAK",
+    "kaynak_id": "eae62ef85098",
+    "kurum": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ",
+    "baslik": "7 ÖĞRETİM ELEMANI ALACAK",
     "link": "https://kamuilan.sbb.gov.tr/",
     "sehir": null,
     "baslangic": "2026-12-14",
     "bitis": "2026-12-28",
     "tarih_ham": "14 Aralık - 28 Aralık",
-    "adet": 6,
+    "adet": 7,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -12855,6 +16294,1176 @@
    }
   ],
   "iskur": [
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941700",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wioYp3ozjFNgttn69v%2fTfg%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941737",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=K9ls%2bp%2bc6Dd%2bbClqIrt8FQ%3d%3d",
+    "sehir": "VAN",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (VAN / ERCİŞ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941738",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Büro İşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=SZYcG2h6KkbgTmi0Fjqsew%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941750",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=UokdbGoYhVeMsumBXeq9EA%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 6,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941753",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3xUe1LP8QGtdMhG%2fa3b63A%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941757",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sY2weQM9t8RcrpkQOkW9SQ%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941761",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=e8CaTxu5CHbJEeMuN4F7iA%3d%3d",
+    "sehir": "YOZGAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941821",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IxQjJgnXUwzTELgdDE5d4A%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941825",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kq%2beSEUqbH%2bInE9PSeYiBw%3d%3d",
+    "sehir": "BURDUR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 5,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941836",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=sUmfp8gwJPKDV6kkqsQPjw%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 6,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941837",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Büro İşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=iENz2WKuJjWjxrr%2bxZiiWQ%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941848",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=So3rS0bDvpdgUDFyo1Y2kQ%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941977",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Büro İşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=z4OVItNnDwiF9GhLId%2b12w%3d%3d",
+    "sehir": "BURDUR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941983",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Büro İşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YipKnHqzJ%2bAoOrY2R14t8A%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941985",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Büro İşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=17ekFUEw1btsKI%2f2rpAZdQ%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009941992",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Telefon Santral Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ATescdBbfaLRJzIm2OKN%2bg%3d%3d",
+    "sehir": "BALIKESİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009942339",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Telefon Santral Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kCpGuibiisH1%2blWj%2b2Kvrg%3d%3d",
+    "sehir": "YOZGAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "engelli"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945016",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2mjW4n9T3dGxrCN%2biPlcJQ%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 4,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945017",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Xho1tRncMaJirygRyluLmQ%3d%3d",
+    "sehir": "BURDUR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945018",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=4EmEAezAAGhbBbzKxlLFfg%3d%3d",
+    "sehir": "ELAZIĞ",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 8,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945019",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5UiBwMqM8I6t%2bwpgmskTCQ%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945020",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=hfEI4MO2tqOfC%2b2xaE4FTg%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945021",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Bilgisayarlı Makine İmalatı Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=DkLNWE%2fTdVsea50%2fiZkHSA%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945022",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9aFL9mb69vHWuY8g4L3xGQ%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 8,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945023",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jUbQANcEQvpEsJd0plagDg%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945024",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qTllDIWTbdH2wFfuf3pGTw%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945025",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=pPkiJ5kanA4lrRZfJVVN4w%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945026",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=R5opXPlH2SEh25v7p5uhwA%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945027",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BF%2f%2b6wv7aIAJXs7Bcai1xw%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945028",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=YG%2fuMUrCDjEvaKupfpSLkw%3d%3d",
+    "sehir": "BALIKESİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 5,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945029",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Elektrik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=wGLhOiYUC7ZaHLsP9dXFSw%3d%3d",
+    "sehir": "YOZGAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945030",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EMn51ncg%2bQ2dYPJgPWdlgA%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945031",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=W4PA05rvigGowhdimSbRzg%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945032",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9JtOkLSQnmxRqvg3DpLYsg%3d%3d",
+    "sehir": "ELAZIĞ",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 4,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945033",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=0TS7jE5No3hgFsRkIywlKw%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945034",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Z8eZvtfEnuU94twvx4Zekw%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 4,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945035",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Mekaniker-Buhar Kazanları",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Hr%2bd8vPJtpUdn0fRzI3SUw%3d%3d",
+    "sehir": "BALIKESİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 4,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945036",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Metal Teknolojisi Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3NJyXuYh0UVvWdvtWRtygg%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945037",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Metal Teknolojisi Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xMEEggl7i3L00v0b6Me4zg%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945038",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Karbonizasyon İşçisi (Şeker Tasfiyesi)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QDx037mhKr%2fvRv%2bZEcSG5w%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945361",
+    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+    "baslik": "Uzakyol Birinci Zabiti",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=XXFqZ16GW4oyRWN7w4ybZw%3d%3d",
+    "sehir": "İSTANBUL",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 24,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945374",
+    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+    "baslik": "Uzakyol İkinci Mühendisi/Makinisti",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2BCEubj2qmQgWO8eLn%2f46w%3d%3d",
+    "sehir": "İSTANBUL",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 24,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945383",
+    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+    "baslik": "Gemici",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l4kHgUz5kpN6fFMukzQaMg%3d%3d",
+    "sehir": "İSTANBUL",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 24,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009945399",
+    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
+    "baslik": "Gemi Yağcısı",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2vcn%2be0t5Dq8ToK26eNU0Q%3d%3d",
+    "sehir": "İSTANBUL",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 24,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · Ülke Geneli Başvuru (İSTANBUL / ÜSKÜDAR)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947053",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=EgJutfnenObz2juezhnrQA%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947056",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=qrR11qpruX6R7rErcSyisA%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947060",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=5BeSfsJ9QNWfR8wIBUuN6A%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947063",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=3TDvSvbIyhrjftB3K%2fH1Dg%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947066",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=J3iEcNAkkFZhJZnXdKce8g%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947072",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A8TQ7LsC9nVu87n46wTtiQ%3d%3d",
+    "sehir": "BALIKESİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 6,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / SUSURLUK)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947074",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İş Makineleri Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=L1Qh97KqRFxBzeinpyzVLw%3d%3d",
+    "sehir": "YOZGAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947084",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=LFdWNyHr7T1dm6JqnjXKEA%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947087",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=IvcS1k3czf%2b2fqvblKuDUQ%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947089",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=A%2f1ghyhgERK41ujqC1x%2fpQ%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947098",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ht7Jxy02dBJB%2fmSHITnLvg%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947108",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=kvj9v1hg3MqwDjsUET20gw%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947109",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "İnşaat Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8q8%2f%2fHqgfh0gMGJ1v%2fuc9w%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947912",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Kalorifer Ateşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=1ZGbQgwwJa9JAUp8YIEExA%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947919",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Şoför (Yolcu Taşıma)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=QcqsMPKspGWkJkBl%2f0%2fTkw%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947945",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Buhar Kazanı Operatörü/Kazan Ateşçisi",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xw3aduAGa6edj%2bNzzr%2fUww%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / ILGIN)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009947995",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Şoför-Yük Taşıma",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=2UrvAUZK1gJDcdwdIbU50A%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / EREĞLİ/KONYA)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948005",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=l8nm9cBjoSgqgfVnDX0o7Q%3d%3d",
+    "sehir": "AĞRI",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (AĞRI / AĞRI MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948010",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=s%2f8XD7u4kC1%2bq4WKWGDQAA%3d%3d",
+    "sehir": "BURDUR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 1,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BURDUR / BURDUR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948012",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Eyl49Qg1psMpnB6Fgubnhg%3d%3d",
+    "sehir": "ELAZIĞ",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 5,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948017",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=nmAj8bUXVKH2ep%2bI0RIFMA%3d%3d",
+    "sehir": "VAN",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 22,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (VAN / VAN MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948022",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=BX8KazaQgdY4wkBeKfI3iA%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 9,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / KONYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948023",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=T2VdjdN%2fZNpWvbwtgitHTw%3d%3d",
+    "sehir": "KONYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 7,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KONYA / KONYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948026",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=MxwzwDhSgWaqcrTEmdkinQ%3d%3d",
+    "sehir": "ESKİŞEHİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 7,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ESKİŞEHİR / ESKİŞEHİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948029",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=9bAbdh9aBDfuPF8lYdH6pw%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 7,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948032",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=xZmhcCVG3f%2fYdBYOGRuQfg%3d%3d",
+    "sehir": "MALATYA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 8,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (MALATYA / MALATYA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948036",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ell2ePTw0jooPhIooHCW1Q%3d%3d",
+    "sehir": "BALIKESİR",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 8,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (BALIKESİR / BALIKESİR MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948040",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=Juf3PHkV9R8XmHlplDnMmA%3d%3d",
+    "sehir": "YOZGAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 6,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (YOZGAT / YOZGAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948042",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=ZJTGTnPRd3RxPSFTDXyx%2bg%3d%3d",
+    "sehir": "KARS",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 3,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KARS / KARS MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948047",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Endüstriyel Mekanik Teknisyeni",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=8BLyMMF9ntmp68qnFav11A%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 5,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948208",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Dökümcü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=KSBTE5TIsK40Ht7l3ZEBEA%3d%3d",
+    "sehir": "TOKAT",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 7,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (TOKAT / TOKAT MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009948483",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Vinç Operatörü",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=U3TaKKNA2ZDpvHO8wHH4yA%3d%3d",
+    "sehir": "ANKARA",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (ANKARA / ANKARA MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009949684",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=%2bntFQjdh6PdH8nAvT8zpbg%3d%3d",
+    "sehir": "KASTAMONU",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 2,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (KASTAMONU / KASTAMONU MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
+   {
+    "kaynak": "iskur",
+    "kaynak_id": "00009949694",
+    "kurum": "TÜRKİYE ŞEKER FABRİKALARI ANONİM ŞİRKETİ",
+    "baslik": "Marangoz(İnşaat Marangozu)",
+    "link": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=jXBz90gEPbrZyFfKF0oA6A%3d%3d",
+    "sehir": "UŞAK",
+    "baslangic": null,
+    "bitis": "2027-01-04",
+    "tarih_ham": "04.01.2027",
+    "adet": 4,
+    "kategori_ham": "Kamu / Daimi / Tam Zamanlı · İl Geneli Başvuru (UŞAK / UŞAK MERKEZ)",
+    "link_kalici": true,
+    "kisitlama": "eski_hukumlu"
+   },
    {
     "kaynak": "iskur",
     "kaynak_id": "00009944735",
@@ -14643,8 +19252,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:5136b022-b233-438f-bba7-6bcfa2c22b13": "2026-12-21T13:30:51+03:00",
-  "kariyerkapisi:94601122-d801-4b92-903d-5af34ac94338": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:6c29ceff-ac22-42b4-8f81-d71c4cea21d4": "2026-12-14T13:36:27+03:00",
   "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69": "2026-12-10T00:11:46+03:00",
   "kariyerkapisi:e4593a8e-7d37-47f6-b284-f40018c9b3b9": "2026-12-22T14:52:44+03:00",
@@ -14682,6 +19289,12 @@
   "kariyerkapisi:6feffd44-bc2b-44ce-99d3-a71e39292cb4": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:222e49ae-d762-4b37-85ee-3c06c9487059": "2026-12-25T13:40:55+03:00",
   "kariyerkapisi:45d71c25-ba9a-4c3c-ba52-f008548990c9": "2026-12-21T13:30:51+03:00",
+  "kamuilan:ecedcf43d490": "2026-12-28T00:33:34+03:00",
+  "kamuilan:090586abfec8": "2026-12-28T00:33:34+03:00",
+  "kamuilan:1c716a332480": "2026-12-28T00:33:34+03:00",
+  "kamuilan:4ff876d446f0": "2026-12-28T00:33:34+03:00",
+  "kamuilan:30c113fa40c1": "2026-12-28T00:33:34+03:00",
+  "kamuilan:023b4b66833e": "2026-12-28T00:33:34+03:00",
   "kamuilan:8f08ea91a092": "2026-12-25T13:40:55+03:00",
   "kamuilan:f9574cf0c563": "2026-12-25T13:40:55+03:00",
   "kamuilan:76f0d9b65d8e": "2026-12-25T00:33:34+03:00",
@@ -14700,11 +19313,9 @@
   "kamuilan:8a34f247511b": "2026-12-21T13:30:51+03:00",
   "kamuilan:3144de38d8a4": "2026-12-21T13:30:51+03:00",
   "kamuilan:457ed8f1e35c": "2026-12-21T13:30:51+03:00",
-  "kamuilan:7920c3e701b2": "2026-12-21T13:30:51+03:00",
   "kamuilan:45e7935da7b4": "2026-12-21T13:30:51+03:00",
   "kamuilan:a11051a606ac": "2026-12-21T13:30:51+03:00",
   "kamuilan:81e4d4b0e219": "2026-12-21T13:30:51+03:00",
-  "kamuilan:0e7a4ee20124": "2026-12-21T13:30:51+03:00",
   "kamuilan:41e2076ec8f0": "2026-12-21T13:30:51+03:00",
   "kamuilan:209ca2b0cffd": "2026-12-21T13:30:51+03:00",
   "kamuilan:ff748cd4954f": "2026-12-21T13:30:51+03:00",
@@ -14729,66 +19340,70 @@
   "kamuilan:a117820dd324": null,
   "kamuilan:f4206706cebd": null,
   "kamuilan:45340e3d5baa": null,
+  "kamuilan:4b1efdff5b30": "2026-12-28T00:33:34+03:00",
+  "kamuilan:faee67ac2624": "2026-12-28T00:33:34+03:00",
+  "kamuilan:ddd969bed6a8": "2026-12-28T00:33:34+03:00",
+  "kamuilan:c335497ddcaf": "2026-12-28T00:33:34+03:00",
   "kamuilan:a155121d99ed": "2026-12-26T00:07:13+03:00",
-  "kamuilan:90dd55626bac": "2026-12-25T00:33:34+03:00",
   "kamuilan:296c307619f5": "2026-12-25T00:33:34+03:00",
+  "kamuilan:90dd55626bac": "2026-12-25T00:33:34+03:00",
+  "kamuilan:66772d64f6cc": "2026-12-25T00:33:34+03:00",
+  "kamuilan:42e53ce4eb56": "2026-12-25T00:33:34+03:00",
   "kamuilan:efc05ca322ca": "2026-12-25T13:40:55+03:00",
+  "kamuilan:cb55286a5e34": "2026-12-25T00:33:34+03:00",
   "kamuilan:ce0222b31e77": "2026-12-25T13:40:55+03:00",
   "kamuilan:bbdb71b745ee": "2026-12-25T00:33:34+03:00",
-  "kamuilan:cb55286a5e34": "2026-12-25T00:33:34+03:00",
-  "kamuilan:42e53ce4eb56": "2026-12-25T00:33:34+03:00",
-  "kamuilan:66772d64f6cc": "2026-12-25T00:33:34+03:00",
-  "kamuilan:b730c38e56ac": "2026-12-24T13:26:44+03:00",
   "kamuilan:f968a966c922": "2026-12-24T00:40:19+03:00",
+  "kamuilan:b730c38e56ac": "2026-12-24T13:26:44+03:00",
   "kamuilan:aa83f59a3ed8": "2026-12-24T00:40:19+03:00",
   "kamuilan:0089ecfe8ecb": "2026-12-23T00:54:34+03:00",
   "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
-  "kamuilan:5c546805c4fa": "2026-12-23T14:33:34+03:00",
-  "kamuilan:04b2e5d22edf": "2026-12-23T14:33:34+03:00",
+  "kamuilan:b7fe1130ce19": "2026-12-23T15:33:35+03:00",
+  "kamuilan:64557aa7e719": "2026-12-23T15:33:35+03:00",
   "kamuilan:720fc64a5e90": "2026-12-23T14:33:34+03:00",
   "kamuilan:683d360a4c7c": "2026-12-23T14:33:34+03:00",
-  "kamuilan:64557aa7e719": "2026-12-23T15:33:35+03:00",
-  "kamuilan:b7fe1130ce19": "2026-12-23T15:33:35+03:00",
+  "kamuilan:5c546805c4fa": "2026-12-23T14:33:34+03:00",
+  "kamuilan:04b2e5d22edf": "2026-12-23T14:33:34+03:00",
+  "kamuilan:51386b7e1eb4": "2026-12-22T00:50:57+03:00",
   "kamuilan:13bb62e878ac": "2026-12-22T14:52:44+03:00",
-  "kamuilan:5c196f13bac9": "2026-12-22T00:50:57+03:00",
+  "kamuilan:1d49066db46b": "2026-12-22T00:50:57+03:00",
   "kamuilan:d09bf731d8da": "2026-12-22T00:50:57+03:00",
   "kamuilan:6f00a396a8f6": "2026-12-22T14:52:44+03:00",
-  "kamuilan:1d49066db46b": "2026-12-22T00:50:57+03:00",
-  "kamuilan:db0ba0785105": "2026-12-22T00:50:57+03:00",
-  "kamuilan:51386b7e1eb4": "2026-12-22T00:50:57+03:00",
   "kamuilan:4f64f9597954": "2026-12-22T00:50:57+03:00",
+  "kamuilan:db0ba0785105": "2026-12-22T00:50:57+03:00",
   "kamuilan:ce72905c77c1": "2026-12-22T00:50:57+03:00",
-  "kamuilan:ae4de4edb517": "2026-12-21T13:30:51+03:00",
-  "kamuilan:7e8980921f70": "2026-12-21T13:30:51+03:00",
-  "kamuilan:9ba9c94eb097": "2026-12-21T13:30:51+03:00",
+  "kamuilan:5c196f13bac9": "2026-12-22T00:50:57+03:00",
   "kamuilan:d614246aa7c0": "2026-12-21T13:30:51+03:00",
   "kamuilan:d5892ebb5180": "2026-12-21T13:30:51+03:00",
+  "kamuilan:9ba9c94eb097": "2026-12-21T13:30:51+03:00",
+  "kamuilan:ae4de4edb517": "2026-12-21T13:30:51+03:00",
+  "kamuilan:7e8980921f70": "2026-12-21T13:30:51+03:00",
   "kamuilan:f4d66fc63372": "2026-12-21T13:30:51+03:00",
   "kamuilan:24878b048cb4": "2026-12-21T13:30:51+03:00",
-  "kamuilan:f027170844d4": "2026-12-21T13:30:51+03:00",
   "kamuilan:e5d738929024": "2026-12-21T13:30:51+03:00",
   "kamuilan:0705ccb0f9f2": "2026-12-21T13:30:51+03:00",
+  "kamuilan:f027170844d4": "2026-12-21T13:30:51+03:00",
   "kamuilan:caeb8b8178f3": "2026-12-21T13:30:51+03:00",
   "kamuilan:85bf9ac88345": "2026-12-21T13:30:51+03:00",
   "kamuilan:5d12fe337409": "2026-12-21T13:30:51+03:00",
   "kamuilan:0c7fc0eaabfa": "2026-12-21T13:30:51+03:00",
-  "kamuilan:93d1b7204c1e": "2026-12-21T13:30:51+03:00",
   "kamuilan:dd006a9faf5f": "2026-12-21T13:30:51+03:00",
   "kamuilan:76c4dd677c79": "2026-12-21T13:30:51+03:00",
+  "kamuilan:93d1b7204c1e": "2026-12-21T13:30:51+03:00",
   "kamuilan:ec520fcc2dcb": "2026-12-21T13:30:51+03:00",
   "kamuilan:2e63bdacdb88": "2026-12-21T13:30:51+03:00",
   "kamuilan:165a60d8dc4a": "2026-12-21T13:30:51+03:00",
   "kamuilan:2fb5e8e5f21e": "2026-12-21T13:30:51+03:00",
   "kamuilan:0fffe6dc8df4": "2026-12-21T13:30:51+03:00",
-  "kamuilan:61420c4558bc": "2026-12-21T13:30:51+03:00",
-  "kamuilan:296d94c56b82": "2026-12-21T13:30:51+03:00",
   "kamuilan:2fe230327bec": "2026-12-21T13:30:51+03:00",
+  "kamuilan:296d94c56b82": "2026-12-21T13:30:51+03:00",
+  "kamuilan:61420c4558bc": "2026-12-21T13:30:51+03:00",
   "kamuilan:878c8c3c4ba3": "2026-12-21T13:30:51+03:00",
-  "kamuilan:eae62ef85098": "2026-12-14T00:11:46+03:00",
-  "kamuilan:9cb537efee06": "2026-12-14T13:36:27+03:00",
-  "kamuilan:295a575d6d70": "2026-12-14T00:11:46+03:00",
-  "kamuilan:165ce2a9db8d": "2026-12-14T00:11:46+03:00",
   "kamuilan:4f67590f036f": "2026-12-14T13:36:27+03:00",
+  "kamuilan:295a575d6d70": "2026-12-14T00:11:46+03:00",
+  "kamuilan:9cb537efee06": "2026-12-14T13:36:27+03:00",
+  "kamuilan:165ce2a9db8d": "2026-12-14T00:11:46+03:00",
+  "kamuilan:eae62ef85098": "2026-12-14T00:11:46+03:00",
   "kamuilan:8a9a31083259": null,
   "kamuilan:6a96702f29a8": null,
   "kamuilan:e5b42b8e7b1d": null,
@@ -14798,6 +19413,84 @@
   "kamuilan:19dae9206a84": null,
   "kamuilan:ee8c16944b31": null,
   "kamuilan:eaadec49df92": null,
+  "iskur:00009941700": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941737": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941738": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941750": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941753": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941757": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941761": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941821": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941825": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941836": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941837": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941848": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941977": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941983": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941985": "2026-12-28T00:33:34+03:00",
+  "iskur:00009941992": "2026-12-28T00:33:34+03:00",
+  "iskur:00009942339": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945016": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945017": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945018": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945019": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945020": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945021": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945022": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945023": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945024": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945025": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945026": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945027": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945028": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945029": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945030": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945031": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945032": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945033": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945034": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945035": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945036": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945037": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945038": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945361": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945374": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945383": "2026-12-28T00:33:34+03:00",
+  "iskur:00009945399": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947053": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947056": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947060": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947063": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947066": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947072": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947074": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947084": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947087": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947089": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947098": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947108": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947109": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947912": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947919": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947945": "2026-12-28T00:33:34+03:00",
+  "iskur:00009947995": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948005": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948010": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948012": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948017": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948022": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948023": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948026": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948029": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948032": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948036": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948040": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948042": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948047": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948208": "2026-12-28T00:33:34+03:00",
+  "iskur:00009948483": "2026-12-28T00:33:34+03:00",
+  "iskur:00009949684": "2026-12-28T00:33:34+03:00",
+  "iskur:00009949694": "2026-12-28T00:33:34+03:00",
   "iskur:00009944735": "2026-12-23T01:33:36+03:00",
   "iskur:00009940450": "2026-12-22T02:33:36+03:00",
   "iskur:00009940678": "2026-12-22T02:33:36+03:00",
@@ -14921,7 +19614,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-27T23:33:34+03:00",
+  "son_basari": "2026-12-28T00:33:34+03:00",
   "acik": false
  }
 }
