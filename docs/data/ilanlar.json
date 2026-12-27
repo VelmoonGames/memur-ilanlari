@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-27T20:33:36+03:00",
+ "guncelleme": "2026-12-27T21:33:33+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-27T20:33:36+03:00",
+   "son_basari": "2026-12-27T21:33:33+03:00",
    "adet": 39,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-27T20:33:36+03:00",
+   "son_basari": "2026-12-27T21:33:33+03:00",
    "adet": 116,
    "hata": null
   },
   "iskur": {
-   "ok": false,
-   "son_basari": "2026-12-27T19:48:46+03:00",
+   "ok": true,
+   "son_basari": "2026-12-27T21:33:33+03:00",
    "adet": 119,
-   "hata": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'Varolan bir bağlantı uzaktaki bir ana bilgisayar tarafından zorla kapatıldı', None, 10054, None))"
+   "hata": null
   }
  },
  "ilanlar": [
@@ -14921,7 +14921,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-27T20:33:36+03:00",
+  "son_basari": "2026-12-27T21:33:33+03:00",
   "acik": false
  }
 }
