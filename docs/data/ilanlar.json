@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-28T09:33:33+03:00",
+ "guncelleme": "2026-12-28T10:33:33+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-28T09:33:33+03:00",
+   "son_basari": "2026-12-28T10:33:33+03:00",
    "adet": 40,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-28T09:33:33+03:00",
-   "adet": 126,
+   "son_basari": "2026-12-28T10:33:33+03:00",
+   "adet": 129,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-28T09:33:33+03:00",
+   "son_basari": "2026-12-28T10:33:33+03:00",
    "adet": 197,
    "hata": null
   }
@@ -7068,6 +7068,43 @@
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
+   "kaynak": "kamuilan",
+   "kaynak_id": "f1643606f25a",
+   "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+   "baslik": "48 SüREKLİ İŞÇİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-04",
+   "tarih_ham": "28 Aralık - 4 Ocak",
+   "adet": 48,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:f1643606f25a",
+   "tur": "isci",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:f1643606f25a",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T10:33:33+03:00"
+  },
+  {
    "kaynak": "iskur",
    "kaynak_id": "00009945361",
    "kurum": "KIYI EMNİYETİ GENELMÜDÜRLÜĞÜ",
@@ -11827,7 +11864,7 @@
      "link_kalici": false
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "sartlar": {
     "ogrenim": [
      "lisansustu"
@@ -11839,6 +11876,34 @@
     "belgeler": []
    },
    "ilk_gorulme": "2026-12-24T00:40:19+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "89bc497aa60b",
+   "kurum": "IĞDIR ÜNİVERSİTESİ",
+   "baslik": "DÜZELTME İLANI",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-24",
+   "bitis": "2027-01-08",
+   "tarih_ham": "24 Aralık - 8 Ocak",
+   "adet": null,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:89bc497aa60b",
+   "tur": "duyuru",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:89bc497aa60b",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": null,
+   "ilk_gorulme": "2026-12-28T10:33:33+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -13753,6 +13818,45 @@
   },
   {
    "kaynak": "kamuilan",
+   "kaynak_id": "b0df605db35e",
+   "kurum": "BİLECİK İL ÖZEL İDARESİ",
+   "baslik": "4 SÖZLEŞMELİ PERSONEL ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-08",
+   "bitis": "2027-02-12",
+   "tarih_ham": "8 Şubat - 12 Şubat",
+   "adet": 4,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:b0df605db35e",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:b0df605db35e",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T10:33:33+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
    "kaynak_id": "b7fe1130ce19",
    "kurum": "PAZAR (RİZE) BELEDİYE BAŞKANLIĞI",
    "baslik": "1 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -14757,6 +14861,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "f1643606f25a",
+    "kurum": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+    "baslik": "48 SüREKLİ İŞÇİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-04",
+    "tarih_ham": "28 Aralık - 4 Ocak",
+    "adet": 48,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "30c113fa40c1",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "6 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -15462,6 +15581,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "b0df605db35e",
+    "kurum": "BİLECİK İL ÖZEL İDARESİ",
+    "baslik": "4 SÖZLEŞMELİ PERSONEL ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-08",
+    "bitis": "2027-02-12",
+    "tarih_ham": "8 Şubat - 12 Şubat",
+    "adet": 4,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "4b1efdff5b30",
     "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
     "baslik": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
@@ -15681,6 +15815,21 @@
     "bitis": "2027-01-08",
     "tarih_ham": "24 Aralık - 8 Ocak",
     "adet": 39,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "89bc497aa60b",
+    "kurum": "IĞDIR ÜNİVERSİTESİ",
+    "baslik": "DÜZELTME İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-24",
+    "bitis": "2027-01-08",
+    "tarih_ham": "24 Aralık - 8 Ocak",
+    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -19575,6 +19724,7 @@
   "kamuilan:1c716a332480": "2026-12-28T00:33:34+03:00",
   "kamuilan:4ff876d446f0": "2026-12-28T00:33:34+03:00",
   "kamuilan:b7c5df09d167": "2026-12-28T08:33:34+03:00",
+  "kamuilan:f1643606f25a": "2026-12-28T10:33:33+03:00",
   "kamuilan:30c113fa40c1": "2026-12-28T00:33:34+03:00",
   "kamuilan:023b4b66833e": "2026-12-28T00:33:34+03:00",
   "kamuilan:8f08ea91a092": "2026-12-25T13:40:55+03:00",
@@ -19622,6 +19772,7 @@
   "kamuilan:a117820dd324": null,
   "kamuilan:f4206706cebd": null,
   "kamuilan:45340e3d5baa": null,
+  "kamuilan:b0df605db35e": "2026-12-28T10:33:33+03:00",
   "kamuilan:4b1efdff5b30": "2026-12-28T00:33:34+03:00",
   "kamuilan:faee67ac2624": "2026-12-28T00:33:34+03:00",
   "kamuilan:ddd969bed6a8": "2026-12-28T00:33:34+03:00",
@@ -19637,6 +19788,7 @@
   "kamuilan:ce0222b31e77": "2026-12-25T13:40:55+03:00",
   "kamuilan:bbdb71b745ee": "2026-12-25T00:33:34+03:00",
   "kamuilan:f968a966c922": "2026-12-24T00:40:19+03:00",
+  "kamuilan:89bc497aa60b": "2026-12-28T10:33:33+03:00",
   "kamuilan:b730c38e56ac": "2026-12-24T13:26:44+03:00",
   "kamuilan:aa83f59a3ed8": "2026-12-24T00:40:19+03:00",
   "kamuilan:b7fe1130ce19": "2026-12-23T15:33:35+03:00",
@@ -19897,7 +20049,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-28T09:33:33+03:00",
+  "son_basari": "2026-12-28T10:33:33+03:00",
   "acik": false
  }
 }
