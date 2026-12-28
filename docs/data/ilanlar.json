@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-28T08:33:34+03:00",
+ "guncelleme": "2026-12-28T09:33:33+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-28T08:33:34+03:00",
-   "adet": 38,
+   "son_basari": "2026-12-28T09:33:33+03:00",
+   "adet": 40,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-28T08:33:34+03:00",
+   "son_basari": "2026-12-28T09:33:33+03:00",
    "adet": 126,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-28T08:33:34+03:00",
+   "son_basari": "2026-12-28T09:33:33+03:00",
    "adet": 197,
    "hata": null
   }
@@ -12569,6 +12569,50 @@
    "ilk_gorulme": "2026-12-28T00:33:34+03:00"
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "kurum": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (28.12.2026)",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-11",
+   "tarih_ham": "2027-01-11T13:00:00",
+   "adet": null,
+   "kategori_ham": "Sözleşmeli Personel İlanları",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": [
+     "ehliyet",
+     "ustalik"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T09:33:33+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "9b37e171feb4",
    "kurum": "ŞIRNAK ÜNİVERSİTESİ",
@@ -12754,6 +12798,47 @@
     ]
    },
    "ilk_gorulme": "2026-12-28T00:33:34+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "baslik": "SÖZLEŞMELİ PERSONEL ALIMI İLANI 2026/02",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "sehir": null,
+   "baslangic": "2026-12-28",
+   "bitis": "2027-01-13",
+   "tarih_ham": "2027-01-13T13:00:00",
+   "adet": null,
+   "kategori_ham": "Sözleşmeli Personel İlanları",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:48df0491-e4f8-4aaf-9857-a1a516d074f2",
+   "tur": "sozlesmeli",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:48df0491-e4f8-4aaf-9857-a1a516d074f2",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim",
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "myk"
+    ]
+   },
+   "ilk_gorulme": "2026-12-28T09:33:33+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -14445,6 +14530,21 @@
    },
    {
     "kaynak": "kariyerkapisi",
+    "kaynak_id": "f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+    "kurum": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+    "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (28.12.2026)",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-11",
+    "tarih_ham": "2027-01-11T13:00:00",
+    "adet": null,
+    "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
     "kaynak_id": "3b413041-ee84-4df1-994e-a41d7838ac79",
     "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
     "baslik": "KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
@@ -14468,6 +14568,21 @@
     "baslangic": "2026-12-25",
     "bitis": "2027-01-11",
     "tarih_ham": "2027-01-11T23:59:00",
+    "adet": null,
+    "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "48df0491-e4f8-4aaf-9857-a1a516d074f2",
+    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+    "baslik": "SÖZLEŞMELİ PERSONEL ALIMI İLANI 2026/02",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+    "sehir": null,
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-13",
+    "tarih_ham": "2027-01-13T13:00:00",
     "adet": null,
     "kategori_ham": "Sözleşmeli Personel İlanları",
     "link_kalici": true,
@@ -19445,8 +19560,10 @@
   "kariyerkapisi:1606f1a2-d08b-4b51-8414-052dd4924818": "2026-12-25T13:40:55+03:00",
   "kariyerkapisi:28d3c018-8533-4786-914c-4566328ad160": "2026-12-11T14:45:55+03:00",
   "kariyerkapisi:2f53c74a-2c45-4002-9d62-4c7a08b8bfff": "2026-12-25T13:40:55+03:00",
+  "kariyerkapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2": "2026-12-28T09:33:33+03:00",
   "kariyerkapisi:3b413041-ee84-4df1-994e-a41d7838ac79": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:7022fcd3-a485-44ee-ab68-bb56896925a1": null,
+  "kariyerkapisi:48df0491-e4f8-4aaf-9857-a1a516d074f2": "2026-12-28T09:33:33+03:00",
   "kariyerkapisi:4090b0da-b407-421a-945e-53d9400f3571": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:5cbb239f-7191-4526-b991-bb7c2d98dd19": "2026-12-28T08:33:34+03:00",
   "kariyerkapisi:c2246833-293c-4aac-afe2-f450cb5d58ec": "2026-12-21T13:30:51+03:00",
@@ -19780,7 +19897,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-28T08:33:34+03:00",
+  "son_basari": "2026-12-28T09:33:33+03:00",
   "acik": false
  }
 }
