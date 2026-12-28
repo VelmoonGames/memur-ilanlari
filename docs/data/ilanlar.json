@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-29T01:33:33+03:00",
+ "guncelleme": "2026-12-29T01:51:51+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-29T01:33:33+03:00",
+   "son_basari": "2026-12-29T01:51:51+03:00",
    "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-29T01:33:33+03:00",
+   "son_basari": "2026-12-29T01:51:51+03:00",
    "adet": 128,
    "hata": null
   },
@@ -18,7 +18,7 @@
    "son_basari": "2026-12-28T23:33:35+03:00",
    "adet": 197,
    "hata": "_AniDusus: ani düşüş: 197 → 79 ilan; eski veri korunuyor (site yapısı kısmen değişmiş olabilir)",
-   "suphe": 1
+   "suphe": 2
   }
  },
  "ilanlar": [
@@ -19871,7 +19871,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-29T01:33:33+03:00",
+  "son_basari": "2026-12-29T01:51:51+03:00",
   "acik": false
  }
 }
