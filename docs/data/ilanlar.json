@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-28T15:33:37+03:00",
+ "guncelleme": "2026-12-28T16:33:37+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-28T15:33:37+03:00",
-   "adet": 39,
+   "son_basari": "2026-12-28T16:33:37+03:00",
+   "adet": 40,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-28T15:33:37+03:00",
+   "son_basari": "2026-12-28T16:33:37+03:00",
    "adet": 130,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-28T15:33:37+03:00",
+   "son_basari": "2026-12-28T16:33:37+03:00",
    "adet": 197,
    "hata": null
   }
@@ -5515,7 +5515,7 @@
      "link_kalici": true
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "sartlar": {
     "ogrenim": [
      "lisans"
@@ -5554,7 +5554,7 @@
      "link_kalici": true
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "sartlar": {
     "ogrenim": [
      "lisans"
@@ -5593,7 +5593,7 @@
      "link_kalici": false
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "sartlar": {
     "ogrenim": [
      "lisans"
@@ -5632,7 +5632,7 @@
      "link_kalici": false
     }
    ],
-   "kurum_duyurusu": false,
+   "kurum_duyurusu": true,
    "sartlar": {
     "ogrenim": [
      "lisans"
@@ -12698,6 +12698,44 @@
    "ilk_gorulme": "2026-12-25T13:40:55+03:00"
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+   "kurum": "ADALET BAKANLIĞI",
+   "baslik": "2026 Yılı Açıktan İcra Müdür ve İcra Müdür Yardımcılığı Yazılı Sınav Sonuçları ve Belge Teslimine İlişkin Duyuru",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+   "sehir": null,
+   "baslangic": "2026-12-29",
+   "bitis": "2027-01-12",
+   "tarih_ham": "2027-01-12T23:59:00",
+   "adet": null,
+   "kategori_ham": "Belge Başvurusu İlanları",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+   "tur": "duyuru",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans",
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-28T16:33:37+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "4b1efdff5b30",
    "kurum": "GEBZE TEKNİK ÜNİVERSİTESİ",
@@ -14649,6 +14687,21 @@
     "tarih_ham": "2027-01-11T23:59:00",
     "adet": null,
     "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+    "kurum": "ADALET BAKANLIĞI",
+    "baslik": "2026 Yılı Açıktan İcra Müdür ve İcra Müdür Yardımcılığı Yazılı Sınav Sonuçları ve Belge Teslimine İlişkin Duyuru",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=37abbd01-8253-4af5-ba74-b4f851fe8c1a",
+    "sehir": null,
+    "baslangic": "2026-12-29",
+    "bitis": "2027-01-12",
+    "tarih_ham": "2027-01-12T23:59:00",
+    "adet": null,
+    "kategori_ham": "Belge Başvurusu İlanları",
     "link_kalici": true,
     "kisitlama": ""
    },
@@ -19701,6 +19754,7 @@
   "kariyerkapisi:f1658061-583e-4ea2-afbd-03bf72ae4ed2": "2026-12-28T09:33:33+03:00",
   "kariyerkapisi:3b413041-ee84-4df1-994e-a41d7838ac79": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:7022fcd3-a485-44ee-ab68-bb56896925a1": null,
+  "kariyerkapisi:37abbd01-8253-4af5-ba74-b4f851fe8c1a": "2026-12-28T16:33:37+03:00",
   "kariyerkapisi:48df0491-e4f8-4aaf-9857-a1a516d074f2": "2026-12-28T09:33:33+03:00",
   "kariyerkapisi:4090b0da-b407-421a-945e-53d9400f3571": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:5cbb239f-7191-4526-b991-bb7c2d98dd19": "2026-12-28T08:33:34+03:00",
@@ -20039,7 +20093,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-28T15:33:37+03:00",
+  "son_basari": "2026-12-28T16:33:37+03:00",
   "acik": false
  }
 }
