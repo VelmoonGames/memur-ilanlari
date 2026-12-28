@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-28T22:33:34+03:00",
+ "guncelleme": "2026-12-28T23:33:35+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-28T22:33:34+03:00",
-   "adet": 39,
+   "son_basari": "2026-12-28T23:33:35+03:00",
+   "adet": 38,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-28T22:33:34+03:00",
+   "son_basari": "2026-12-28T23:33:35+03:00",
    "adet": 130,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-28T22:33:34+03:00",
+   "son_basari": "2026-12-28T23:33:35+03:00",
    "adet": 197,
    "hata": null
   }
@@ -393,28 +393,22 @@
    "ilk_gorulme": "2026-12-23T01:33:36+03:00"
   },
   {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "kaynak": "kamuilan",
+   "kaynak_id": "369914207dfb",
    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
    "baslik": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
-   "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=2ad7fa26-4e94-41c5-9022-364c51fd3db8",
+   "link": "https://kamuilan.sbb.gov.tr/",
    "sehir": null,
    "baslangic": "2026-12-14",
    "bitis": "2026-12-28",
-   "tarih_ham": "2026-12-28T23:30:00",
+   "tarih_ham": "14 Aralık - 28 Aralık",
    "adet": null,
-   "kategori_ham": "Askeri Personel İlanları,",
-   "link_kalici": true,
+   "kategori_ham": "",
+   "link_kalici": false,
    "kisitlama": "",
-   "id": "kariyerkapisi:e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+   "id": "kamuilan:369914207dfb",
    "tur": "diger",
    "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-     "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=2ad7fa26-4e94-41c5-9022-364c51fd3db8",
-     "link_kalici": true
-    },
     {
      "kaynak": "kamuilan",
      "anahtar": "kamuilan:369914207dfb",
@@ -14184,21 +14178,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
-    "baslik": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
-    "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=2ad7fa26-4e94-41c5-9022-364c51fd3db8",
-    "sehir": null,
-    "baslangic": "2026-12-14",
-    "bitis": "2026-12-28",
-    "tarih_ham": "2026-12-28T23:30:00",
-    "adet": null,
-    "kategori_ham": "Askeri Personel İlanları,",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "324b137e-63a5-49ac-a384-3205bdc9ce21",
     "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
     "baslik": "2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
@@ -19679,7 +19658,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:e6e1b388-fcb5-4bfc-9adf-412e0da757d3": "2026-12-14T18:50:11+03:00",
   "kariyerkapisi:324b137e-63a5-49ac-a384-3205bdc9ce21": "2026-12-14T13:36:27+03:00",
   "kariyerkapisi:445bafe2-59af-4147-8dc8-0c895c85c746": "2026-12-14T13:36:27+03:00",
   "kariyerkapisi:80bfcf58-ee4c-42de-b2e1-55d33812395e": "2026-12-21T13:30:51+03:00",
@@ -20049,7 +20027,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-28T22:33:34+03:00",
+  "son_basari": "2026-12-28T23:33:35+03:00",
   "acik": false
  }
 }
