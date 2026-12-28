@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-29T00:33:56+03:00",
+ "guncelleme": "2026-12-29T01:33:33+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-29T00:33:56+03:00",
+   "son_basari": "2026-12-29T01:33:33+03:00",
    "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-29T00:33:56+03:00",
+   "son_basari": "2026-12-29T01:33:33+03:00",
    "adet": 128,
    "hata": null
   },
@@ -17,7 +17,8 @@
    "ok": false,
    "son_basari": "2026-12-28T23:33:35+03:00",
    "adet": 197,
-   "hata": "ValueError: İŞKUR listesi eksik geliyor: 79 ilan okundu, İŞKUR'un yazdığı toplam {78, 79}"
+   "hata": "_AniDusus: ani düşüş: 197 → 79 ilan; eski veri korunuyor (site yapısı kısmen değişmiş olabilir)",
+   "suphe": 1
   }
  },
  "ilanlar": [
@@ -19870,7 +19871,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-29T00:33:56+03:00",
+  "son_basari": "2026-12-29T01:33:33+03:00",
   "acik": false
  }
 }
