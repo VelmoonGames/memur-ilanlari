@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-28T12:40:05+03:00",
+ "guncelleme": "2026-12-28T13:33:33+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-28T12:40:05+03:00",
-   "adet": 41,
+   "son_basari": "2026-12-28T13:33:33+03:00",
+   "adet": 39,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-28T12:40:05+03:00",
+   "son_basari": "2026-12-28T13:33:33+03:00",
    "adet": 130,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-28T12:40:05+03:00",
+   "son_basari": "2026-12-28T13:33:33+03:00",
    "adet": 197,
    "hata": null
   }
@@ -43,46 +43,6 @@
      "anahtar": "kamuilan:21726aeafe7f",
      "link": "https://kamuilan.sbb.gov.tr/",
      "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim",
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "puan",
-     "min": 60,
-     "max": 60
-    },
-    "belgeler": []
-   },
-   "ilk_gorulme": "2026-12-14T13:36:27+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-   "kurum": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-   "sehir": null,
-   "baslangic": "2026-12-14",
-   "bitis": "2026-12-28",
-   "tarih_ham": "2026-12-28T13:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-     "link_kalici": true
     }
    ],
    "kurum_duyurusu": false,
@@ -160,45 +120,6 @@
      "anahtar": "kamuilan:66ae4973c41c",
      "link": "https://kamuilan.sbb.gov.tr/",
      "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "puan",
-     "min": 70,
-     "max": 70
-    },
-    "belgeler": []
-   },
-   "ilk_gorulme": "2026-12-10T00:11:46+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-   "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "baslik": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-   "sehir": null,
-   "baslangic": "2026-12-10",
-   "bitis": "2026-12-28",
-   "tarih_ham": "2026-12-28T13:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-     "link_kalici": true
     }
    ],
    "kurum_duyurusu": false,
@@ -14253,36 +14174,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-    "kurum": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
-    "sehir": null,
-    "baslangic": "2026-12-14",
-    "bitis": "2026-12-28",
-    "tarih_ham": "2026-12-28T13:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
-    "kaynak_id": "821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-    "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "baslik": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
-    "sehir": null,
-    "baslangic": "2026-12-10",
-    "bitis": "2026-12-28",
-    "tarih_ham": "2026-12-28T13:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "e4593a8e-7d37-47f6-b284-f40018c9b3b9",
     "kurum": "SAĞLIK BAKANLIĞI",
     "baslik": "T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI",
@@ -19778,8 +19669,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:6c29ceff-ac22-42b4-8f81-d71c4cea21d4": "2026-12-14T13:36:27+03:00",
-  "kariyerkapisi:821e19f7-68cb-4a86-ab43-808a1aa7ee69": "2026-12-10T00:11:46+03:00",
   "kariyerkapisi:e4593a8e-7d37-47f6-b284-f40018c9b3b9": "2026-12-22T14:52:44+03:00",
   "kariyerkapisi:e6e1b388-fcb5-4bfc-9adf-412e0da757d3": "2026-12-14T18:50:11+03:00",
   "kariyerkapisi:324b137e-63a5-49ac-a384-3205bdc9ce21": "2026-12-14T13:36:27+03:00",
@@ -20150,7 +20039,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-28T12:40:05+03:00",
+  "son_basari": "2026-12-28T13:33:33+03:00",
   "acik": false
  }
 }
