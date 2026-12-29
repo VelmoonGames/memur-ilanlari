@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-29T16:33:36+03:00",
+ "guncelleme": "2026-12-29T17:33:35+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-29T16:33:36+03:00",
-   "adet": 36,
+   "son_basari": "2026-12-29T17:33:35+03:00",
+   "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-29T16:33:36+03:00",
+   "son_basari": "2026-12-29T17:33:35+03:00",
    "adet": 138,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-29T16:33:36+03:00",
+   "son_basari": "2026-12-29T17:33:35+03:00",
    "adet": 79,
    "hata": null
   }
@@ -8740,6 +8740,45 @@
    "ilk_gorulme": "2026-12-21T13:30:51+03:00"
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+   "baslik": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "sehir": null,
+   "baslangic": "2027-01-11",
+   "bitis": "2027-01-22",
+   "tarih_ham": "2027-01-22T18:00:00",
+   "adet": null,
+   "kategori_ham": "A Grubu Memur (Kariyer Meslek)",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": null,
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 75,
+     "max": 75
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2026-12-29T17:33:35+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "fad0ea24bd88",
    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -10133,6 +10172,21 @@
     "tarih_ham": "2027-01-20T23:59:00",
     "adet": null,
     "kategori_ham": "Sözleşmeli Personel İlanları",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+    "baslik": "HAZİNE VE MALİYE BAKANLIĞI-HAZİNE VE MALİYE UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb42eb01-c598-4aa6-97dc-8bcf885b65eb",
+    "sehir": null,
+    "baslangic": "2027-01-11",
+    "bitis": "2027-01-22",
+    "tarih_ham": "2027-01-22T18:00:00",
+    "adet": null,
+    "kategori_ham": "A Grubu Memur (Kariyer Meslek)",
     "link_kalici": true,
     "kisitlama": ""
    },
@@ -13462,6 +13516,7 @@
   "kariyerkapisi:5cbb239f-7191-4526-b991-bb7c2d98dd19": "2026-12-28T08:33:34+03:00",
   "kariyerkapisi:c2246833-293c-4aac-afe2-f450cb5d58ec": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:6feffd44-bc2b-44ce-99d3-a71e39292cb4": "2026-12-21T13:30:51+03:00",
+  "kariyerkapisi:bb42eb01-c598-4aa6-97dc-8bcf885b65eb": "2026-12-29T17:33:35+03:00",
   "kariyerkapisi:222e49ae-d762-4b37-85ee-3c06c9487059": "2026-12-25T13:40:55+03:00",
   "kariyerkapisi:45d71c25-ba9a-4c3c-ba52-f008548990c9": "2026-12-21T13:30:51+03:00",
   "kamuilan:fad0ea24bd88": "2026-12-29T14:33:34+03:00",
@@ -13685,7 +13740,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-29T16:33:36+03:00",
+  "son_basari": "2026-12-29T17:33:35+03:00",
   "acik": false
  }
 }
