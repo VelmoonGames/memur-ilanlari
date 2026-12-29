@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-29T12:44:57+03:00",
+ "guncelleme": "2026-12-29T13:33:36+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-29T12:44:57+03:00",
-   "adet": 39,
+   "son_basari": "2026-12-29T13:33:36+03:00",
+   "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-29T12:44:57+03:00",
+   "son_basari": "2026-12-29T13:33:36+03:00",
    "adet": 136,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-29T12:44:57+03:00",
+   "son_basari": "2026-12-29T13:33:36+03:00",
    "adet": 79,
    "hata": null
   }
@@ -221,49 +221,6 @@
    "ilk_gorulme": "2026-12-14T00:11:46+03:00"
   },
   {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "445bafe2-59af-4147-8dc8-0c895c85c746",
-   "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "baslik": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-   "sehir": null,
-   "baslangic": "2026-12-14",
-   "bitis": "2026-12-29",
-   "tarih_ham": "2026-12-29T13:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:445bafe2-59af-4147-8dc8-0c895c85c746",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:445bafe2-59af-4147-8dc8-0c895c85c746",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim",
-     "onlisans",
-     "lisans"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "puan",
-     "min": 60,
-     "max": 60
-    },
-    "belgeler": [
-     "guvenlik"
-    ]
-   },
-   "ilk_gorulme": "2026-12-14T13:36:27+03:00"
-  },
-  {
    "kaynak": "kamuilan",
    "kaynak_id": "296d94c56b82",
    "kurum": "GİRESUN ÜNİVERSİTESİ",
@@ -322,45 +279,6 @@
      "anahtar": "kamuilan:a6777a435d14",
      "link": "https://kamuilan.sbb.gov.tr/",
      "link_kalici": false
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": {
-    "ogrenim": [
-     "ortaogretim"
-    ],
-    "ogrenim_kesin": false,
-    "kpss": {
-     "durum": "var"
-    },
-    "belgeler": [
-     "ustalik"
-    ]
-   },
-   "ilk_gorulme": "2026-12-21T13:30:51+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "80bfcf58-ee4c-42de-b2e1-55d33812395e",
-   "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "baslik": "4B SÖZLEŞMELİ PERSONEL ALIMII",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
-   "sehir": null,
-   "baslangic": "2026-12-15",
-   "bitis": "2026-12-29",
-   "tarih_ham": "2026-12-29T13:00:00",
-   "adet": null,
-   "kategori_ham": "Sözleşmeli Personel İlanları",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:80bfcf58-ee4c-42de-b2e1-55d33812395e",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:80bfcf58-ee4c-42de-b2e1-55d33812395e",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
-     "link_kalici": true
     }
    ],
    "kurum_duyurusu": false,
@@ -9667,36 +9585,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "445bafe2-59af-4147-8dc8-0c895c85c746",
-    "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "baslik": "20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
-    "sehir": null,
-    "baslangic": "2026-12-14",
-    "bitis": "2026-12-29",
-    "tarih_ham": "2026-12-29T13:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
-    "kaynak_id": "80bfcf58-ee4c-42de-b2e1-55d33812395e",
-    "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-    "baslik": "4B SÖZLEŞMELİ PERSONEL ALIMII",
-    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
-    "sehir": null,
-    "baslangic": "2026-12-15",
-    "bitis": "2026-12-29",
-    "tarih_ham": "2026-12-29T13:00:00",
-    "adet": null,
-    "kategori_ham": "Sözleşmeli Personel İlanları",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
     "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
     "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
@@ -13482,8 +13370,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:445bafe2-59af-4147-8dc8-0c895c85c746": "2026-12-14T13:36:27+03:00",
-  "kariyerkapisi:80bfcf58-ee4c-42de-b2e1-55d33812395e": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595": "2026-12-10T14:11:47+03:00",
   "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650": "2026-12-10T14:11:47+03:00",
   "kariyerkapisi:362da3b6-7f28-42d7-abb0-fd8c9d7ceee2": "2026-12-21T13:30:51+03:00",
@@ -13740,7 +13626,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-29T12:44:57+03:00",
+  "son_basari": "2026-12-29T13:33:36+03:00",
   "acik": false
  }
 }
