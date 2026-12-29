@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-29T23:22:10+03:00",
+ "guncelleme": "2026-12-29T23:33:37+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-29T23:22:10+03:00",
-   "adet": 37,
+   "son_basari": "2026-12-29T23:33:37+03:00",
+   "adet": 35,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-29T23:22:10+03:00",
+   "son_basari": "2026-12-29T23:33:37+03:00",
    "adet": 138,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-29T23:22:10+03:00",
+   "son_basari": "2026-12-29T23:33:37+03:00",
    "adet": 79,
    "hata": null
   }
@@ -323,62 +323,6 @@
    "kurum_duyurusu": false,
    "sartlar": null,
    "ilk_gorulme": "2026-12-22T00:50:57+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
-   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
-   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
-   "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "sehir": null,
-   "baslangic": "2026-12-09",
-   "bitis": "2026-12-29",
-   "tarih_ham": "2026-12-29T23:30:00",
-   "adet": null,
-   "kategori_ham": "Askeri Personel İlanları,",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595",
-   "tur": "sozlesmeli",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595",
-     "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": null,
-   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
-  },
-  {
-   "kaynak": "kariyerkapisi",
-   "kaynak_id": "fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
-   "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
-   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
-   "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
-   "sehir": null,
-   "baslangic": "2026-12-09",
-   "bitis": "2026-12-29",
-   "tarih_ham": "2026-12-29T23:30:00",
-   "adet": null,
-   "kategori_ham": "Askeri Personel İlanları,",
-   "link_kalici": true,
-   "kisitlama": "",
-   "id": "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
-   "tur": "diger",
-   "kaynaklar": [
-    {
-     "kaynak": "kariyerkapisi",
-     "anahtar": "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
-     "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
-     "link_kalici": true
-    }
-   ],
-   "kurum_duyurusu": false,
-   "sartlar": null,
-   "ilk_gorulme": "2026-12-10T14:11:47+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -9667,36 +9611,6 @@
   "kariyerkapisi": [
    {
     "kaynak": "kariyerkapisi",
-    "kaynak_id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
-    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
-    "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-    "sehir": null,
-    "baslangic": "2026-12-09",
-    "bitis": "2026-12-29",
-    "tarih_ham": "2026-12-29T23:30:00",
-    "adet": null,
-    "kategori_ham": "Askeri Personel İlanları,",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
-    "kaynak_id": "fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
-    "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
-    "baslik": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
-    "link": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61",
-    "sehir": null,
-    "baslangic": "2026-12-09",
-    "bitis": "2026-12-29",
-    "tarih_ham": "2026-12-29T23:30:00",
-    "adet": null,
-    "kategori_ham": "Askeri Personel İlanları,",
-    "link_kalici": true,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kariyerkapisi",
     "kaynak_id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
     "kurum": "ADALET BAKANLIĞI",
     "baslik": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
@@ -13482,8 +13396,6 @@
   ]
  },
  "gorulme": {
-  "kariyerkapisi:92135805-df9f-4c53-b2c8-4ef7f03e7595": "2026-12-10T14:11:47+03:00",
-  "kariyerkapisi:fd2c023e-494f-4d6f-a5f5-d1248ec0f650": "2026-12-10T14:11:47+03:00",
   "kariyerkapisi:362da3b6-7f28-42d7-abb0-fd8c9d7ceee2": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:53df86f7-69bf-484f-819f-3ae498355b41": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:45383e1b-0989-4dd0-9af9-f32cec0b63b5": "2026-12-14T18:50:11+03:00",
@@ -13740,7 +13652,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-29T23:22:10+03:00",
+  "son_basari": "2026-12-29T23:33:37+03:00",
   "acik": false
  }
 }
