@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-30T13:48:53+03:00",
+ "guncelleme": "2026-12-30T14:33:36+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-30T13:48:53+03:00",
+   "son_basari": "2026-12-30T14:33:36+03:00",
    "adet": 37,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-30T13:48:53+03:00",
-   "adet": 213,
+   "son_basari": "2026-12-30T14:33:36+03:00",
+   "adet": 214,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-30T13:48:53+03:00",
+   "son_basari": "2026-12-30T14:33:36+03:00",
    "adet": 79,
    "hata": null
   }
@@ -12255,6 +12255,47 @@
    "ilk_gorulme": "2026-12-30T13:48:53+03:00"
   },
   {
+   "kaynak": "kamuilan",
+   "kaynak_id": "9503f2d45344",
+   "kurum": "İÇ ANADOLU BELEDİYELER BİRLİĞİ",
+   "baslik": "1 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-02-22",
+   "bitis": "2027-02-24",
+   "tarih_ham": "22 Şubat - 24 Şubat",
+   "adet": 1,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:9503f2d45344",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:9503f2d45344",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-30T14:33:36+03:00"
+  },
+  {
    "kaynak": "kariyerkapisi",
    "kaynak_id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
    "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -14573,6 +14614,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "9503f2d45344",
+    "kurum": "İÇ ANADOLU BELEDİYELER BİRLİĞİ",
+    "baslik": "1 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-02-22",
+    "bitis": "2027-02-24",
+    "tarih_ham": "22 Şubat - 24 Şubat",
+    "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "8304b6f8374a",
     "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
     "baslik": "20 ÖĞRETİM ÜYESİ ALACAK",
@@ -14933,6 +14989,21 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "92962e061d41",
+    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-29",
+    "bitis": "2027-01-06",
+    "tarih_ham": "29 Aralık - 6 Ocak",
+    "adet": null,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "c87fcffd8276",
     "kurum": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ",
     "baslik": "21 ÖĞRETİM ÜYESİ ALACAK",
@@ -14987,21 +15058,6 @@
     "bitis": "2027-02-10",
     "tarih_ham": "8 Şubat - 10 Şubat",
     "adet": 2,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
-    "kaynak_id": "92962e061d41",
-    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-    "baslik": "ÖĞRETİM ÜYESİ ALIMI İPTAL İLANI",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-29",
-    "bitis": "2027-01-06",
-    "tarih_ham": "29 Aralık - 6 Ocak",
-    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -15653,21 +15709,6 @@
    },
    {
     "kaynak": "kamuilan",
-    "kaynak_id": "64b2ce67dd97",
-    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
-    "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
-    "link": "https://kamuilan.sbb.gov.tr/",
-    "sehir": null,
-    "baslangic": "2026-12-23",
-    "bitis": "2027-01-06",
-    "tarih_ham": "23 Aralık - 6 Ocak",
-    "adet": null,
-    "kategori_ham": "",
-    "link_kalici": false,
-    "kisitlama": ""
-   },
-   {
-    "kaynak": "kamuilan",
     "kaynak_id": "0089ecfe8ecb",
     "kurum": "NECMETTİN ERBAKAN ÜNİVERSİTESİ",
     "baslik": "22 ÖĞRETİM ÜYESİ ALACAK",
@@ -15677,6 +15718,21 @@
     "bitis": "2027-01-07",
     "tarih_ham": "23 Aralık - 7 Ocak",
     "adet": 22,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "64b2ce67dd97",
+    "kurum": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+    "baslik": "ÖĞRETİM ÜYESİ ALIMI İLANI",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-23",
+    "bitis": "2027-01-06",
+    "tarih_ham": "23 Aralık - 6 Ocak",
+    "adet": null,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -17579,6 +17635,7 @@
   "kamuilan:b7765fbff8b5": "2026-12-30T13:48:53+03:00",
   "kamuilan:253ae5f79945": "2026-12-30T13:48:53+03:00",
   "kamuilan:36a3119964cf": "2026-12-30T13:48:53+03:00",
+  "kamuilan:9503f2d45344": "2026-12-30T14:33:36+03:00",
   "kamuilan:8304b6f8374a": "2026-12-30T13:48:53+03:00",
   "kamuilan:491be1db959f": "2026-12-30T13:48:53+03:00",
   "kamuilan:1b32ed018610": "2026-12-30T13:48:53+03:00",
@@ -17603,11 +17660,11 @@
   "kamuilan:dde666f7e928": "2026-12-30T13:48:53+03:00",
   "kamuilan:6d84c4dabf3e": "2026-12-30T13:48:53+03:00",
   "kamuilan:0d7bf1294797": "2026-12-30T13:48:53+03:00",
+  "kamuilan:92962e061d41": "2026-12-29T12:38:10+03:00",
   "kamuilan:c87fcffd8276": "2026-12-29T12:38:10+03:00",
   "kamuilan:80b6c5b6d0ed": "2026-12-29T00:33:56+03:00",
   "kamuilan:d2b954514659": "2026-12-29T00:33:56+03:00",
   "kamuilan:d02b81e6ece9": "2026-12-29T15:33:34+03:00",
-  "kamuilan:92962e061d41": "2026-12-29T12:38:10+03:00",
   "kamuilan:96379dd6a2fe": "2026-12-29T00:33:56+03:00",
   "kamuilan:b19ae61fd070": "2026-12-29T00:33:56+03:00",
   "kamuilan:7db59e1cc447": "2026-12-29T12:38:10+03:00",
@@ -17651,8 +17708,8 @@
   "kamuilan:720fc64a5e90": "2026-12-23T14:33:34+03:00",
   "kamuilan:b7fe1130ce19": "2026-12-23T15:33:35+03:00",
   "kamuilan:5c546805c4fa": "2026-12-23T14:33:34+03:00",
-  "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
   "kamuilan:0089ecfe8ecb": "2026-12-23T00:54:34+03:00",
+  "kamuilan:64b2ce67dd97": "2026-12-23T13:13:46+03:00",
   "kamuilan:64557aa7e719": "2026-12-23T15:33:35+03:00",
   "kamuilan:13bb62e878ac": "2026-12-22T14:52:44+03:00",
   "kamuilan:db0ba0785105": "2026-12-22T00:50:57+03:00",
@@ -17774,7 +17831,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-30T13:48:53+03:00",
+  "son_basari": "2026-12-30T14:33:36+03:00",
   "acik": false
  }
 }
