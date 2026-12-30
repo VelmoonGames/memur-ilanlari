@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-30T20:18:45+03:00",
+ "guncelleme": "2026-12-30T20:33:34+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-30T20:18:45+03:00",
+   "son_basari": "2026-12-30T20:33:34+03:00",
    "adet": 43,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-30T20:18:45+03:00",
-   "adet": 214,
+   "son_basari": "2026-12-30T20:33:34+03:00",
+   "adet": 216,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-30T20:18:45+03:00",
+   "son_basari": "2026-12-30T20:33:34+03:00",
    "adet": 79,
    "hata": null
   }
@@ -10837,7 +10837,7 @@
    "baslangic": "2027-01-09",
    "bitis": "2027-01-17",
    "tarih_ham": "2027-01-17T23:59:00",
-   "adet": null,
+   "adet": 20,
    "kategori_ham": "B Grubu Memur",
    "link_kalici": true,
    "kisitlama": "",
@@ -10849,6 +10849,12 @@
      "anahtar": "kariyerkapisi:20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
      "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
      "link_kalici": true
+    },
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:e06ee5119954",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
     }
    ],
    "kurum_duyurusu": false,
@@ -11062,6 +11068,45 @@
     ]
    },
    "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "eb1895276652",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "5 MEMUR ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "9 Ocak - 17 Ocak",
+   "adet": 5,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:eb1895276652",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:eb1895276652",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-30T20:33:34+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -13423,6 +13468,36 @@
    }
   ],
   "kamuilan": [
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "eb1895276652",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "5 MEMUR ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "9 Ocak - 17 Ocak",
+    "adet": 5,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "e06ee5119954",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "20 ELEKTRİK TEKNİSYENİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "9 Ocak - 17 Ocak",
+    "adet": 20,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
    {
     "kaynak": "kamuilan",
     "kaynak_id": "dc2b99179cf3",
@@ -17866,6 +17941,8 @@
   "kariyerkapisi:5cdaa658-b53e-4a17-999e-c724bfa01b31": "2026-12-30T13:48:53+03:00",
   "kariyerkapisi:222e49ae-d762-4b37-85ee-3c06c9487059": "2026-12-25T13:40:55+03:00",
   "kariyerkapisi:45d71c25-ba9a-4c3c-ba52-f008548990c9": "2026-12-21T13:30:51+03:00",
+  "kamuilan:eb1895276652": "2026-12-30T20:33:34+03:00",
+  "kamuilan:e06ee5119954": "2026-12-30T20:33:34+03:00",
   "kamuilan:dc2b99179cf3": "2026-12-30T13:48:53+03:00",
   "kamuilan:0e12e0285a3e": "2026-12-30T13:48:53+03:00",
   "kamuilan:a48a5c38c65a": "2026-12-30T13:48:53+03:00",
@@ -18163,7 +18240,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-30T20:18:45+03:00",
+  "son_basari": "2026-12-30T20:33:34+03:00",
   "acik": false
  }
 }
