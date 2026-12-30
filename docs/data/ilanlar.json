@@ -1,21 +1,21 @@
 {
- "guncelleme": "2026-12-30T18:33:35+03:00",
+ "guncelleme": "2026-12-30T20:13:08+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2026-12-30T18:33:35+03:00",
-   "adet": 37,
+   "son_basari": "2026-12-30T20:13:08+03:00",
+   "adet": 43,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2026-12-30T18:33:35+03:00",
+   "son_basari": "2026-12-30T20:13:08+03:00",
    "adet": 214,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2026-12-30T18:33:35+03:00",
+   "son_basari": "2026-12-30T20:13:08+03:00",
    "adet": 79,
    "hata": null
   }
@@ -10828,6 +10828,242 @@
    "ilk_gorulme": "2026-12-29T00:33:56+03:00"
   },
   {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "49d83305-be0d-488c-b814-844f4a95c9f1",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU AVUKAT İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:49d83305-be0d-488c-b814-844f4a95c9f1",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:49d83305-be0d-488c-b814-844f4a95c9f1",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 70,
+     "max": 70
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU PSİKOLOG ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU MÜTERCİM ALIMI İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:d41e8679-276e-4dd1-b26d-5cca02b15023",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:d41e8679-276e-4dd1-b26d-5cca02b15023",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "var"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "f04009c1-a960-4e7b-b01c-b087969f184a",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:f04009c1-a960-4e7b-b01c-b087969f184a",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:f04009c1-a960-4e7b-b01c-b087969f184a",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "ortaogretim"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
+   "kaynak": "kariyerkapisi",
+   "kaynak_id": "fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "baslik": "KADROLU ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "sehir": null,
+   "baslangic": "2027-01-09",
+   "bitis": "2027-01-17",
+   "tarih_ham": "2027-01-17T23:59:00",
+   "adet": null,
+   "kategori_ham": "B Grubu Memur",
+   "link_kalici": true,
+   "kisitlama": "",
+   "id": "kariyerkapisi:fee80219-ba9b-4468-ba37-61ef1efd3d44",
+   "tur": "memur",
+   "kaynaklar": [
+    {
+     "kaynak": "kariyerkapisi",
+     "anahtar": "kariyerkapisi:fee80219-ba9b-4468-ba37-61ef1efd3d44",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+     "link_kalici": true
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "onlisans"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "puan",
+     "min": 60,
+     "max": 60
+    },
+    "belgeler": [
+     "ehliyet"
+    ]
+   },
+   "ilk_gorulme": "2026-12-30T20:13:08+03:00"
+  },
+  {
    "kaynak": "kamuilan",
    "kaynak_id": "491be1db959f",
    "kurum": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
@@ -13002,6 +13238,96 @@
     "tarih_ham": "2027-01-15T23:59:00",
     "adet": null,
     "kategori_ham": "A Grubu Memur (Kariyer Meslek),",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "49d83305-be0d-488c-b814-844f4a95c9f1",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU AVUKAT İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU PSİKOLOG ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "d41e8679-276e-4dd1-b26d-5cca02b15023",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU MÜTERCİM ALIMI İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "f04009c1-a960-4e7b-b01c-b087969f184a",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
+    "link_kalici": true,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kariyerkapisi",
+    "kaynak_id": "fee80219-ba9b-4468-ba37-61ef1efd3d44",
+    "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+    "baslik": "KADROLU ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+    "sehir": null,
+    "baslangic": "2027-01-09",
+    "bitis": "2027-01-17",
+    "tarih_ham": "2027-01-17T23:59:00",
+    "adet": null,
+    "kategori_ham": "B Grubu Memur",
     "link_kalici": true,
     "kisitlama": ""
    },
@@ -17528,6 +17854,12 @@
   "kariyerkapisi:4090b0da-b407-421a-945e-53d9400f3571": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:5cbb239f-7191-4526-b991-bb7c2d98dd19": "2026-12-28T08:33:34+03:00",
   "kariyerkapisi:c2246833-293c-4aac-afe2-f450cb5d58ec": "2026-12-21T13:30:51+03:00",
+  "kariyerkapisi:20cd5c1d-fed3-433e-90c5-6c5b33e9973c": "2026-12-30T20:13:08+03:00",
+  "kariyerkapisi:49d83305-be0d-488c-b814-844f4a95c9f1": "2026-12-30T20:13:08+03:00",
+  "kariyerkapisi:6ecb74bb-503b-4661-8d70-efe12f79fcc5": "2026-12-30T20:13:08+03:00",
+  "kariyerkapisi:d41e8679-276e-4dd1-b26d-5cca02b15023": "2026-12-30T20:13:08+03:00",
+  "kariyerkapisi:f04009c1-a960-4e7b-b01c-b087969f184a": "2026-12-30T20:13:08+03:00",
+  "kariyerkapisi:fee80219-ba9b-4468-ba37-61ef1efd3d44": "2026-12-30T20:13:08+03:00",
   "kariyerkapisi:6feffd44-bc2b-44ce-99d3-a71e39292cb4": "2026-12-21T13:30:51+03:00",
   "kariyerkapisi:8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348": "2026-12-30T13:48:53+03:00",
   "kariyerkapisi:bb42eb01-c598-4aa6-97dc-8bcf885b65eb": "2026-12-29T17:33:35+03:00",
@@ -17831,7 +18163,7 @@
  "osym": {
   "ok": true,
   "hata": null,
-  "son_basari": "2026-12-30T18:33:35+03:00",
+  "son_basari": "2026-12-30T20:13:08+03:00",
   "acik": false
  }
 }
