@@ -1,23 +1,23 @@
 {
- "guncelleme": "2026-12-31T03:33:33+03:00",
+ "guncelleme": "2026-12-31T15:50:49+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-31T03:33:33+03:00",
    "adet": 44,
-   "hata": null
+   "hata": "ConnectionError: HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by NameResolutionError(\"HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443): Failed to resolve 'api.kariyerkapisi.gov.tr' ([Errno 11001] getaddrinfo"
   },
   "kamuilan": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-31T03:33:33+03:00",
    "adet": 312,
-   "hata": null
+   "hata": "ConnectionError: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kamuilan.sbb.gov.tr', port=443): Failed to resolve 'kamuilan.sbb.gov.tr' ([Errno 11001] getaddrinfo failed)\"))"
   },
   "iskur": {
-   "ok": true,
+   "ok": false,
    "son_basari": "2026-12-31T03:33:33+03:00",
    "adet": 126,
-   "hata": null
+   "hata": "ConnectionError: HTTPSConnectionPool(host='esube.iskur.gov.tr', port=443): Max retries exceeded with url: /Istihdam/AcikIsIlanAra.aspx (Caused by NameResolutionError(\"HTTPSConnection(host='esube.iskur.gov.tr', port=443): Failed to resolve 'esube.iskur.gov.tr' ([Errno 11001] getaddrinfo failed)\"))"
   }
  },
  "ilanlar": [
@@ -26040,8 +26040,8 @@
   "iskur:00009949694": "2026-12-28T00:33:34+03:00"
  },
  "osym": {
-  "ok": true,
-  "hata": null,
+  "ok": false,
+  "hata": "ConnectionError: HTTPSConnectionPool(host='www.osym.gov.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.osym.gov.tr', port=443): Failed to resolve 'www.osym.gov.tr' ([Errno 11001] getaddrinfo failed)\"))",
   "son_basari": "2026-12-31T03:33:33+03:00",
   "acik": false
  }
