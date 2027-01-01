@@ -1,21 +1,21 @@
 {
- "guncelleme": "2027-01-01T00:33:35+03:00",
+ "guncelleme": "2027-01-01T15:11:21+03:00",
  "kaynak_durum": {
   "kariyerkapisi": {
    "ok": true,
-   "son_basari": "2027-01-01T00:33:35+03:00",
+   "son_basari": "2027-01-01T15:11:21+03:00",
    "adet": 47,
    "hata": null
   },
   "kamuilan": {
    "ok": true,
-   "son_basari": "2027-01-01T00:33:35+03:00",
-   "adet": 375,
+   "son_basari": "2027-01-01T15:11:21+03:00",
+   "adet": 379,
    "hata": null
   },
   "iskur": {
    "ok": true,
-   "son_basari": "2027-01-01T00:33:35+03:00",
+   "son_basari": "2027-01-01T15:11:21+03:00",
    "adet": 126,
    "hata": null
   }
@@ -15014,6 +15014,83 @@
    "ilk_gorulme": "2026-12-31T16:33:36+03:00"
   },
   {
+   "kaynak": "kamuilan",
+   "kaynak_id": "4be6c5d9055a",
+   "kurum": "İNÖNÜ ÜNİVERSİTESİ",
+   "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "tarih_ham": "31 Aralık - 14 Ocak",
+   "adet": 1,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:4be6c5d9055a",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:4be6c5d9055a",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2027-01-01T15:11:21+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "b5f9157e3f8d",
+   "kurum": "İNÖNÜ ÜNİVERSİTESİ",
+   "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "tarih_ham": "31 Aralık - 14 Ocak",
+   "adet": 1,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:b5f9157e3f8d",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:b5f9157e3f8d",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2027-01-01T15:11:21+03:00"
+  },
+  {
    "kaynak": "kariyerkapisi",
    "kaynak_id": "7aba7c6d-f65a-498f-be6c-a8b72c61ff89",
    "kurum": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -18407,6 +18484,83 @@
     "belgeler": []
    },
    "ilk_gorulme": null
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "20bcd8b83245",
+   "kurum": "MARMARA ÜNİVERSİTESİ",
+   "baslik": "133 ÖĞRETİM ÜYESİ ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-01-06",
+   "bitis": "2027-01-20",
+   "tarih_ham": "6 Ocak - 20 Ocak",
+   "adet": 133,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:20bcd8b83245",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:20bcd8b83245",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": [
+     "dil"
+    ]
+   },
+   "ilk_gorulme": "2027-01-01T15:11:21+03:00"
+  },
+  {
+   "kaynak": "kamuilan",
+   "kaynak_id": "b626ab33d734",
+   "kurum": "MARMARA ÜNİVERSİTESİ",
+   "baslik": "17 ÖĞRETİM ELEMANI ALACAK",
+   "link": "https://kamuilan.sbb.gov.tr/",
+   "sehir": null,
+   "baslangic": "2027-01-06",
+   "bitis": "2027-01-20",
+   "tarih_ham": "6 Ocak - 20 Ocak",
+   "adet": 17,
+   "kategori_ham": "",
+   "link_kalici": false,
+   "kisitlama": "",
+   "id": "kamuilan:b626ab33d734",
+   "tur": "akademik",
+   "kaynaklar": [
+    {
+     "kaynak": "kamuilan",
+     "anahtar": "kamuilan:b626ab33d734",
+     "link": "https://kamuilan.sbb.gov.tr/",
+     "link_kalici": false
+    }
+   ],
+   "kurum_duyurusu": false,
+   "sartlar": {
+    "ogrenim": [
+     "lisans",
+     "lisansustu"
+    ],
+    "ogrenim_kesin": false,
+    "kpss": {
+     "durum": "yok"
+    },
+    "belgeler": []
+   },
+   "ilk_gorulme": "2027-01-01T15:11:21+03:00"
   },
   {
    "kaynak": "kamuilan",
@@ -23074,6 +23228,36 @@
    },
    {
     "kaynak": "kamuilan",
+    "kaynak_id": "4be6c5d9055a",
+    "kurum": "İNÖNÜ ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-31",
+    "bitis": "2027-01-14",
+    "tarih_ham": "31 Aralık - 14 Ocak",
+    "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "b5f9157e3f8d",
+    "kurum": "İNÖNÜ ÜNİVERSİTESİ",
+    "baslik": "1 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2026-12-31",
+    "bitis": "2027-01-14",
+    "tarih_ham": "31 Aralık - 14 Ocak",
+    "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
     "kaynak_id": "293385266f1c",
     "kurum": "İSTANBUL TEKNİK ÜNİVERSİTESİ",
     "baslik": "7 ALACAK",
@@ -23128,6 +23312,36 @@
     "bitis": "2027-01-14",
     "tarih_ham": "31 Aralık - 14 Ocak",
     "adet": 1,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "20bcd8b83245",
+    "kurum": "MARMARA ÜNİVERSİTESİ",
+    "baslik": "133 ÖĞRETİM ÜYESİ ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-01-06",
+    "bitis": "2027-01-20",
+    "tarih_ham": "6 Ocak - 20 Ocak",
+    "adet": 133,
+    "kategori_ham": "",
+    "link_kalici": false,
+    "kisitlama": ""
+   },
+   {
+    "kaynak": "kamuilan",
+    "kaynak_id": "b626ab33d734",
+    "kurum": "MARMARA ÜNİVERSİTESİ",
+    "baslik": "17 ÖĞRETİM ELEMANI ALACAK",
+    "link": "https://kamuilan.sbb.gov.tr/",
+    "sehir": null,
+    "baslangic": "2027-01-06",
+    "bitis": "2027-01-20",
+    "tarih_ham": "6 Ocak - 20 Ocak",
+    "adet": 17,
     "kategori_ham": "",
     "link_kalici": false,
     "kisitlama": ""
@@ -29071,10 +29285,14 @@
   "kamuilan:a23e22f30435": "2026-12-31T01:19:48+03:00",
   "kamuilan:3f7ea53b6c39": "2026-12-31T16:33:36+03:00",
   "kamuilan:d637b2ef1ca1": "2026-12-31T16:33:36+03:00",
+  "kamuilan:4be6c5d9055a": "2027-01-01T15:11:21+03:00",
+  "kamuilan:b5f9157e3f8d": "2027-01-01T15:11:21+03:00",
   "kamuilan:293385266f1c": "2026-12-31T16:33:36+03:00",
   "kamuilan:a2355fd00566": "2026-12-31T16:33:36+03:00",
   "kamuilan:52745074f858": "2026-12-31T01:19:48+03:00",
   "kamuilan:3f82cb3b8439": "2026-12-31T01:19:48+03:00",
+  "kamuilan:20bcd8b83245": "2027-01-01T15:11:21+03:00",
+  "kamuilan:b626ab33d734": "2027-01-01T15:11:21+03:00",
   "kamuilan:74fcc69445bf": "2026-12-31T01:19:48+03:00",
   "kamuilan:4754d64e80a5": "2026-12-31T01:19:48+03:00",
   "kamuilan:f09322241950": "2026-12-31T01:19:48+03:00",
